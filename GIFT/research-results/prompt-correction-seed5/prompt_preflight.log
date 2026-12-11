@@ -1,0 +1,2 @@
+Total Trainable Model size: 81755672
+Verified all 12 actual prompt strings and token sequences against the corrected file and physical CSV column order.

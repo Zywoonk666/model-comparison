@@ -1,0 +1,145 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-adapter/downstream_test.py:343: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=7, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='freesolv', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='adapter', few_shot_prompt_fashion='traversal', adapter_dim=64, output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/enc_last/freesolv/seed7/results.csv', comparison_protocol_dir='/root/.cache/gift-study/formal-protocol', data_root='/root/.cache/gift-study/property_data')
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.up.weight', 'encoder.adapters.0.norm.weight', 'encoder.adapters.5.down.weight', 'encoder.adapters.2.norm.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.0.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.2.down.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.1.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.3.norm.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.3.down.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.up.bias', 'encoder.adapters.4.up.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.5.norm.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+FreeSolv(642)
+Data(edge_attr=[26, 2], edge_index=[2, 26], x=[13, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[8, 2], edge_index=[2, 8], x=[5, 2], y=[1, 1])
+label split:  0
+Shared protocol: 3c41a6c91c45cb2635a677a5719f3de4191b7372d8865c4510c09fe764a2f170
+The free energy of hydration can be approximated by ΔG_hyd = ΔG_solv,soln - ΔG_solv,gas + RT ln (10^(-pKa)). Can you tell me the free energy of hydration (by using the negative pka) of this molecule, predicted by using ΔG_solv and negative pka?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.up.weight', 'encoder.adapters.0.norm.weight', 'encoder.adapters.5.down.weight', 'encoder.adapters.2.norm.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.0.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.2.down.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.1.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.3.norm.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.3.down.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.up.bias', 'encoder.adapters.4.up.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.5.norm.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=67136, total trainable=16502336
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 1.738987077366222
+Epoch: 2
+Loss: 1.6568435249906597
+Epoch: 3
+Loss: 1.5889990799354785
+Epoch: 4
+Loss: 1.5736584988507358
+Epoch: 5
+Loss: 1.5515066782633464
+Epoch: 6
+Loss: 1.510635217030843
+Epoch: 7
+Loss: 1.520619172038454
+Epoch: 8
+Loss: 1.4608476161956787
+Epoch: 9
+Loss: 1.4538215507160535
+Epoch: 10
+Loss: 1.437327869010694
+Epoch: 11
+Loss: 1.429242264140736
+Epoch: 12
+Loss: 1.4187855576023911
+Epoch: 13
+Loss: 1.418991435657848
+Epoch: 14
+Loss: 1.4095246900211682
+Epoch: 15
+Loss: 1.4030615416440098
+Epoch: 16
+Loss: 1.4007997982429736
+Epoch: 17
+Loss: 1.3965585593021277
+Epoch: 18
+Loss: 1.3841350801063306
+Epoch: 19
+Loss: 1.3924752835071448
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 3.4093759059906006, 'corrcoef': 0.873388308308275, 'R-Square': 0.6426023757714971, 'score': 3.4093759059906006}	test: {'ratio': 1.0, 'RMSE': 2.6355433464050293, 'corrcoef': 0.710178096098359, 'R-Square': 0.3655547448035481, 'score': 2.6355433464050293}
+
+Epoch: 20
+Loss: 1.3749810421105586
+Epoch: 21
+Loss: 1.3876175916556157
+Epoch: 22
+Loss: 1.3782840172449748
+Epoch: 23
+Loss: 1.3757826306603171
+Epoch: 24
+Loss: 1.3708853143634219
+Epoch: 25
+Loss: 1.3744127497528538
+Epoch: 26
+Loss: 1.3646172321203984
+Epoch: 27
+Loss: 1.3661959785403628
+Epoch: 28
+Loss: 1.3744261445421162
+Epoch: 29
+Loss: 1.3495848973592122
+Epoch: 30
+Loss: 1.3654873154380105
+Epoch: 31
+Loss: 1.3499873732075547
+Epoch: 32
+Loss: 1.3486287593841553
+Epoch: 33
+Loss: 1.3638884768341526
+Epoch: 34
+Loss: 1.3561845295356982
+Epoch: 35
+Loss: 1.3366264538331465
+Epoch: 36
+Loss: 1.3397262493769329
+Epoch: 37
+Loss: 1.3256240541284734
+Epoch: 38
+Loss: 1.3550564628658872
+Epoch: 39
+Loss: 1.322022344126846
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 3.7093985080718994, 'corrcoef': 0.8203683378942166, 'R-Square': 0.5634556467015387, 'score': 3.7093985080718994}	test: {'ratio': 1.0, 'RMSE': 2.503288984298706, 'corrcoef': 0.731258158364659, 'R-Square': 0.3693824786275589, 'score': 2.503288984298706}
+
+Epoch: 40
+Loss: 1.3188820210370151
+Epoch: 41
+Loss: 1.3182426329815027
+Epoch: 42
+Loss: 1.3045356418147231
+Epoch: 43
+Loss: 1.3119073058619644
+Epoch: 44
+Loss: 1.2960142475185972
+Epoch: 45
+Loss: 1.2956610195564502
+Epoch: 46
+Loss: 1.3056185173265862
+Epoch: 47
+Loss: 1.3034897717562588
+Epoch: 48
+Loss: 1.2940526875582608
+Epoch: 49
+Loss: 1.2878330151240032
+Epoch: 50
+Loss: 1.2815114404215957
+Epoch: 51
+Loss: 1.3001299518527407
+Epoch: 52
+Loss: 1.28709711450519
+Epoch: 53
+Loss: 1.3102906906243525
+Epoch: 54
+Loss: 1.2773817669261585
+Epoch: 55
+Loss: 1.3102513840704253
+Epoch: 56
+Loss: 1.3093707091880566
+Epoch: 57
+Loss: 1.3132200168840813
+Epoch: 58
+Loss: 1.2698738719477798
+Epoch: 59
+Loss: 1.2665722334023677
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 3.168851852416992, 'corrcoef': 0.8761477578311551, 'R-Square': 0.6432283231039424, 'score': 3.168851852416992}	test: {'ratio': 1.0, 'RMSE': 2.3583626747131348, 'corrcoef': 0.7665882176740509, 'R-Square': 0.4033212692591013, 'score': 2.3583626747131348}
+
+Epoch: 60
+Loss: 1.2870349269924741
+best train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 3.168851852416992, 'corrcoef': 0.8761477578311551, 'R-Square': 0.6432283231039424, 'score': 3.168851852416992}	test: {'ratio': 1.0, 'RMSE': 2.3583626747131348, 'corrcoef': 0.7665882176740509, 'R-Square': 0.4033212692591013, 'score': 2.3583626747131348}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc_last/freesolv/seed7/results.csv

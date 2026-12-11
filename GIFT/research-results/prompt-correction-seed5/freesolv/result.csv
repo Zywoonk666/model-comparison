@@ -1,0 +1,2 @@
+,dataset,split,model_name_or_path,epoch,lr,runseed,best_val_idx,train_best,valid_best,test_best,prompt
+0,freesolv,0,haitengzhao/gimlet,60,0.01,5,0,0,3.7751362323760986,2.3437423706054688,"The free energy of hydration can be approximated by ΔG_hyd = ΔG_solv,soln - ΔG_solv,gas + RT ln (10^(-pKa)). Can you tell me the free energy of hydration (by using the negative pka) of this molecule, predicted by using ΔG_solv and negative pka?"

@@ -1,5 +1,9 @@
 #!/bin/bash
 
+if (( $# )); then
+    exec bash "$(dirname "$0")/run_gift_comparison.sh" "$@"
+fi
+
 export HF_DATASETS_OFFLINE=1
 export TRANSFORMERS_OFFLINE=1
 export HF_HUB_OFFLINE=1

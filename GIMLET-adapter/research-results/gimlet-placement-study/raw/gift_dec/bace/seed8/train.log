@@ -1,0 +1,199 @@
+Total Trainable Model size: 56647000
+BACE(1513)
+Data(edge_attr=[70, 2], edge_index=[2, 70], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[66, 2], edge_index=[2, 66], x=[31, 2], y=[1, 1])
+label split:  0
+Shared protocol: f5bcd63f4d2af6523df4c4e38bc107a6475c473066235f89a59466bbc924bff0
+BACE1 is an aspartic-acid protease important in the pathogenesis of Alzheimer's disease, and in the formation of myelin sheaths. BACE1 is a member of family of aspartic proteases. Same as other aspartic proteases, BACE1 is a bilobal enzyme, each lobe contributing a catalytic Asp residue, with an extended active site cleft localized between the two lobes of the molecule. The assay tests whether the molecule can bind to the BACE1 protein. Is this molecule effective to the assay?
+Decoder adapter: width=64, parameters=67136
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34856512
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 26.258544865995646
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 8.646197009831667
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 5.432556036859751
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.8633028715848923
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 1.1284396909177303
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.808055967092514
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.8744536489248276
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.864925917237997
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.7373673021793365
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.7892203740775585
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.7285220324993134
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.7359866201877594
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.7706636786460876
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.7375481277704239
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.7420536354184151
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.7346735931932926
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.6949954517185688
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.7660322412848473
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.6859259270131588
+train: {'score': 0}	val: {'score': 0.6967032967032967}	test: {'score': 0.7718657624760911}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.7165134884417057
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.7002738527953625
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.6964936628937721
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.7118623703718185
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.6965354755520821
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.7087549045681953
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.7087252959609032
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.7303573712706566
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.7023560144007206
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.6843039840459824
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.6736996509134769
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.6950499191880226
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.6801731586456299
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.6653456017374992
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.6566509306430817
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.6709749884903431
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.6379619762301445
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.6557980217039585
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.657643523067236
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.6699863895773888
+train: {'score': 0}	val: {'score': 0.6029304029304029}	test: {'score': 0.7496087636932707}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.6224644929170609
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.6266722343862057
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.6325069256126881
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.6350585203617811
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.6390240676701069
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.6470835544168949
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.6364315003156662
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.6603275630623102
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.6291000656783581
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.6421577855944633
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.6492814943194389
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.6322733648121357
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.6322538405656815
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.6380637809634209
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.6442415043711662
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.6650405600667
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.6439523249864578
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.6493588127195835
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.6277967970818281
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.6327877976000309
+train: {'score': 0}	val: {'score': 0.6223443223443224}	test: {'score': 0.7697791688402017}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.6169140301644802
+best train: {'score': 0}	val: {'score': 0.6967032967032967}	test: {'score': 0.7718657624760911}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/gift_dec/bace/seed8/results.csv

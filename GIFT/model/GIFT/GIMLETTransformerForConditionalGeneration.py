@@ -61,6 +61,23 @@ class GraphT5TransformerForConditionalGeneration(T5ForConditionalGeneration):
         self.encoder = GraphT5EncoderStack_dict[graph_args.transformer_backbone]\
             (encoder_config,graph_args, self.shared)
 
+        if hasattr(config, 'decoder_adapter_dim'):
+            raise ValueError("Legacy decoder-adapter checkpoint. Use the base GIMLET checkpoint to train encoder adapters.")
+        if hasattr(config, 'encoder_adapter_dim'):
+            if getattr(graph_args, 'use_graph_expert', False):
+                self.encoder.convert_to_graph_experts()
+            self.add_encoder_adapters(config.encoder_adapter_dim)
+
+    def add_encoder_adapters(self, bottleneck_dim=64):
+        self.encoder.add_adapters(bottleneck_dim)
+        self.config.encoder_adapter_dim = bottleneck_dim
+        self.config.graph_args['use_graph_expert'] = self.encoder.use_graph_expert
+        if self.config.tie_word_embeddings:
+            # Train the pretrained head without updating the decoder's shared embedding.
+            self.lm_head.weight = torch.nn.Parameter(self.lm_head.weight.detach().clone())
+            self.config.tie_word_embeddings = False
+            self.config.rescale_lm_head = True
+        self.decoder.requires_grad_(False)
 
     def forward(
         self,
@@ -186,7 +203,7 @@ class GraphT5TransformerForConditionalGeneration(T5ForConditionalGeneration):
             self.lm_head = self.lm_head.to(self.encoder.first_device)
             sequence_output = sequence_output.to(self.lm_head.weight.device)
 
-        if self.config.tie_word_embeddings:
+        if self.config.tie_word_embeddings or getattr(self.config, 'rescale_lm_head', False):
             # Rescale output before projecting on vocab
             # See https://github.com/tensorflow/mesh/blob/fa19d69eafc9a482aff0b59ddd96b025c0cb207d/mesh_tensorflow/transformer/transformer.py#L586
             sequence_output = sequence_output * (self.model_dim**-0.5)

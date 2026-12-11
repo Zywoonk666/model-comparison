@@ -1,0 +1,11 @@
+{"kind": "pretrained", "seq": 0, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 0, "flags": [false, false, true], "backbone": "T5Block", "adapters": "46057901be40a777c79e4589f4f8a1f08593a99f0fe18d561e189bbb436bfec9", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "1134486dfb40d6de0cf1341de15d59a2a3a07e685fe6cf6c2a6f035624a1dbfc", "gpu_rng": "62e6ffa7b32a092a60ef7f853dfae285cc1cfbd1fb3c0418c1bdafcbeefbcb97"}
+{"kind": "pretrained", "seq": 1, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 1, "flags": [false, false, true], "backbone": "T5Block", "adapters": "7ce89ad7908770d932e4478b11134605a50ffcfd6f2878f64b856eb9a88e910c", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "4061ac5bc1ba3df16667578c7cd3df046a2f6202509c45ae5993426f8ee7e059", "gpu_rng": "62e6ffa7b32a092a60ef7f853dfae285cc1cfbd1fb3c0418c1bdafcbeefbcb97"}
+{"kind": "first_batch", "seq": 1, "sha": "4ba4e0964f3fda7015004a813b64be0b95a3c1560f08d39242ba2cb10c47ca60"}
+{"kind": "mask", "seq": 1, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 4, "blocked": false}
+{"kind": "mask", "seq": 1, "layer": 5, "blocked": false}

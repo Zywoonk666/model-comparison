@@ -1,0 +1,1 @@
+Bottleneck probe {"samples": 152, "features": 64, "active_elements": 0, "active_features": 0, "min_active_per_sample": 0, "max_active_per_sample": 0, "bias_only_margin": -0.8134568929672241}

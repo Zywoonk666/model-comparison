@@ -4,11 +4,15 @@ from model.GIFT.GIMLETTransformerForConditionalGeneration import GraphT5Transfor
 from .graphormer.models.graphormer import base_architecture,graphormer_base_architecture,graphormer_slim_architecture,graphormer_large_architecture
 from .graphormer.models.graphormer_multitask import GraphormerModelMultiTask
 from .KVPLM.kvplm_model import prepare_kvplm_model
-from .MoMu.MoMu_Model import get_MoMu_model
 from .llm import LLM
 from transformers import OPTForCausalLM
 import torch.optim as optim
 from model.GIFT.gnn_model import GNN, GNN_graphpred
+def get_MoMu_model(*args, **kwargs):
+    from .MoMu.MoMu_Model import get_MoMu_model as build_model
+    return build_model(*args, **kwargs)
+
+
 GraphTransformer_dict={'gimlet':GraphT5TransformerForConditionalGeneration,'gint5':GraphT5TransformerForConditionalGeneration,'kvplm':prepare_kvplm_model,'momu':get_MoMu_model, 'galactica':OPTForCausalLM}
 
 
@@ -20,8 +24,21 @@ from transformers import (
 
 def get_model(args,graph_args,tokenizer):
     config = AutoConfig.from_pretrained(args.model_name_or_path)
+    adapter_tuning = getattr(args, 'few_shot_fashion', None) == 'adapter'
+    adapter_dim = getattr(args, 'adapter_dim', None)
+    saved_adapter_dim = getattr(config, 'encoder_adapter_dim', None)
+    if adapter_tuning or saved_adapter_dim is not None:
+        if args.transformer_backbone != 'gimlet':
+            raise ValueError('The GIFT encoder adapters require the gimlet backbone')
+        if adapter_dim is not None and saved_adapter_dim not in (None, adapter_dim):
+            raise ValueError('adapter_dim differs from the saved encoder adapter width')
+    if saved_adapter_dim is not None or hasattr(config, 'decoder_adapter_dim'):
+        # A saved GIFT adapter model includes its head, graph experts and their config.
+        return GraphT5TransformerForConditionalGeneration.from_pretrained(args.model_name_or_path, config=config)
+
     graph_dict = vars(graph_args)
     graph_dict['use_projector'] = getattr(args, 'use_projector', True)
+    graph_dict['alignment_mode'] = getattr(args, 'alignment_mode', 'sinkhorn')
     graph_dict['use_ot_alignment'] = getattr(args, 'use_ot_alignment', True)
     graph_dict['use_progressive_mask'] = getattr(args, 'use_progressive_mask', True)
     graph_dict['use_graph_expert'] = getattr(args, 'use_graph_expert', True)
@@ -82,6 +99,9 @@ def get_model(args,graph_args,tokenizer):
         and hasattr(model.encoder, 'convert_to_graph_experts')
     ):
         model.encoder.convert_to_graph_experts()
+
+    if adapter_tuning:
+        model.add_encoder_adapters(64 if adapter_dim is None else adapter_dim)
 
     return model
 

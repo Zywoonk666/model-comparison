@@ -9,12 +9,14 @@ from transformers.modeling_outputs import (
     BaseModelOutputWithPastAndCrossAttentions,
 )
 from .GraphExpertEncoderLayer import GraphExpertEncoderLayer
+from .adapter import BottleneckAdapter
 from model.graphormer.modules.graphormer_graph_encoder import GraphEncoder
 
 logger = logging.get_logger(__name__)
 
 
-def compute_optimal_transport_plan(hidden_states, hidden_states_graph_mapped, epsilon=0.1, n_iters=100):
+def compute_optimal_transport_plan(hidden_states, hidden_states_graph_mapped, epsilon=0.1, n_iters=100,
+                                   text_mask=None, graph_mask=None):
     """
     Compute optimal transport plan T.
     
@@ -23,19 +25,42 @@ def compute_optimal_transport_plan(hidden_states, hidden_states_graph_mapped, ep
         hidden_states_graph_mapped: Graph features H_m, shape [Batch, Graph_Len, Dim]
         epsilon: Entropy regularization coefficient (controls smoothness, smaller is harder to converge)
         n_iters: Sinkhorn iteration times
+        text_mask: [Batch, Text_Len], True/1 for valid text positions.
+        graph_mask: [Batch, Graph_Len], True/1 for valid graph positions,
+            including the virtual graph token. None means all positions are valid.
         
     Returns:
-        T: Optimal transport assignment plan matrix, shape [Batch, Text_Len, Graph_Len]
+        T: Optimal transport assignment plan matrix, shape [Batch, Text_Len, Graph_Len].
+            Padding has zero mass; each valid side has total mass one.
+        C: Cosine transport costs.
     """
     B, N_t, Dim = hidden_states.shape
     _, N_m, _ = hidden_states_graph_mapped.shape
+    if epsilon <= 0 or n_iters < 1:
+        raise ValueError("OT requires epsilon > 0 and n_iters >= 1")
+
+    def valid_positions(mask, shape, name):
+        if mask is None:
+            mask = torch.ones(shape, dtype=torch.bool, device=hidden_states.device)
+        else:
+            if tuple(mask.shape) != shape:
+                raise ValueError("{} must have shape {}".format(name, shape))
+            mask = mask.to(device=hidden_states.device, dtype=torch.bool)
+        if not mask.any(dim=1).all():
+            raise ValueError("{} requires at least one valid position per sample".format(name))
+        return mask
+
+    text_mask = valid_positions(text_mask, (B, N_t), "text_mask")
+    graph_mask = valid_positions(graph_mask, (B, N_m), "graph_mask")
+    # Keep the exponential kernel and normalization stable in mixed precision.
+    work_dtype = torch.float32 if hidden_states.dtype in (torch.float16, torch.bfloat16) else hidden_states.dtype
 
     # ==========================================
     # Step 1: Compute local transport cost matrix C
     # ==========================================
     # L2 normalize features on the last dimension
-    Ht_norm = F.normalize(hidden_states, p=2, dim=-1)           # [B, N_t, Dim]
-    Hm_norm = F.normalize(hidden_states_graph_mapped, p=2, dim=-1) # [B, N_m, Dim]
+    Ht_norm = F.normalize(hidden_states.to(work_dtype).masked_fill(~text_mask.unsqueeze(-1), 0), p=2, dim=-1)
+    Hm_norm = F.normalize(hidden_states_graph_mapped.to(work_dtype).masked_fill(~graph_mask.unsqueeze(-1), 0), p=2, dim=-1)
 
     # Compute cosine similarity via matrix multiplication: cos(h^t_i, h^m_j)
     # Result shape: [B, N_t, N_m]
@@ -44,32 +69,50 @@ def compute_optimal_transport_plan(hidden_states, hidden_states_graph_mapped, ep
     # Compute cost matrix: C_{ij} = 1 - cos(h^t_i, h^m_j)
     C = 1.0 - cos_sim
 
-    mu = torch.empty(B, N_t, dtype=C.dtype, device=C.device).fill_(1.0 / N_t) # Text side distribution
-    nu = torch.empty(B, N_m, dtype=C.dtype, device=C.device).fill_(1.0 / N_m) # Graph side distribution
+    # Uniform marginals over VALID positions only, independently per sample.
+    mu = text_mask.to(C.dtype) / text_mask.sum(dim=1, keepdim=True)
+    nu = graph_mask.to(C.dtype) / graph_mask.sum(dim=1, keepdim=True)
 
     # ==========================================
     # Step 2: Use Sinkhorn algorithm to solve for T
     # ==========================================
     # Compute Kernel matrix: exp(-C / epsilon)
     K = torch.exp(-C / epsilon)
+    valid_pairs = text_mask.unsqueeze(2) & graph_mask.unsqueeze(1)
+    K = K.masked_fill(~valid_pairs, 0)
 
     # Initialize dual variables u and v
-    u = torch.empty(B, N_t, dtype=C.dtype, device=C.device).fill_(1.0 / N_t)
-    v = torch.empty(B, N_m, dtype=C.dtype, device=C.device).fill_(1.0 / N_m)
+    u = mu
+    v = nu
+    min_denominator = torch.finfo(K.dtype).tiny
 
     # Sinkhorn iterations to find optimal solution
     with torch.no_grad():
         for _ in range(n_iters):
             # Update u
-            u = mu / torch.bmm(K, v.unsqueeze(2)).squeeze(2)
+            u = mu / torch.bmm(K, v.unsqueeze(2)).squeeze(2).clamp_min(min_denominator)
             # Update v
-            v = nu / torch.bmm(K.transpose(1, 2), u.unsqueeze(2)).squeeze(2)
+            v = nu / torch.bmm(K.transpose(1, 2), u.unsqueeze(2)).squeeze(2).clamp_min(min_denominator)
 
     # Compute final optimal transport assignment matrix T
     # T_{ij} = u_i * K_{ij} * v_j
     T = u.unsqueeze(2) * K * v.unsqueeze(1)
 
-    return T, C
+    return T.to(hidden_states.dtype), C
+
+
+def shared_instruction_message(text, text_mask, graph_mask):
+    """Apply the independent coupling mu * nu without building a transport matrix."""
+    text_mask = text_mask.bool()
+    graph_mask = graph_mask.bool()
+    lengths = text_mask.sum(1, keepdim=True)
+    sizes = graph_mask.sum(1, keepdim=True)
+    if (lengths == 0).any() or (sizes == 0).any():
+        raise ValueError("Alignment requires at least one valid position on each side")
+    work_dtype = torch.float32 if text.dtype in (torch.float16, torch.bfloat16) else text.dtype
+    summary = text.masked_fill(~text_mask.unsqueeze(-1), 0).sum(1, dtype=work_dtype)
+    summary = summary / lengths / sizes
+    return (summary.unsqueeze(1) * graph_mask.unsqueeze(-1)).to(text.dtype)
 
 
 class ResMLPBlock(nn.Module):
@@ -133,6 +176,7 @@ class DeepGraphProjector(nn.Module):
 class GIMLETEncoderStack(T5Stack):
     def __init__(self, config, graph_args,embed_tokens=None):
         super().__init__(config,embed_tokens=embed_tokens)
+        self.adapters = nn.ModuleList()
         #print("GIMLETEncoderStack_init's graph_args:", graph_args)
         #print("GIMLETEncoderStack_init's projector_dropout:", getattr(graph_args, 'projector_dropout', 0.1))
         #print("GIMLETEncoderStack_init's use_ot_alignment:", getattr(graph_args, 'use_ot_alignment', False))
@@ -169,6 +213,10 @@ class GIMLETEncoderStack(T5Stack):
         self.t5_compute_bias = self.block[0].layer[0].SelfAttention.compute_bias
 
         self.use_ot_alignment = getattr(graph_args, 'use_ot_alignment', False)
+        self.alignment_mode = getattr(graph_args, 'alignment_mode', 'sinkhorn')
+        if self.alignment_mode not in ('sinkhorn', 'broadcast', 'fixed_mix', 'learned_mix'):
+            raise ValueError('Unknown alignment mode: {}'.format(self.alignment_mode))
+        self.alignment_mix_logits = nn.Parameter(torch.zeros(2)) if self.alignment_mode == 'learned_mix' else None
 
         # Disable progressive decoupling, reduce mask impact
         self.use_progressive_mask = getattr(graph_args, "use_progressive_mask", False)
@@ -188,6 +236,24 @@ class GIMLETEncoderStack(T5Stack):
             activation=act_fn,
             dropout=self.projector_dropout
         )
+
+    def add_adapters(self, bottleneck_dim):
+        # Keep the final adapter and the subsequent training RNG aligned with
+        # the single-adapter experiment. Each earlier block gets its own weights.
+        def make_adapter():
+            return BottleneckAdapter(self.config.d_model, bottleneck_dim).to(self.embed_tokens.weight)
+
+        last = make_adapter()
+        with torch.random.fork_rng(devices=[]):
+            self.adapters = nn.ModuleList([make_adapter() for _ in self.block[:-1]] + [last])
+
+    def apply_block_adapter(self, index, hidden_states):
+        if self.adapters:
+            adapter = self.adapters[index]
+            if self.model_parallel:
+                adapter.to(hidden_states.device)
+            return adapter(hidden_states)
+        return hidden_states
 
     def convert_to_graph_experts(self):
         """Replace T5 encoder blocks with graph experts after copying weights."""
@@ -381,7 +447,8 @@ class GIMLETEncoderStack(T5Stack):
 
         # Assuming 12 layers in total, e.g. keep first 8 layers masked, and unmask last 4 layers
         total_layers = len(self.block)
-        relax_layer_idx = int(total_layers * 0.8) if self.use_progressive_mask else int(total_layers)
+        shallow_layers = int(total_layers * 0.8)
+        relax_layer_idx = shallow_layers if self.use_progressive_mask else total_layers
 
 
         for i, (layer_module, past_key_value) in enumerate(zip(self.block, past_key_values)):
@@ -416,27 +483,25 @@ class GIMLETEncoderStack(T5Stack):
             hidden_states_graph_mapped = hidden_state_graph.transpose(0, 1)
 
             if self.use_ot_alignment:
-                #text_weights = self.text_weight_proj(hidden_states).squeeze(-1)
-                #mu = torch.softmax(text_weights, dim=-1)
+                graph_mask = ~padding_mask_graph.bool()
+                if self.alignment_mode == 'broadcast':
+                    message = shared_instruction_message(hidden_states, attention_mask, graph_mask)
+                else:
+                    plan, _ = compute_optimal_transport_plan(
+                        hidden_states, hidden_states_graph_mapped,
+                        text_mask=attention_mask, graph_mask=graph_mask,
+                    )
+                    values = hidden_states.masked_fill(~attention_mask.bool().unsqueeze(-1), 0)
+                    message = torch.bmm(plan.transpose(1, 2), values)
+                    if self.alignment_mode in ('fixed_mix', 'learned_mix'):
+                        shared = shared_instruction_message(hidden_states, attention_mask, graph_mask)
+                        fraction = 0.5
+                        if self.alignment_mode == 'learned_mix':
+                            fraction = self.alignment_mix_logits[int(i >= shallow_layers)].sigmoid().to(message.dtype)
+                        message = torch.lerp(shared, message, fraction)
+                hidden_states_graph_mapped = hidden_states_graph_mapped + message
+            hidden_states_merged = torch.cat([hidden_states_graph_mapped, hidden_states], dim=1)
 
-                #graph_weights = self.graph_weight_proj(hidden_states_graph_mapped).squeeze(-1)
-                #nu = torch.softmax(graph_weights, dim=-1)
-
-                T, C = compute_optimal_transport_plan(hidden_states, hidden_states_graph_mapped)
-                multi_token_reps = torch.bmm(T.transpose(1, 2), hidden_states)
-                enhanced_graph_states = hidden_states_graph_mapped + multi_token_reps
-
-                
-
-                hidden_states_merged = torch.cat([enhanced_graph_states, hidden_states], dim=1)
-
-                #T2, C2 = compute_optimal_transport_plan(hidden_states_graph_mapped, hidden_states)
-                #multi_token_reps2 = torch.bmm(T2.transpose(1, 2), hidden_states_graph_mapped)
-                #enhanced_text_states = hidden_states + multi_token_reps2
-                #hidden_states_merged = torch.cat([enhanced_graph_states, enhanced_text_states], dim=1)                
-            else:
-                hidden_states_merged = torch.cat([hidden_states_graph_mapped, hidden_states], 1)
-                
             attention_mask_merged = torch.cat([attention_mask_graph.unsqueeze(1).unsqueeze(1), extended_attention_mask], 3)
 
             if self.gradient_checkpointing and self.training:
@@ -504,7 +569,7 @@ class GIMLETEncoderStack(T5Stack):
                 layer_outputs = layer_outputs[:1] + (None,) + layer_outputs[1:]
 
             hidden_states_merged, present_key_value_state = layer_outputs[:2]
-
+            hidden_states_merged = self.apply_block_adapter(i, hidden_states_merged)
             hidden_states = hidden_states_merged[:, hidden_states_graph_mapped.shape[1]:, :]
             # transpose again for consistance
             hidden_state_graph=(hidden_states_merged[:, 0:hidden_states_graph_mapped.shape[1], :]).transpose(0, 1)
@@ -696,7 +761,7 @@ class GIMLETEncoderStack(T5Stack):
                 layer_outputs = layer_outputs[:1] + (None,) + layer_outputs[1:]
 
             hidden_states_merged, present_key_value_state = layer_outputs[:2]
-
+            hidden_states_merged = self.apply_block_adapter(i, hidden_states_merged)
             hidden_states = hidden_states_merged
             # transpose again for consistance
             hidden_state_graph=hidden_states_merged.transpose(0, 1)

@@ -1,0 +1,11 @@
+{"kind": "pretrained", "seq": 0, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 0, "flags": [false, true, true], "backbone": "GraphExpertEncoderLayer", "adapters": "0becc4fc516bdcceedbdbb10c75410d6869bc91101a7804a12df1cf652ef1177", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "fdc2cc76d6cb7b394d86c4981d27e013f0084b378392d38bbf9d087066179a9e", "gpu_rng": "4a787e4ffe429ab2a07f34f3a603f406a0127baf2ffb53652c858d2938eee68e"}
+{"kind": "pretrained", "seq": 1, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 1, "flags": [false, true, true], "backbone": "GraphExpertEncoderLayer", "adapters": "960f3239af380605a9a13bbfc373d499d8edd7623de7200611eaaf3cc94d9ee5", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "751068f0e1d071dfa463700e15928c180727840546b6fdb2e67447b35dc7573c", "gpu_rng": "4a787e4ffe429ab2a07f34f3a603f406a0127baf2ffb53652c858d2938eee68e"}
+{"kind": "first_batch", "seq": 1, "sha": "fc2df9985cdac95aa38046b1a8cef862003008e36f3438fc8764299f00fc7091"}
+{"kind": "mask", "seq": 1, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 4, "blocked": false}
+{"kind": "mask", "seq": 1, "layer": 5, "blocked": false}

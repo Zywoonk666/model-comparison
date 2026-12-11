@@ -8,6 +8,7 @@ GIFT 原有脚本的准确名称为 `run_experiments.sh`（复数）。
 | 仓库 | 推荐比较入口 | 更新的参数 |
 | --- | --- | --- |
 | GIFT | `bash run_gift_comparison.sh` | `innovation`：head、projector、graph expert |
+| GIFT（六层 encoder adapter） | `bash run_experiments.sh --variant gift_adapter` | 各图文 encoder block 的独立 adapter、预测头、projector 和 graph expert |
 | GIMLET-original | `bash run_experiments.sh` | `linear`：lm_head，包含 T5 共享嵌入权重 |
 | GIMLET-adapter | `bash run_experiments.sh` | `adapter`：各层 Adapter 与 lm_head，默认瓶颈 64 |
 | Graph2Token | `bash run_experiments.sh` | 原 Graph2Token 可训练模块，LLM 与 mapping 冻结 |
@@ -115,6 +116,7 @@ micro batch=16，累积 8 次；按 GIFT 实际代码在第 19/39/59 轮评估�
 | 模型 | 默认结果目录（相对各自仓库） |
 | --- | --- |
 | GIFT | `cache/baselines/gift/shot128_seed6/` |
+| GIFT（六层 encoder adapter） | `cache/baselines/gift_adapter_encoder/shot128_seed6/` |
 | GIMLET-original | `cache/baselines/gimlet_original/shot128_seed6/` |
 | GIMLET-adapter | `cache/baselines/gimlet_adapter/shot128_seed6/` |
 | Graph2Token | `cache/baselines/graph2token/shot128_seed6/` |

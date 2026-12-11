@@ -1,0 +1,139 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-original/downstream_test.py:332: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=8, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='bbbp', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='linear', few_shot_prompt_fashion='traversal', output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/original/bbbp/seed8/results.csv', comparison_protocol_dir='/root/.cache/gift-study/formal-protocol', data_root='/root/.cache/gift-study/property_data')
+BBPB(2039)
+Data(edge_attr=[40, 2], edge_index=[2, 40], x=[20, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[46, 2], edge_index=[2, 46], x=[23, 2], y=[1, 1])
+label split:  0
+Shared protocol: b396cf3945721127edd7570a5ad517ed86739eee05f49644f2d75e30b828313d
+In general, molecules that passively diffuse across the brain blood barrier have the molecular weight less than 500, with a LogP of 2-4, and no more than five hydrogen bond donors or acceptors. Does the molecule adhere to the three rules or not?
+Epoch: 1
+Loss: 1.4276048764586449
+Epoch: 2
+Loss: 1.3377695940434933
+Epoch: 3
+Loss: 1.330175656825304
+Epoch: 4
+Loss: 1.314759999513626
+Epoch: 5
+Loss: 1.260716512799263
+Epoch: 6
+Loss: 1.1924891099333763
+Epoch: 7
+Loss: 1.2042972669005394
+Epoch: 8
+Loss: 1.1040749214589596
+Epoch: 9
+Loss: 1.0026896446943283
+Epoch: 10
+Loss: 1.0137770548462868
+Epoch: 11
+Loss: 1.0158878490328789
+Epoch: 12
+Loss: 0.9941461086273193
+Epoch: 13
+Loss: 0.952026829123497
+Epoch: 14
+Loss: 0.9095123969018459
+Epoch: 15
+Loss: 0.8495506346225739
+Epoch: 16
+Loss: 0.8910609316080809
+Epoch: 17
+Loss: 0.8761777020990849
+Epoch: 18
+Loss: 0.9087141118943691
+Epoch: 19
+Loss: 0.9230507761240005
+train: {'score': 0}	val: {'score': 0.9056058946529921}	test: {'score': 0.6217206790123456}
+
+Epoch: 20
+Loss: 0.8306331634521484
+Epoch: 21
+Loss: 0.8447375558316708
+Epoch: 22
+Loss: 0.8065357599407434
+Epoch: 23
+Loss: 0.7753229700028896
+Epoch: 24
+Loss: 0.855492377653718
+Epoch: 25
+Loss: 0.7976236138492823
+Epoch: 26
+Loss: 0.8391985949128866
+Epoch: 27
+Loss: 0.8063358198851347
+Epoch: 28
+Loss: 0.8423283938318491
+Epoch: 29
+Loss: 0.8117121625691652
+Epoch: 30
+Loss: 0.7315570525825024
+Epoch: 31
+Loss: 0.7767540281638503
+Epoch: 32
+Loss: 0.7664481811225414
+Epoch: 33
+Loss: 0.7814983874559402
+Epoch: 34
+Loss: 0.7486358787864447
+Epoch: 35
+Loss: 0.7396422326564789
+Epoch: 36
+Loss: 0.7395647335797548
+Epoch: 37
+Loss: 0.7313857264816761
+Epoch: 38
+Loss: 0.7854573149234056
+Epoch: 39
+Loss: 0.7761286683380604
+train: {'score': 0}	val: {'score': 0.9153639350791596}	test: {'score': 0.6352237654320988}
+
+Epoch: 40
+Loss: 0.7455422766506672
+Epoch: 41
+Loss: 0.6982002928853035
+Epoch: 42
+Loss: 0.7105012517422438
+Epoch: 43
+Loss: 0.7641740925610065
+Epoch: 44
+Loss: 0.7263660300523043
+Epoch: 45
+Loss: 0.7524599954485893
+Epoch: 46
+Loss: 0.7594558261334896
+Epoch: 47
+Loss: 0.7087724637240171
+Epoch: 48
+Loss: 0.7387351449579
+Epoch: 49
+Loss: 0.6832018587738276
+Epoch: 50
+Loss: 0.7094041761010885
+Epoch: 51
+Loss: 0.6773079298436642
+Epoch: 52
+Loss: 0.7029377352446318
+Epoch: 53
+Loss: 0.6885167900472879
+Epoch: 54
+Loss: 0.687420129776001
+Epoch: 55
+Loss: 0.6759414095431566
+Epoch: 56
+Loss: 0.7333550751209259
+Epoch: 57
+Loss: 0.6977759078145027
+Epoch: 58
+Loss: 0.6753085749223828
+Epoch: 59
+Loss: 0.6883994117379189
+train: {'score': 0}	val: {'score': 0.9218361047495769}	test: {'score': 0.6477623456790124}
+
+Epoch: 60
+Loss: 0.6770075168460608
+best train: {'score': 0}	val: {'score': 0.9218361047495769}	test: {'score': 0.6477623456790124}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/original/bbbp/seed8/results.csv

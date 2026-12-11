@@ -1,0 +1,145 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-adapter/downstream_test.py:343: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=6, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='esol', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='adapter', few_shot_prompt_fashion='traversal', adapter_dim=64, output_model_dir='', output_result_to_file='/root/.cache/gimlet-seed6-retest/raw/enc6/esol/seed6/results.csv', comparison_protocol_dir='/root/model-comparison/GIFT/cache/graph2token_protocol', data_root='/root/.cache/gift-study/property_data')
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.5.norm.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.1.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.1.norm.weight', 'encoder.adapters.0.up.bias', 'encoder.adapters.0.up.weight', 'encoder.adapters.0.norm.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.2.norm.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.3.norm.bias', 'encoder.adapters.4.down.bias', 'encoder.adapters.4.up.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.3.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.3.norm.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+ESOL(1128)
+Data(edge_attr=[68, 2], edge_index=[2, 68], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 1])
+label split:  0
+Shared protocol: 9ed791f5c52451f40096f16af5aa700064e26796324113aaf1002fef4e6c11dd
+Solubility (logS) can be approximated by negative LogP -0.01 * (MPt – 25) + 0.5 . Can you approximate the logS of this molecule by its negative logP and MPt?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.5.norm.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.1.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.1.norm.weight', 'encoder.adapters.0.up.bias', 'encoder.adapters.0.up.weight', 'encoder.adapters.0.norm.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.2.norm.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.3.norm.bias', 'encoder.adapters.4.down.bias', 'encoder.adapters.4.up.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.3.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.3.norm.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 1.3961777881700166
+Epoch: 2
+Loss: 1.3360345679886487
+Epoch: 3
+Loss: 1.307805355714292
+Epoch: 4
+Loss: 1.2753822389914065
+Epoch: 5
+Loss: 1.2729123830795288
+Epoch: 6
+Loss: 1.2496104191760629
+Epoch: 7
+Loss: 1.2316391224763832
+Epoch: 8
+Loss: 1.2239088744533306
+Epoch: 9
+Loss: 1.21620262642296
+Epoch: 10
+Loss: 1.2040573455849473
+Epoch: 11
+Loss: 1.189709685286697
+Epoch: 12
+Loss: 1.1911729963458315
+Epoch: 13
+Loss: 1.1892008830089957
+Epoch: 14
+Loss: 1.1747106848930826
+Epoch: 15
+Loss: 1.1720485784569565
+Epoch: 16
+Loss: 1.1643791101416763
+Epoch: 17
+Loss: 1.1572429233667803
+Epoch: 18
+Loss: 1.1545895800298573
+Epoch: 19
+Loss: 1.1441635538120658
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 1.1863479614257812, 'corrcoef': 0.8381781040258008, 'R-Square': 0.6380278316842203, 'score': 1.1863479614257812}	test: {'ratio': 1.0, 'RMSE': 0.9416499733924866, 'corrcoef': 0.9214371573572854, 'R-Square': 0.7939578404838573, 'score': 0.9416499733924866}
+
+Epoch: 20
+Loss: 1.1457271551599308
+Epoch: 21
+Loss: 1.1338412786016658
+Epoch: 22
+Loss: 1.1279916641663532
+Epoch: 23
+Loss: 1.1297551502986831
+Epoch: 24
+Loss: 1.1149037127592125
+Epoch: 25
+Loss: 1.1145931725599327
+Epoch: 26
+Loss: 1.1175584963389806
+Epoch: 27
+Loss: 1.101323547411938
+Epoch: 28
+Loss: 1.0892273211965755
+Epoch: 29
+Loss: 1.1072567117457488
+Epoch: 30
+Loss: 1.0945598531742484
+Epoch: 31
+Loss: 1.0931743018481197
+Epoch: 32
+Loss: 1.0823473979015739
+Epoch: 33
+Loss: 1.0727386474609375
+Epoch: 34
+Loss: 1.0778269244700063
+Epoch: 35
+Loss: 1.0599079351035916
+Epoch: 36
+Loss: 1.057242600285277
+Epoch: 37
+Loss: 1.0600626261866823
+Epoch: 38
+Loss: 1.0466934722297045
+Epoch: 39
+Loss: 1.0412362193574711
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 1.1445859670639038, 'corrcoef': 0.8363176799104217, 'R-Square': 0.6652245968216963, 'score': 1.1445859670639038}	test: {'ratio': 1.0, 'RMSE': 1.0328255891799927, 'corrcoef': 0.8979857867989047, 'R-Square': 0.7482215321089968, 'score': 1.0328255891799927}
+
+Epoch: 40
+Loss: 1.0373997615308177
+Epoch: 41
+Loss: 1.037275719399355
+Epoch: 42
+Loss: 1.0291267828065522
+Epoch: 43
+Loss: 1.0253321577091605
+Epoch: 44
+Loss: 1.014255510301006
+Epoch: 45
+Loss: 1.0185632133970455
+Epoch: 46
+Loss: 1.0043689535588634
+Epoch: 47
+Loss: 1.0152003923240973
+Epoch: 48
+Loss: 0.9991866605622428
+Epoch: 49
+Loss: 0.9950534859482123
+Epoch: 50
+Loss: 0.9864019496100289
+Epoch: 51
+Loss: 0.9764618155907612
+Epoch: 52
+Loss: 0.9732384535731101
+Epoch: 53
+Loss: 0.9631872396079861
+Epoch: 54
+Loss: 0.9575117875118645
+Epoch: 55
+Loss: 0.9626936170519614
+Epoch: 56
+Loss: 0.9575899571788554
+Epoch: 57
+Loss: 0.9407304245598462
+Epoch: 58
+Loss: 0.9375437522421077
+Epoch: 59
+Loss: 0.9362860358491236
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 1.3228485584259033, 'corrcoef': 0.7793140849471766, 'R-Square': 0.5555554881103055, 'score': 1.3228485584259033}	test: {'ratio': 1.0, 'RMSE': 1.3448971509933472, 'corrcoef': 0.8156501096082502, 'R-Square': 0.5841631002782913, 'score': 1.3448971509933472}
+
+Epoch: 60
+Loss: 0.9319189312506695
+best train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 1.1445859670639038, 'corrcoef': 0.8363176799104217, 'R-Square': 0.6652245968216963, 'score': 1.1445859670639038}	test: {'ratio': 1.0, 'RMSE': 1.0328255891799927, 'corrcoef': 0.8979857867989047, 'R-Square': 0.7482215321089968, 'score': 1.0328255891799927}
+Outputing result to file /root/.cache/gimlet-seed6-retest/raw/enc6/esol/seed6/results.csv

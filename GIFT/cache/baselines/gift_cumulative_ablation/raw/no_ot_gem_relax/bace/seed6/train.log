@@ -1,0 +1,139 @@
+Total Trainable Model size: 39681176
+BACE(1513)
+Data(edge_attr=[70, 2], edge_index=[2, 70], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[66, 2], edge_index=[2, 66], x=[31, 2], y=[1, 1])
+label split:  0
+Shared protocol: 9bd2732ba868d50fed0ed550508a65b6fc44e03f001da56b34476bc6960d5ab2
+BACE1 is an aspartic-acid protease important in the pathogenesis of Alzheimer's disease, and in the formation of myelin sheaths. BACE1 is a member of family of aspartic proteases. Same as other aspartic proteases, BACE1 is a bilobal enzyme, each lobe contributing a catalytic Asp residue, with an extended active site cleft localized between the two lobes of the molecule. The assay tests whether the molecule can bind to the BACE1 protein. Is this molecule effective to the assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 1.425057228654623
+Epoch: 2
+Loss: 0.9860233776271343
+Epoch: 3
+Loss: 0.7491514161229134
+Epoch: 4
+Loss: 0.7625109739601612
+Epoch: 5
+Loss: 0.7643246352672577
+Epoch: 6
+Loss: 0.7307873032987118
+Epoch: 7
+Loss: 0.7009548246860504
+Epoch: 8
+Loss: 0.7484519444406033
+Epoch: 9
+Loss: 0.7083806917071342
+Epoch: 10
+Loss: 0.7542909644544125
+Epoch: 11
+Loss: 0.7011896297335625
+Epoch: 12
+Loss: 0.6980966217815876
+Epoch: 13
+Loss: 0.7116546258330345
+Epoch: 14
+Loss: 0.7311701439321041
+Epoch: 15
+Loss: 0.6920332349836826
+Epoch: 16
+Loss: 0.6987506560981274
+Epoch: 17
+Loss: 0.6826833300292492
+Epoch: 18
+Loss: 0.6949850879609585
+Epoch: 19
+Loss: 0.6970613300800323
+train: {'score': 0}	val: {'score': 0.694871794871795}	test: {'score': 0.7708224656581464}
+
+Epoch: 20
+Loss: 0.7184267602860928
+Epoch: 21
+Loss: 0.7000072337687016
+Epoch: 22
+Loss: 0.6888589449226856
+Epoch: 23
+Loss: 0.6906444244086742
+Epoch: 24
+Loss: 0.6917604021728039
+Epoch: 25
+Loss: 0.7025019004940987
+Epoch: 26
+Loss: 0.6852465234696865
+Epoch: 27
+Loss: 0.6661839187145233
+Epoch: 28
+Loss: 0.6651573292911053
+Epoch: 29
+Loss: 0.6797880120575428
+Epoch: 30
+Loss: 0.6743374355137348
+Epoch: 31
+Loss: 0.6571543328464031
+Epoch: 32
+Loss: 0.6544186435639858
+Epoch: 33
+Loss: 0.6725047715008259
+Epoch: 34
+Loss: 0.6554790772497654
+Epoch: 35
+Loss: 0.654790360480547
+Epoch: 36
+Loss: 0.643599234521389
+Epoch: 37
+Loss: 0.6472534164786339
+Epoch: 38
+Loss: 0.6357610896229744
+Epoch: 39
+Loss: 0.6601290740072727
+train: {'score': 0}	val: {'score': 0.63992673992674}	test: {'score': 0.7758650669448792}
+
+Epoch: 40
+Loss: 0.6145352944731712
+Epoch: 41
+Loss: 0.6457280926406384
+Epoch: 42
+Loss: 0.6385860033333302
+Epoch: 43
+Loss: 0.6329943425953388
+Epoch: 44
+Loss: 0.623320959508419
+Epoch: 45
+Loss: 0.6348574794828892
+Epoch: 46
+Loss: 0.6317937076091766
+Epoch: 47
+Loss: 0.6161314118653536
+Epoch: 48
+Loss: 0.6137949414551258
+Epoch: 49
+Loss: 0.6270816903561354
+Epoch: 50
+Loss: 0.6017995625734329
+Epoch: 51
+Loss: 0.6029595024883747
+Epoch: 52
+Loss: 0.5921833943575621
+Epoch: 53
+Loss: 0.5915619507431984
+Epoch: 54
+Loss: 0.6166751179844141
+Epoch: 55
+Loss: 0.628103805705905
+Epoch: 56
+Loss: 0.6938396636396646
+Epoch: 57
+Loss: 0.6669709831476212
+Epoch: 58
+Loss: 0.628045218065381
+Epoch: 59
+Loss: 0.6883608624339104
+train: {'score': 0}	val: {'score': 0.6432234432234433}	test: {'score': 0.7756911841418883}
+
+Epoch: 60
+Loss: 0.6298394091427326
+best train: {'score': 0}	val: {'score': 0.694871794871795}	test: {'score': 0.7708224656581464}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/bace/seed6/result.csv

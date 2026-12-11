@@ -1,0 +1,146 @@
+{
+  "dataset": "tox21",
+  "command": [
+    "/root/.cache/gift-study/venv/bin/python",
+    "downstream_test.py",
+    "--transformer_backbone",
+    "gimlet",
+    "--model_name_or_path",
+    "haitengzhao/gimlet",
+    "--tokenizer_name",
+    "t5-small",
+    "--dataset",
+    "tox21",
+    "--few_shot_fashion",
+    "adapter",
+    "--few_shot",
+    "128",
+    "--runseed",
+    "6",
+    "--seed",
+    "42",
+    "--split",
+    "scaffold",
+    "--batch_size",
+    "128",
+    "--grad_accum_step",
+    "8",
+    "--lr",
+    "0.01",
+    "--decay",
+    "0.0",
+    "--epochs",
+    "60",
+    "--test_interval",
+    "20",
+    "--task_policy",
+    "traversal",
+    "--prompt_policy",
+    "traversal",
+    "--prompt_file",
+    "selected_prompt_downstream_task.json",
+    "--few_shot_prompt_fashion",
+    "traversal",
+    "--transform_in_collator",
+    "--no_eval_train",
+    "--comparison_protocol_dir",
+    "/root/model-comparison/GIFT/cache/graph2token_protocol",
+    "--output_result_to_file",
+    "/root/.cache/gift-sequential-ablation/raw/full/tox21/seed6/result.csv",
+    "--adapter_dim",
+    "64",
+    "--alignment_mode",
+    "sinkhorn",
+    "--use_projector",
+    "True",
+    "--use_ot_alignment",
+    "True",
+    "--use_progressive_mask",
+    "True",
+    "--use_graph_expert",
+    "True",
+    "--projector_dropout",
+    "0.5",
+    "--projector_blocks",
+    "2",
+    "--projector_act",
+    "relu",
+    "--data_root",
+    "/root/.cache/gift-study/property_data",
+    "--disable_tqdm"
+  ],
+  "settings": {
+    "few_shot": 128,
+    "runseed": 6,
+    "seed": 42,
+    "split": "scaffold",
+    "fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "batch_size": 128,
+    "grad_accum_step": 8,
+    "epochs": 60,
+    "test_interval": 20,
+    "eval_epochs": [
+      19,
+      39,
+      59
+    ],
+    "lr": 0.01,
+    "weight_decay": 0.0,
+    "optimizer": "Adam",
+    "regression_metric": "residual_std_ddof1"
+  },
+  "manifests": [
+    {
+      "task": 0,
+      "protocol_sha256": "0ea1bafdc3fc80df60b3b0501553e8a4704d3aa4302695e84d7107c2d414bf93"
+    },
+    {
+      "task": 1,
+      "protocol_sha256": "ab5181d3cc909dfc275519240104d87b122757d6edfb04d1a1f29c1e722a6964"
+    },
+    {
+      "task": 2,
+      "protocol_sha256": "b90f86bb7b9fe6448e3e05202f6ba164e987fea18509cc5e0a8c0b454df279a8"
+    },
+    {
+      "task": 3,
+      "protocol_sha256": "2d6a0346c5d1838e63512dc296c71c4f045a5c75705cf8c28eb81c6f3f96f89c"
+    },
+    {
+      "task": 4,
+      "protocol_sha256": "e73c315a95e3a3ec5f07d64eae32837032105e09fdbfe4c6e926a63d2cae912d"
+    },
+    {
+      "task": 5,
+      "protocol_sha256": "1f3675300fcbae4ff9526ef7964386780af87b9bcd78e4b10985b006b895974e"
+    },
+    {
+      "task": 6,
+      "protocol_sha256": "efbff72488fbc8c321c46ec8684c66e2492045ac626a1ca1f23f7f1079f6ca66"
+    },
+    {
+      "task": 7,
+      "protocol_sha256": "b687224293d69ed4c7646d31e6fc8e41bd5285be6384ea483274e6bdcbd67bf5"
+    },
+    {
+      "task": 8,
+      "protocol_sha256": "e9f49cdc075625e14fa6e8ead62f9c750d8b3f56ec3a17326d24d85c4d26ab08"
+    },
+    {
+      "task": 9,
+      "protocol_sha256": "ca1ef398203ab82033f4ba02e21e52ab0666876be65f7e961679bb6a8d9b0297"
+    },
+    {
+      "task": 10,
+      "protocol_sha256": "09d9430061399f60b9199899bf9ced9c0ba7505e1ecaaeeee4cda7fe3aa0b74a"
+    },
+    {
+      "task": 11,
+      "protocol_sha256": "7d4ec339ce1e9be472c610b8748b3ffe1d8d5126de97428ffd5db37bacc9516a"
+    }
+  ]
+}

@@ -14,18 +14,30 @@ import sys
 from comparison_protocol import load_task
 
 DATASETS = ["bace", "hiv", "bbbp", "tox21", "esol", "freesolv"]
-VARIANTS = {"gift": "innovation", "gimlet_original": "linear", "gimlet_adapter": "adapter"}
+VARIANTS = {"gift": "innovation", "gift_adapter": "adapter", "gimlet_original": "linear", "gimlet_adapter": "adapter"}
 
 
 def prepare(args):
     repo = args.repo.resolve()
     protocol_dir = args.protocol_dir.resolve()
     prompts = json.loads((repo / "prompts/selected_prompt_downstream_task.json").read_text())
-    output = (args.output_dir or repo / "cache/baselines" / args.variant /
+    alignment_mode = getattr(args, 'alignment_mode', 'sinkhorn')
+    is_gift = args.variant in ('gift', 'gift_adapter')
+    variant_dir = 'gift_adapter_encoder' if args.variant == 'gift_adapter' else args.variant
+    if is_gift and alignment_mode != 'sinkhorn':
+        variant_dir += '_' + alignment_mode
+    output = (args.output_dir or repo / "cache/baselines" / variant_dir /
               "shot{}_seed{}".format(args.few_shot, args.runseed)).resolve()
     plans = []
     for dataset in args.datasets:
         expected_tasks = sorted(int(key) for key in prompts[dataset])
+        selected = getattr(args, 'comparison_tasks', None)
+        if selected is not None:
+            if not is_gift or len(args.datasets) != 1 or not set(selected) <= set(expected_tasks):
+                raise ValueError("Select existing task IDs from one GIFT dataset")
+            if len(set(selected)) != len(selected):
+                raise ValueError("Duplicate task IDs")
+            expected_tasks = sorted(selected)
         manifests = []
         for task in expected_tasks:
             path = protocol_dir / dataset / "task_{}_seed_{}_shot_{}.json".format(
@@ -58,12 +70,18 @@ def prepare(args):
                    "--few_shot_prompt_fashion", "traversal", "--transform_in_collator", "--no_eval_train",
                    "--comparison_protocol_dir", str(protocol_dir),
                    "--output_result_to_file", str(output / (dataset + ".csv"))]
-        if args.variant == "gimlet_adapter":
+        if selected is not None:
+            command += ["--comparison_tasks"] + [str(task) for task in expected_tasks]
+        if args.variant in ("gimlet_adapter", "gift_adapter"):
             command += ["--adapter_dim", str(args.adapter_dim)]
-        elif args.variant == "gift":
-            command += ["--use_projector", "True", "--use_ot_alignment", "True",
+        if is_gift:
+            command += ["--alignment_mode", alignment_mode, "--use_projector", "True", "--use_ot_alignment", "True",
                         "--use_progressive_mask", "True", "--use_graph_expert", "True",
                         "--projector_dropout", "0.5", "--projector_blocks", "2", "--projector_act", "relu"]
+        if getattr(args, "paired_scoring", False):
+            if not is_gift:
+                raise ValueError("Paired scoring requires the GIFT implementation")
+            command += ["--paired_scoring"]
         if args.data_root:
             command += ["--data_root", str(args.data_root.resolve())]
         plans.append(dict(dataset=dataset, command=command, settings=s,
@@ -87,6 +105,10 @@ def main():
     parser.add_argument("--tokenizer_name", default=os.environ.get("TOKENIZER_NAME", "t5-small"))
     parser.add_argument("--data_root", type=Path, default=os.environ.get("DATA_ROOT"))
     parser.add_argument("--output_dir", type=Path, default=os.environ.get("OUTPUT_DIR"))
+    parser.add_argument("--comparison_tasks", type=int, nargs="+",
+                        help="Run these manifest properties in an independent process")
+    parser.add_argument("--paired_scoring", action="store_true")
+    parser.add_argument("--alignment_mode", choices=["sinkhorn", "broadcast", "fixed_mix", "learned_mix"], default="sinkhorn")
     parser.add_argument("--adapter_dim", type=int, default=int(os.environ.get("ADAPTER_DIM", "64")))
     parser.add_argument("--dry_run", action="store_true")
     args = parser.parse_args()

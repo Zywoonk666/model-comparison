@@ -90,3 +90,18 @@ bash run_gift_comparison.sh
 Each other repository now has `run_experiments.sh`. New comparison results carry
 sample/protocol hashes and can be checked and combined with `summarize_baselines.py`.
 The original `run_experiments.sh` remains available with its existing behavior.
+
+## GIFT with encoder adapters
+
+Run `bash run_experiments.sh --variant gift_adapter` for the six shared-manifest
+datasets. Select one with `--datasets bace` or change the bottleneck width with
+`--adapter_dim` (default 64). The default output directory for seed 6 is
+`cache/baselines/gift_adapter_encoder/shot128_seed6/`. The direct
+`downstream_test.py` entry point selects this variant with `--few_shot_fashion adapter`.
+
+Each of the six pretrained encoder blocks has an independent residual adapter.
+It applies `h + Up(ReLU(Down(LayerNorm(h))))` to the combined graph and text
+tokens before they are split for the next block. Zero initialization of `Up`
+preserves the initial logits. Training updates the adapters, prediction head
+and enabled GIFT graph modules. The pretrained head is copied so the decoder
+and its input embeddings stay frozen.

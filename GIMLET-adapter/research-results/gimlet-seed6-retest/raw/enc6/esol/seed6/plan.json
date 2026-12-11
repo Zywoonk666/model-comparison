@@ -1,0 +1,89 @@
+{
+  "arm": "enc6",
+  "plan": {
+    "dataset": "esol",
+    "command": [
+      "/root/.cache/gift-study/venv/bin/python",
+      "downstream_test.py",
+      "--transformer_backbone",
+      "gimlet",
+      "--model_name_or_path",
+      "haitengzhao/gimlet",
+      "--tokenizer_name",
+      "t5-small",
+      "--dataset",
+      "esol",
+      "--few_shot_fashion",
+      "adapter",
+      "--few_shot",
+      "128",
+      "--runseed",
+      "6",
+      "--seed",
+      "42",
+      "--split",
+      "scaffold",
+      "--batch_size",
+      "128",
+      "--grad_accum_step",
+      "8",
+      "--lr",
+      "0.01",
+      "--decay",
+      "0.0",
+      "--epochs",
+      "60",
+      "--test_interval",
+      "20",
+      "--task_policy",
+      "traversal",
+      "--prompt_policy",
+      "traversal",
+      "--prompt_file",
+      "selected_prompt_downstream_task.json",
+      "--few_shot_prompt_fashion",
+      "traversal",
+      "--transform_in_collator",
+      "--no_eval_train",
+      "--comparison_protocol_dir",
+      "/root/model-comparison/GIFT/cache/graph2token_protocol",
+      "--output_result_to_file",
+      "/root/.cache/gimlet-seed6-retest/raw/enc6/esol/seed6/results.csv",
+      "--adapter_dim",
+      "64",
+      "--data_root",
+      "/root/.cache/gift-study/property_data",
+      "--disable_tqdm"
+    ],
+    "settings": {
+      "few_shot": 128,
+      "runseed": 6,
+      "seed": 42,
+      "split": "scaffold",
+      "fractions": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "batch_size": 128,
+      "grad_accum_step": 8,
+      "epochs": 60,
+      "test_interval": 20,
+      "eval_epochs": [
+        19,
+        39,
+        59
+      ],
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "Adam",
+      "regression_metric": "residual_std_ddof1"
+    },
+    "manifests": [
+      {
+        "task": 0,
+        "protocol_sha256": "9ed791f5c52451f40096f16af5aa700064e26796324113aaf1002fef4e6c11dd"
+      }
+    ]
+  }
+}

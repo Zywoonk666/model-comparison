@@ -1,0 +1,2 @@
+,dataset,split,model_name_or_path,epoch,lr,runseed,best_val_idx,train_best,valid_best,test_best,prompt
+0,esol,0,haitengzhao/gimlet,60,0.01,5,2,0,1.0248087644577026,0.9781475067138672,Solubility (logS) can be approximated by negative LogP -0.01 * (MPt – 25) + 0.5 . Can you approximate the logS of this molecule by its negative logP and MPt?

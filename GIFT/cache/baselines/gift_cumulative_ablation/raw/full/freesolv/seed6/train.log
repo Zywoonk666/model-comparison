@@ -1,0 +1,199 @@
+Total Trainable Model size: 56982680
+FreeSolv(642)
+Data(edge_attr=[26, 2], edge_index=[2, 26], x=[13, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[8, 2], edge_index=[2, 8], x=[5, 2], y=[1, 1])
+label split:  0
+Shared protocol: ea512f1fc2e1d310916f0a31aa455910d5d1028254ffb2d96d229cea0f7eaf4c
+The free energy of hydration can be approximated by ΔG_hyd = ΔG_solv,soln - ΔG_solv,gas + RT ln (10^(-pKa)). Can you tell me the free energy of hydration (by using the negative pka) of this molecule, predicted by using ΔG_solv and negative pka?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 35192192
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 1.6919599807623662
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 1.60175786596356
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 1.6038596991336707
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 1.5595670288259333
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 1.537577181151419
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 1.4992532621730457
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 1.479622028090737
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 1.4437142393805764
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 1.4071009664824514
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 1.402403296846332
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 1.3963477358673557
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 1.3681790684208726
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 1.3654392018462673
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 1.3656105706186006
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 1.348340392112732
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 1.3488135518449726
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 1.3473295388799724
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 1.3304882374676792
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 1.3262467131470188
+train: {'score': 0}	val: {'rmse_standard': 3.668982744216919, 'ratio': 1.0, 'RMSE': 3.604987382888794, 'corrcoef': 0.8650236423442985, 'R-Square': 0.6357848639215564, 'score': 3.604987382888794}	test: {'rmse_standard': 2.2445759773254395, 'ratio': 1.0, 'RMSE': 2.243765115737915, 'corrcoef': 0.7905581389818416, 'R-Square': 0.6188219026680623, 'score': 2.243765115737915}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 1.3301049579273572
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 1.3155274571794453
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 1.2945791266181252
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 1.2872330383820967
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 1.2726298371950786
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 1.2688573382117532
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 1.2773853757164695
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 1.2738381696469856
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 1.2685420838269321
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 1.2626644698056309
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 1.256115613561688
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 1.2380201654000715
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 1.237311384894631
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 1.2328712723471902
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 1.2490465315905483
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 1.2331221681652647
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 1.2225488857789473
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 1.2177825046308113
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 1.2066703673565027
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 1.195703867709998
+train: {'score': 0}	val: {'rmse_standard': 4.491031169891357, 'ratio': 1.0, 'RMSE': 4.097506999969482, 'corrcoef': 0.7666744919334327, 'R-Square': 0.4542939637203288, 'score': 4.097506999969482}	test: {'rmse_standard': 2.946986675262451, 'ratio': 1.0, 'RMSE': 2.697584867477417, 'corrcoef': 0.6875232057708229, 'R-Square': 0.34292391162758096, 'score': 2.697584867477417}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 1.183678515029676
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 1.197111498225819
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 1.1944087093526667
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 1.1856867183338513
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 1.1808046933376428
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 1.187484950730295
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 1.1575500531630083
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 1.1850274096835742
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 1.1773738246975523
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 1.1527065779223586
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 1.1526268142642397
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 1.1736899072473699
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 1.1402924566557913
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 1.1585834116646738
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 1.1212985623966565
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 1.1205273577661226
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 1.110393099712603
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 1.1133879441203494
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 1.1113339301311609
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 1.109601793867169
+train: {'score': 0}	val: {'rmse_standard': 4.354409694671631, 'ratio': 1.0, 'RMSE': 4.048964977264404, 'corrcoef': 0.8023181973264516, 'R-Square': 0.48699068895785314, 'score': 4.048964977264404}	test: {'rmse_standard': 2.3910486698150635, 'ratio': 1.0, 'RMSE': 2.262843132019043, 'corrcoef': 0.7898162235362909, 'R-Square': 0.5674501883480455, 'score': 2.262843132019043}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 1.0934929125236743
+best train: {'score': 0}	val: {'rmse_standard': 3.668982744216919, 'ratio': 1.0, 'RMSE': 3.604987382888794, 'corrcoef': 0.8650236423442985, 'R-Square': 0.6357848639215564, 'score': 3.604987382888794}	test: {'rmse_standard': 2.2445759773254395, 'ratio': 1.0, 'RMSE': 2.243765115737915, 'corrcoef': 0.7905581389818416, 'R-Square': 0.6188219026680623, 'score': 2.243765115737915}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/full/freesolv/seed6/result.csv

@@ -1,0 +1,8 @@
+aggregation,seeds,n_runs,selected_epoch,valid_roc_auc,test_roc_auc,config_path,log_path,result_path
+per_seed,5,1,59,0.6754578754578755,0.7998608937576074,cache/bace_seed5_ot_gem_mask/config.json,cache/bace_seed5_ot_gem_mask/train.log,cache/bace_seed5_ot_gem_mask/result.csv
+per_seed,6,1,59,0.6402930402930403,0.7666492783863676,cache/bace_seed6_ot_gem_mask/config.json,cache/bace_seed6_ot_gem_mask/train.log,cache/bace_seed6_ot_gem_mask/result.csv
+per_seed,7,1,19,0.7054945054945055,0.7673448095983306,cache/bace_seed7_ot_gem_mask/config.json,cache/bace_seed7_ot_gem_mask/train.log,cache/bace_seed7_ot_gem_mask/result.csv
+per_seed,8,1,59,0.7117216117216117,0.736567553468962,cache/bace_seed8_ot_gem_mask/config.json,cache/bace_seed8_ot_gem_mask/train.log,cache/bace_seed8_ot_gem_mask/result.csv
+per_seed,9,1,59,0.7285714285714286,0.775169535732916,cache/bace_seed9_ot_gem_mask/config.json,cache/bace_seed9_ot_gem_mask/train.log,cache/bace_seed9_ot_gem_mask/result.csv
+arithmetic_mean,"5,6,7,8,9",5,,0.6923076923076924,0.7691184141888368,,,
+arithmetic_mean,"6,7,8,9",4,,0.6965201465201466,0.7614327942966441,,,

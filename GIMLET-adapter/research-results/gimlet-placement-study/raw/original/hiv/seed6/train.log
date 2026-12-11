@@ -1,0 +1,139 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-original/downstream_test.py:332: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=6, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='hiv', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='linear', few_shot_prompt_fashion='traversal', output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/original/hiv/seed6/results.csv', comparison_protocol_dir='/root/model-comparison/GIFT/cache/graph2token_protocol', data_root='/root/.cache/gift-study/property_data')
+HIV(41127)
+Data(edge_attr=[40, 2], edge_index=[2, 40], x=[19, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[32, 2], edge_index=[2, 32], x=[16, 2], y=[1, 1])
+label split:  0
+Shared protocol: ebd748947e9f02734fd20ceb3c755b94c767ff842af2fd4e74517eb54b71d03a
+Human immunodeficiency viruses (HIV) are a type of retrovirus, which induces acquired immune deficiency syndrome (AIDs).  Now there are six main classes of antiretroviral drugs for treating AIDs patients approved by FDA, which are the nucleoside reverse transcriptase inhibitors (NRTIs), the non-nucleoside reverse transcriptase inhibitors (NNRTIs), the protease inhibitors, the integrase inhibitor, the fusion inhibitor, and the chemokine receptor CCR5 antagonist.  Is this molecule effective to this assay?
+Epoch: 1
+Loss: 0.8443178758025169
+Epoch: 2
+Loss: 0.8036215212196112
+Epoch: 3
+Loss: 0.7761324718594551
+Epoch: 4
+Loss: 0.770790871232748
+Epoch: 5
+Loss: 0.7581385932862759
+Epoch: 6
+Loss: 0.7634022794663906
+Epoch: 7
+Loss: 0.7459982149302959
+Epoch: 8
+Loss: 0.7363529279828072
+Epoch: 9
+Loss: 0.7424285113811493
+Epoch: 10
+Loss: 0.749836340546608
+Epoch: 11
+Loss: 0.790602620691061
+Epoch: 12
+Loss: 0.7782694511115551
+Epoch: 13
+Loss: 0.7398859225213528
+Epoch: 14
+Loss: 0.7579530328512192
+Epoch: 15
+Loss: 0.7149684727191925
+Epoch: 16
+Loss: 0.7279034424573183
+Epoch: 17
+Loss: 0.736959770321846
+Epoch: 18
+Loss: 0.7067804299294949
+Epoch: 19
+Loss: 0.7608914412558079
+train: {'score': 0}	val: {'score': 0.5846622085048011}	test: {'score': 0.6872226192085594}
+
+Epoch: 20
+Loss: 0.7212369255721569
+Epoch: 21
+Loss: 0.7212033495306969
+Epoch: 22
+Loss: 0.7419970147311687
+Epoch: 23
+Loss: 0.7271734066307545
+Epoch: 24
+Loss: 0.690806906670332
+Epoch: 25
+Loss: 0.7294596694409847
+Epoch: 26
+Loss: 0.7001359183341265
+Epoch: 27
+Loss: 0.6985385064035654
+Epoch: 28
+Loss: 0.7172022983431816
+Epoch: 29
+Loss: 0.6878628544509411
+Epoch: 30
+Loss: 0.7247870787978172
+Epoch: 31
+Loss: 0.7173050343990326
+Epoch: 32
+Loss: 0.6868849918246269
+Epoch: 33
+Loss: 0.7168972603976727
+Epoch: 34
+Loss: 0.6995392628014088
+Epoch: 35
+Loss: 0.7378635182976723
+Epoch: 36
+Loss: 0.7004829831421375
+Epoch: 37
+Loss: 0.7030067592859268
+Epoch: 38
+Loss: 0.6685386523604393
+Epoch: 39
+Loss: 0.6999683640897274
+train: {'score': 0}	val: {'score': 0.6420579805996474}	test: {'score': 0.709436257942409}
+
+Epoch: 40
+Loss: 0.7197181805968285
+Epoch: 41
+Loss: 0.6987568587064743
+Epoch: 42
+Loss: 0.6826560124754906
+Epoch: 43
+Loss: 0.7286865562200546
+Epoch: 44
+Loss: 0.6774067059159279
+Epoch: 45
+Loss: 0.6774518042802811
+Epoch: 46
+Loss: 0.7115847617387772
+Epoch: 47
+Loss: 0.6952873170375824
+Epoch: 48
+Loss: 0.6766473781317472
+Epoch: 49
+Loss: 0.6592771671712399
+Epoch: 50
+Loss: 0.6745254322886467
+Epoch: 51
+Loss: 0.686042495071888
+Epoch: 52
+Loss: 0.7125855423510075
+Epoch: 53
+Loss: 0.6669898591935635
+Epoch: 54
+Loss: 0.670463815331459
+Epoch: 55
+Loss: 0.6975809335708618
+Epoch: 56
+Loss: 0.6824194397777319
+Epoch: 57
+Loss: 0.6936856880784035
+Epoch: 58
+Loss: 0.6822250038385391
+Epoch: 59
+Loss: 0.6749033033847809
+train: {'score': 0}	val: {'score': 0.6744133352929649}	test: {'score': 0.7196025415709072}
+
+Epoch: 60
+Loss: 0.6820619665086269
+best train: {'score': 0}	val: {'score': 0.6744133352929649}	test: {'score': 0.7196025415709072}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/original/hiv/seed6/results.csv

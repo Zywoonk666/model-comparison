@@ -1,0 +1,3 @@
+{"kind": "initial", "base_sha": "e927dae18b6bf43cb22c3d81dcad926a96350423bfd704997fe1aed7e46f3117", "rng_sha": "96690e5d5bc053f4d8d8fe9f5cd1fffef1e1bf2d697d02300d371f05b1db6b34", "adapter_sha": null}
+{"kind": "initial", "base_sha": "e927dae18b6bf43cb22c3d81dcad926a96350423bfd704997fe1aed7e46f3117", "rng_sha": "173b255887fa424f625caa74b4e039e760e46e397ce4e09f0af7a637b384fb1e", "adapter_sha": null}
+{"kind": "first_batch", "batch_sha": "95772f63ed8851f710641c5437d90a2cbb1e716460ff2d9c9676a2e44e6074c7", "logits_sha": "7b8455abfac1ae4effd19d8ffa734332b0d7038d7ae32c24f06acc048bdb8837", "loss": 1.164212942123413}

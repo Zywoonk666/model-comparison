@@ -1,0 +1,4 @@
+{"kind": "initial", "base_sha": "e927dae18b6bf43cb22c3d81dcad926a96350423bfd704997fe1aed7e46f3117", "rng_sha": "dc817cbf6caca692e98bce0f42becbc80701656bd008b2b788052f7c3f0cd2c6", "adapter_sha": "cd3a31c23381950500d49c415b9e2633d5f55dd8714c5ad00a95db67bc01c9bc"}
+{"kind": "initial", "base_sha": "e927dae18b6bf43cb22c3d81dcad926a96350423bfd704997fe1aed7e46f3117", "rng_sha": "e82c536e7ebb7bfb0b93a28a876b57499b22c606a19d25c33bd62cfc7224e69e", "adapter_sha": "a1841d4207374c1f569290f293bfda19c5b4f224aee01f75ae908dbff5a53216"}
+{"kind": "tuning", "adapter_parameters": 0, "head_tied": true, "trainable": 16435200}
+{"kind": "first_batch", "batch_sha": "aeed26bf57647fc67097bd717fa4b7b564d49662621d2e0bc524651c395ceaf7", "logits_sha": "3596711b99e42ea2b6c8bfbc5e6c13ca73aa3020c4537de822adffb5271d21ff", "loss": 0.6930771470069885}

@@ -1,0 +1,3 @@
+{"kind": "initial", "base_sha": "e927dae18b6bf43cb22c3d81dcad926a96350423bfd704997fe1aed7e46f3117", "rng_sha": "6cebc1ac35378347adc3ded6dc4b1284985d65a57a9dbad014538cf5c207c4f5", "adapter_sha": "66cf1c57f7576fbc1f656e841423044dbd9c6b406697ab2bfde0c33bc17d0bd8"}
+{"kind": "initial", "base_sha": "e927dae18b6bf43cb22c3d81dcad926a96350423bfd704997fe1aed7e46f3117", "rng_sha": "a95bb64aa0ea49dbebdccd2e98da42932a27e77d22ad7cb5843e3c928d76c82d", "adapter_sha": "177a852d328d09c6792be63b2b1a3751d194c9f166d55c06265a6fbcda97e4a3"}
+{"kind": "tuning", "adapter_parameters": 67136, "head_tied": true, "trainable": 16502336}

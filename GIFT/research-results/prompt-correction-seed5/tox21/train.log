@@ -1,0 +1,2321 @@
+Total Trainable Model size: 81755672
+Tox21(7831)
+Data(edge_attr=[34, 2], edge_index=[2, 34], x=[16, 2], y=[1, 12])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 12])
+label split:  0
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_0_seed_5_shot_128.json
+Androgen receptor (AR), a nuclear hormone receptor, plays a critical role in AR-dependent prostate cancer and other androgen related diseases. Endocrine disrupting chemicals (EDCs) and their interactions with steroid hormone receptors like AR may cause disruption of normal endocrine function as well as interfere with metabolic homeostasis, reproduction, developmental and behavioral functions. Is this molecule active in the full-length androgen receptor assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.9839820638298988
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.6858870424330235
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.6946572562058767
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.6770955994725227
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.720470185081164
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.7087912832697233
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.6736439391970634
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.6813074772556623
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.6586438914140066
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.631766946365436
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.5867645976444086
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.5343721397221088
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.5503546384473642
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.5616657255838314
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.5398138066132864
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.5444193494816622
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.5473244749009609
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.5189935776094595
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.5258740559220314
+train: {'score': 0}	val: {'score': 0.7209036174553416}	test: {'score': 0.7930206794682423}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.5337221523125967
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.5433177078763644
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.5317096014817556
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.5045946488777796
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.5024420147140821
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.5216468224922816
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.4918571785092354
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.4821087270975113
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.4919976368546486
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.46851114680369693
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.4960629753768444
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.4804241818686326
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.48094279132783413
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.4972823280841112
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.5140775889158249
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.4937744519362847
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.4869912751019001
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.47630586847662926
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.4908993070324262
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.47713485670586425
+train: {'score': 0}	val: {'score': 0.7473752301338508}	test: {'score': 0.8232090103397341}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.46834861238797504
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.47932976360122365
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.49324896186590195
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.4693719471494357
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.47435283474624157
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.4700739824523528
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.4556188105295102
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.4544006586074829
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.4662773211797078
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.4598609817524751
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.44550343540807563
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.46910608373582363
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.4352906433244546
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.4422172289341688
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.4494389109313488
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.45209067811568576
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.43197330956657726
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.4484714977443218
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.4418114498257637
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.4630005117505789
+train: {'score': 0}	val: {'score': 0.7632980046773151}	test: {'score': 0.7971288774002955}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.44907523443301517
+best train: {'score': 0}	val: {'score': 0.7632980046773151}	test: {'score': 0.7971288774002955}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  1
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_1_seed_5_shot_128.json
+Androgen receptor (AR), a nuclear hormone receptor, plays a critical role in AR-dependent prostate cancer and other androgen related diseases. Endocrine disrupting chemicals (EDCs) and their interactions with steroid hormone receptors like AR may cause disruption of normal endocrine function as well as interfere with metabolic homeostasis, reproduction, developmental and behavioral functions. Is this molecule active in the androgen receptor ligand-binding domain (LBD) assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.8005534900086266
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.7568110610757556
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.5786341868695759
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.5877562860647837
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.5533918773844129
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.5121462032908485
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.4766365009404364
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.46293765235514867
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.4346027849685578
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.39160946295374915
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.3836709778933298
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.37022220911014647
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.4052357038571721
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: nan
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: nan
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.3652497888320968
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.389199714575495
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.40322922808783396
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.3950032080922808
+train: {'score': 0}	val: {'score': 0.7477076411960133}	test: {'score': 0.7747864551555826}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.36674547230913523
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.3682113021966957
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.36935751051420257
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: nan
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.3604959575902848
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.39643387567429317
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.3505408614873886
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.3453406139853455
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.33723378784599756
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.3430214070138477
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.3448950999549457
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.32154976133079755
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.3383550030134973
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.3098106462331045
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.33938885834955035
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.3197244114819027
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.32858400685446604
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: nan
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.36021754731025013
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.362250060907432
+train: {'score': 0}	val: {'score': 0.7989368770764119}	test: {'score': 0.7554911531421598}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.3248993791639805
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.3169554965127082
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.3207774627066794
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.3201163120213009
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: nan
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.4086762106134778
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.33057588196936105
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.3127009746219431
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.3312561735510826
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.3163802307986078
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.32977286868152167
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.33194477678764434
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: nan
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.3092348050503504
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: nan
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.3524693307422456
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.3362805204732077
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.4075338968208858
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.34610639654454733
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.33655507898046855
+train: {'score': 0}	val: {'score': 0.7653820598006644}	test: {'score': 0.7583129957291032}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.3150353573617481
+best train: {'score': 0}	val: {'score': 0.7989368770764119}	test: {'score': 0.7554911531421598}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  2
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_2_seed_5_shot_128.json
+Aryl hydrocarbon receptor is Ligand-activated transcription factor that enables cells to adapt to changing conditions by sensing compounds from the environment, diet, microbiome and cellular metabolism, and which plays important roles in development, immunity and cancer. Upon ligand binding, translocates into the nucleus, where it heterodimerizes with ARNT and induces transcription by binding to xenobiotic response elements (XRE). Regulates a variety of biological processes, including angiogenesis, hematopoiesis, drug and lipid metabolism, cell motility and immune modulation. Is this molecule effective to this assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.6299753652678596
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.4628397474686305
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.46082598467667896
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.4461605010761155
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.46498358332448536
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.46894596144557
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.4255654592480924
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.4207630248533355
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.42565542376703686
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.44978567130035824
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.46421707504325443
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.4334561849633853
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.43761037786801654
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.4324740767478943
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.4311996665265825
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.4200113026632203
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.42378514508406323
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.40703291528754765
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.428457105325328
+train: {'score': 0}	val: {'score': 0.6432425569732749}	test: {'score': 0.6031933767001774}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.40188558109932476
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.43734486649433774
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.42557671500576866
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.4250466401378314
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.4312995961970753
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.4468339942395687
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.4062504019174311
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.4125406514439318
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.3980027652449078
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.38985030560029876
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.36504899048142964
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.37074225313133663
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.37282558033863705
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.32418956359227497
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.3351861246758037
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.4090047027501795
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.3227907216383351
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.31281840345925754
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.3215961630145709
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.3690464473846886
+train: {'score': 0}	val: {'score': 0.7870881736812037}	test: {'score': 0.7536960378474276}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.34343500145607525
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.31427958152360386
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.3227031785580847
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.2959241159260273
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.2821823625514905
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.3030663575563166
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.31207189998692936
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.3041531704366207
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.2570809626744853
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.26111430757575566
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.26373469912343556
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.2757512405514717
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.24811483888576427
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.29903717771069044
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: nan
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.3405189986030261
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.2608704896022876
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.2731848717149761
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.2599146989070707
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.2945460050056378
+train: {'score': 0}	val: {'score': 0.7309083984003047}	test: {'score': 0.7211709047900651}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.26942357669274014
+best train: {'score': 0}	val: {'score': 0.7870881736812037}	test: {'score': 0.7536960378474276}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  3
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_3_seed_5_shot_128.json
+Aromatase is a cytochrome P450 monooxygenase that catalyzes the conversion of C19 androgens, androst-4-ene-3,17-dione (androstenedione) and testosterone to the C18 estrogens, estrone and estradiol, respectively (PMID: 27702664, PMID: 2848247). Catalyzes three successive oxidations of C19 androgens: two conventional oxidations at C19 yielding 19-hydroxy and 19-oxo/19-aldehyde derivatives, followed by a third oxidative aromatization step that involves C1-beta hydrogen abstraction combined with cleavage of the C10-C19 bond to yield a phenolic A ring and formic acid (PMID: 20385561). Alternatively, the third oxidative reaction yields a 19-norsteroid and formic acid. Is this molecule toxic to Aromatase?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.9964951038360595
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: nan
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.3333220914006233
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.2817340023815632
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.2574147919813792
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.27810156519214313
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.26636794954538345
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.24600046823422114
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.27042530129353204
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: nan
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: nan
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.24181105444828668
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.23284172713756562
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.23510066146651903
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: nan
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.24593924283981322
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: nan
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.2226734126607577
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.3045997304220994
+train: {'score': 0}	val: {'score': 0.5467692592935942}	test: {'score': 0.5479852053727856}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.24923209647337596
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.2615540126959483
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: nan
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.36084502587715783
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: nan
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.23212584008773168
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: nan
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.22049645135800044
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.22644672207534314
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: nan
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: nan
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.19181001322964827
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: nan
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.21115311111013094
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.20355342626571654
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.18496138465901216
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.18157306474943954
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.19861940604945025
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.1846698080499967
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.16351816076785325
+train: {'score': 0}	val: {'score': 0.5770835264670436}	test: {'score': 0.5753357991045357}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.1566208515316248
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.20010653063654898
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.18224070693055788
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: nan
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.15167164225131274
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.19972562442223232
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.18218410337964694
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.13804838974028827
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.21860413054625194
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.16261501045276722
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.1779928692926963
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.18831787028660377
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.1361676650121808
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.142185490578413
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.1595595847815275
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.1697360052416722
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.16135311368852853
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.10607677132356912
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.11794954854995013
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.1713838294458886
+train: {'score': 0}	val: {'score': 0.5300361546305739}	test: {'score': 0.4762020634611641}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.12191149691740671
+best train: {'score': 0}	val: {'score': 0.5770835264670436}	test: {'score': 0.5753357991045357}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  4
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_4_seed_5_shot_128.json
+Estrogen receptor alpha (ER aplha) is Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Testing on the BG1 cell line, is this molecule toxic to the full-length estrogen receptor alpha (ER-alpha) signaling pathway?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: nan
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.7843333760897319
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.7318739732106526
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: nan
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.6433306415875752
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.586079329252243
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.6847933967908223
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.6058536022901535
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.6379508872826894
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: nan
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.6519816795984904
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.6317484418551127
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.620490292708079
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.5801779359579087
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: nan
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: nan
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.6097423831621805
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: nan
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.5959508359432221
+train: {'score': 0}	val: {'score': 0.5119961027889417}	test: {'score': 0.5075231322588617}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.6050489644209543
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.5865397036075592
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: nan
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.6841751078764597
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.6431797087192536
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.5916408717632293
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.5821398198604584
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.5675896614789963
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.5917629659175873
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.5992880284786224
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.609460961818695
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.5886433045069377
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: nan
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.566245315472285
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.5697654088338217
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.5984832386175791
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.520860469341278
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.5537422160307567
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.5707047303517659
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.5383058826128642
+train: {'score': 0}	val: {'score': 0.5970040189989039}	test: {'score': 0.6267400675434502}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.5653717656930287
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.5589327812194824
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.5407228132088979
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.5037986432512601
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.5468501647313436
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.529975966612498
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: nan
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.5376254061857859
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.5034083525339762
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.5353284537792206
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.4945090820391973
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.5865101297696431
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.5457867006460826
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.5151170154412588
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.5041970133781433
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.5628287076950074
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.5272323389848074
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.5237809379895528
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.5170061389605204
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.5277566939592362
+train: {'score': 0}	val: {'score': 0.6388076969918401}	test: {'score': 0.6237747453392273}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.5078423261642456
+best train: {'score': 0}	val: {'score': 0.6388076969918401}	test: {'score': 0.6237747453392273}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  5
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_5_seed_5_shot_128.json
+Estrogen receptor alpha (ER aplha) is Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Is this molecule active in the estrogen receptor alpha ligand-binding domain (LBD) assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.5206615030765533
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.4535512323180834
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.48469207286834715
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.43494313955307007
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.4699602802594503
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.41918632835149766
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.46795452435811363
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.4825321614742279
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.40782814224561054
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.39650092522303265
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.4018735597531001
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.462929800649484
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.38113140960534414
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.38153237799803413
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.3943827817837397
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.34808146605889
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.36850183804829917
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.34174902935822804
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.3120129259924094
+train: {'score': 0}	val: {'score': 0.6562236286919833}	test: {'score': 0.6555771634949298}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.40856958329677584
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.36267672752340635
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.36484448810418446
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.3241813230017821
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.3081369814773401
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.3214451012512048
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.3072556585073471
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.3236729418238004
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.3054542010029157
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.32330213288466136
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.24983430442710716
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.2860900190969308
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.2983360653122266
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.28083832214275994
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.2716284272571405
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.32186828553676605
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.4091148306926092
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.2883175293604533
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.24423249115546544
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.28412602295478184
+train: {'score': 0}	val: {'score': 0.5857067510548524}	test: {'score': 0.676691207112099}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.22658409451444944
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.24397463525334995
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.24018733762204647
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.4077338156600793
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.24461395281056564
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.2799838398893674
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.2283097580075264
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.25847537418206534
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.1989098253349463
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.201956603055199
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.21664896880586942
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.20857384502887727
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.2378877597550551
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: nan
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.20826240740716456
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.24602224715054036
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.32367184571921825
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.3544557631015778
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.3102780727048715
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.20240672267973422
+train: {'score': 0}	val: {'score': 0.5731540084388186}	test: {'score': 0.7045422975413252}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.2436383313809832
+best train: {'score': 0}	val: {'score': 0.6562236286919833}	test: {'score': 0.6555771634949298}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  6
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_6_seed_5_shot_128.json
+The peroxisome proliferator-activated receptors (PPARs) are lipid-activated transcription factors of the nuclear receptor superfamily with three distinct subtypes namely PPAR alpha, PPAR delta (also called PPAR beta) and PPAR gamma (PPARg). All these subtypes heterodimerize with Retinoid X receptor (RXR) and these heterodimers regulate transcription of various genes. PPAR-gamma receptor (glitazone receptor) is involved in the regulation of glucose and lipid metabolism. Is this molecule toxic to the peroxisome proliferator-activated receptor gamma (PPARg) signaling pathway?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.8023833909205028
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.1316414132182087
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.08987078829003232
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.08291999397001096
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.08743678252877933
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.05759501563651221
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.09025256222646151
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.07728846171604735
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.09731967308159385
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.06896568269335798
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.06015117759151118
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.06190704241661089
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.08070416948092836
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.07630984272275652
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.09242282940873078
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.084365020572607
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.0683556399308145
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.08945470436343125
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.08178075037098356
+train: {'score': 0}	val: {'score': 0.4072039072039072}	test: {'score': 0.48688168449197855}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.06421334316421833
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.07085702265612781
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.06302557227068714
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.06488318016220417
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.08387268421107105
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.07505321369639464
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.07124065354998622
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.07153355616277882
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.08881404723173805
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.08842262193294508
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.09771867628608431
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.06229826482012868
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.06022683397999832
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.10336460040083953
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.06453326158225536
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.06018733632351671
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.06245373502107603
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.054355340477611334
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.08072696170503539
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.06112369341177067
+train: {'score': 0}	val: {'score': 0.5141636141636142}	test: {'score': 0.6072860962566845}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.0951265961131347
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.060012513771653175
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.05616140980938716
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.05715719780086407
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.06935552268155984
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.05826506871796612
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.06886219682304986
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.05036314111202955
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.06430121082978855
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.060812841718351204
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.05808634064825518
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.058456915439040004
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.047485087370400185
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.05736614014105206
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.04754502401088497
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.04863111115992069
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.05368300148152879
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.054496321452981125
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.04870768207599342
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.04847613345191348
+train: {'score': 0}	val: {'score': 0.73003663003663}	test: {'score': 0.5793783422459893}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.05746847582798052
+best train: {'score': 0}	val: {'score': 0.73003663003663}	test: {'score': 0.5793783422459893}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  7
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_7_seed_5_shot_128.json
+Oxidative stress has been implicated in the pathogenesis of a variety of diseases ranging from cancer to neurodegeneration. The antioxidant response element (ARE) signaling pathway plays an important role in the amelioration of oxidative stress. Is this molecule effective to this assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.8203355584825788
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.4784516936966351
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: nan
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.42648430860468317
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: nan
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.4128728232213429
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.41124067083001137
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.569928728044033
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.44337117459092823
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: nan
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.40982450331960407
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: nan
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: nan
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: nan
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.35176591521927286
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: nan
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.42576885755573
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.36047710611351896
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.34826972974198206
+train: {'score': 0}	val: {'score': 0.6328141225337487}	test: {'score': 0.537115283046046}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: nan
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.3498700016311237
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.35156424024275373
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.34557960501738955
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.4469937410737787
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: nan
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: nan
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.3299968918519361
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.3158655245123165
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: nan
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.37812945965145317
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.3333530080105577
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.39244791120290756
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.30481721221336294
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.301226943731308
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.336118362311806
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.31089359641607317
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.3033033713166203
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: nan
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.3320388251117298
+train: {'score': 0}	val: {'score': 0.6211059190031152}	test: {'score': 0.536130983819081}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.2803060918647264
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.3492786778203611
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.2993363950933729
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.30145356378384996
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.2981819389387965
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: nan
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.3050497812884195
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: nan
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: nan
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: nan
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: nan
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.2982239679300359
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: nan
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.26246716561061995
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: nan
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: nan
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: nan
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: nan
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.2718780453183821
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.24439112842082977
+train: {'score': 0}	val: {'score': 0.6087227414330217}	test: {'score': 0.5316176117539732}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: nan
+best train: {'score': 0}	val: {'score': 0.6328141225337487}	test: {'score': 0.537115283046046}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  8
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_8_seed_5_shot_128.json
+Enhanced Level of Genome Instability Gene 1 (ELG1; human ATAD5) protein levels increase in response to various types of DNA damage. Is this molecule effective to this assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.3114743607917002
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.31296694172280176
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.31400815676897764
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: nan
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.2907482071646622
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.3154780524117606
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: nan
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.2809959008757557
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.2915611267089844
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.28127542124795063
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: nan
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.2947777299476521
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.4479138659579413
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.3067115305789879
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.2690794792558466
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.2830421182193926
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: nan
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: nan
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.2867767621896097
+train: {'score': 0}	val: {'score': 0.6159544976579676}	test: {'score': 0.618539029535865}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.46484342377100674
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.36169914794819696
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.2511986323765346
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: nan
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: nan
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.2584513170378549
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.24597435976777757
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.25162974478943007
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.2626904347645385
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.2542294664308429
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.24894288714442933
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.22437797167471477
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.23495281700577056
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: nan
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.23721414591584886
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.20303361344018153
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.28380755707621574
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: nan
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.1966758668422699
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.18827994540333748
+train: {'score': 0}	val: {'score': 0.6299588949431221}	test: {'score': 0.71123417721519}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.2046451755198047
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.25145148539117407
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: nan
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.19278455174181935
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.18771145133567707
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.1948708055008735
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.18950943193132325
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: nan
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.16726823575234967
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.18135430869525798
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.17461631407162972
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: nan
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: nan
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.18092821081933966
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.33754019545657293
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.18307245575955935
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.22495216317474842
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.2046515787286418
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.17657638114685273
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.20374201742262293
+train: {'score': 0}	val: {'score': 0.6308670299206577}	test: {'score': 0.6860056258790436}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.16769584745634347
+best train: {'score': 0}	val: {'score': 0.6308670299206577}	test: {'score': 0.6860056258790436}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  9
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_9_seed_5_shot_128.json
+There are three heat shock transcription factors (HSFs) (HSF-1, -2, and -4) mediating transcriptional regulation of the human heat shock response/ unfolded protein response (HSR/UPR). Is this molecule activators of the heat shock response signaling pathway?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 1.0477615608410402
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.21852309866385025
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.2138269150798971
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.19686559384519403
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.1820103180679408
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.15005667236718265
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.16421188041567802
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.14929565651850266
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.16603404097259045
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.15798177587037737
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.15566008267077533
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.12564001875844868
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.14409950223158707
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.1628215050494129
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.13876469738104127
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.12457079779018056
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.15697537904435938
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.12733786316080528
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.12709287655624477
+train: {'score': 0}	val: {'score': 0.503715034965035}	test: {'score': 0.554785946757907}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.15132016519253905
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.1268293967639858
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.1246001562950286
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.11917119117623026
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.16290638138624755
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.15198227255181831
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.14433761736886067
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.144489990377968
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.14081895639273254
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.11662477610463445
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.13106150451031598
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.15865087509155273
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.13547741181471132
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.15249551781876522
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.13066907396370714
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.13336487825621257
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.11728205345571041
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.12308951602740721
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.13763092051852832
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.12030629407275807
+train: {'score': 0}	val: {'score': 0.47967657342657344}	test: {'score': 0.543519986647751}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.11386411213739352
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.13365575230934404
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.12854304977438666
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.12201390940357339
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.11976971409537575
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.12650930492038076
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.10109038498591293
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.1349425180391832
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.11822040294381705
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.11408557708967816
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.11139594882049343
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.1207401661879637
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.11866568689319221
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.1055914895101027
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.1019300597465851
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.10598498447374864
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.09933905743739822
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.09533872768621553
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.09545226776125756
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.12500502541661263
+train: {'score': 0}	val: {'score': 0.5265734265734265}	test: {'score': 0.5887090044229325}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.09600079656493934
+best train: {'score': 0}	val: {'score': 0.5265734265734265}	test: {'score': 0.5887090044229325}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  10
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_10_seed_5_shot_128.json
+Mitochondrial membrane potential (MMP), one of the parameters for mitochondrial function, is generated by mitochondrial electron transport chain that creates an electrochemical gradient by a series of redox reactions. This gradient drives the synthesis of ATP, a crucial molecule for various cellular processes. Measuring MMP in living cells is commonly used to assess the effect of chemicals on mitochondrial function; decreases in MMP can be detected using lipophilic cationic fluorescent dyes. Is this molecule effective to this assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 2.3972086798061025
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.539730773053386
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.60234781016003
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.5778519755060022
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.5306770530613986
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.5293468060818586
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.5037873360243711
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.49974566156213934
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.5347324867140163
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.557905375957489
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.5549901778047736
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.524971913207661
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.4978695430538871
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.47211650149388745
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.49146951870484784
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.5318150249394503
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.5162577114321969
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.5352029231461611
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.5633852563121102
+train: {'score': 0}	val: {'score': 0.626137032916694}	test: {'score': 0.6042412490055689}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.48036308044737036
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.504410215399482
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.4619808522137729
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.525937099348415
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.5620176954702898
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.508193938569589
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.4849883710796183
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.4564527625387365
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.49200462753122504
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.47611044482751325
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.46843022920868616
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.5037813836877997
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.485295750878074
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.47863067280162463
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.4566045525399121
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.44996802373365924
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.4154748889532956
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.47296207872304047
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.4298753237182444
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.46349028565666894
+train: {'score': 0}	val: {'score': 0.6140959361298345}	test: {'score': 0.6158015115354017}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.41555132920091803
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.4729203663089059
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.4034404761411927
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.40369475836103613
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.44936457005414093
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.4162874167615717
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.3984734537926587
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.47600925916975195
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.4164044775746085
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.3753774735060605
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.3574709404598583
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.37551222470673645
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.3505352193659002
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.35271449793468823
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.39558719911358575
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.35570294477722864
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.38575156845829706
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.3752209923484109
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.3304508975283666
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.3468149250203913
+train: {'score': 0}	val: {'score': 0.6410575224134547}	test: {'score': 0.6269640015910899}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.36801988021893933
+best train: {'score': 0}	val: {'score': 0.6410575224134547}	test: {'score': 0.6269640015910899}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv
+label split:  11
+Exported comparison protocol: /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/splits/tox21/task_11_seed_5_shot_128.json
+p53, a tumor suppressor protein, is activated following cellular insult, including DNA damage and other cellular stresses. The activation of p53 regulates cell fate by inducing DNA repair, cell cycle arrest, apoptosis, or cellular senescence. The activation of p53, therefore, is a good indicator of DNA damage and other cellular stresses. Is this molecule effective to this assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/60] | 当前动态掩码率: 1.0000
+Epoch: 1
+Loss: 0.5707665112885562
+Epoch [02/60] | 当前动态掩码率: 1.0000
+Epoch: 2
+Loss: 0.3160395337776704
+Epoch [03/60] | 当前动态掩码率: 1.0000
+Epoch: 3
+Loss: 0.3313275236975063
+Epoch [04/60] | 当前动态掩码率: 1.0000
+Epoch: 4
+Loss: 0.31003500385717914
+Epoch [05/60] | 当前动态掩码率: 1.0000
+Epoch: 5
+Loss: 0.31839215552264993
+Epoch [06/60] | 当前动态掩码率: 1.0000
+Epoch: 6
+Loss: 0.32802228155461227
+Epoch [07/60] | 当前动态掩码率: 1.0000
+Epoch: 7
+Loss: 0.2993740242990581
+Epoch [08/60] | 当前动态掩码率: 1.0000
+Epoch: 8
+Loss: 0.3585072776133364
+Epoch [09/60] | 当前动态掩码率: 1.0000
+Epoch: 9
+Loss: 0.32395986873995175
+Epoch [10/60] | 当前动态掩码率: 1.0000
+Epoch: 10
+Loss: 0.3285959186879071
+Epoch [11/60] | 当前动态掩码率: 1.0000
+Epoch: 11
+Loss: 0.3642803640528159
+Epoch [12/60] | 当前动态掩码率: 1.0000
+Epoch: 12
+Loss: 0.31326999786225235
+Epoch [13/60] | 当前动态掩码率: 1.0000
+Epoch: 13
+Loss: 0.32109815695069055
+Epoch [14/60] | 当前动态掩码率: 1.0000
+Epoch: 14
+Loss: 0.3225099803371863
+Epoch [15/60] | 当前动态掩码率: 1.0000
+Epoch: 15
+Loss: 0.3214718123728579
+Epoch [16/60] | 当前动态掩码率: 1.0000
+Epoch: 16
+Loss: 0.38347459787672217
+Epoch [17/60] | 当前动态掩码率: 1.0000
+Epoch: 17
+Loss: 0.34640204635533417
+Epoch [18/60] | 当前动态掩码率: 1.0000
+Epoch: 18
+Loss: 0.31668567725203256
+Epoch [19/60] | 当前动态掩码率: 1.0000
+Epoch: 19
+Loss: 0.3111667260527611
+train: {'score': 0}	val: {'score': 0.5741231126596981}	test: {'score': 0.4851211964930376}
+
+Epoch [20/60] | 当前动态掩码率: 1.0000
+Epoch: 20
+Loss: 0.3061428794806654
+Epoch [21/60] | 当前动态掩码率: 1.0000
+Epoch: 21
+Loss: 0.3168832862919027
+Epoch [22/60] | 当前动态掩码率: 1.0000
+Epoch: 22
+Loss: 0.2843445688486099
+Epoch [23/60] | 当前动态掩码率: 1.0000
+Epoch: 23
+Loss: 0.3314091366800395
+Epoch [24/60] | 当前动态掩码率: 1.0000
+Epoch: 24
+Loss: 0.313062730837952
+Epoch [25/60] | 当前动态掩码率: 1.0000
+Epoch: 25
+Loss: 0.3111576688560573
+Epoch [26/60] | 当前动态掩码率: 1.0000
+Epoch: 26
+Loss: 0.3666860799897801
+Epoch [27/60] | 当前动态掩码率: 1.0000
+Epoch: 27
+Loss: 0.3247409849004312
+Epoch [28/60] | 当前动态掩码率: 1.0000
+Epoch: 28
+Loss: 0.3329117494550618
+Epoch [29/60] | 当前动态掩码率: 1.0000
+Epoch: 29
+Loss: 0.36189742250875995
+Epoch [30/60] | 当前动态掩码率: 1.0000
+Epoch: 30
+Loss: 0.30535876141353085
+Epoch [31/60] | 当前动态掩码率: 1.0000
+Epoch: 31
+Loss: 0.3113119148395278
+Epoch [32/60] | 当前动态掩码率: 1.0000
+Epoch: 32
+Loss: 0.2996490550312129
+Epoch [33/60] | 当前动态掩码率: 1.0000
+Epoch: 33
+Loss: 0.3145433698188175
+Epoch [34/60] | 当前动态掩码率: 1.0000
+Epoch: 34
+Loss: 0.32844883609901776
+Epoch [35/60] | 当前动态掩码率: 1.0000
+Epoch: 35
+Loss: 0.31784440780227835
+Epoch [36/60] | 当前动态掩码率: 1.0000
+Epoch: 36
+Loss: 0.2781730910593813
+Epoch [37/60] | 当前动态掩码率: 1.0000
+Epoch: 37
+Loss: 0.3309131244366819
+Epoch [38/60] | 当前动态掩码率: 1.0000
+Epoch: 38
+Loss: 0.31301464208147745
+Epoch [39/60] | 当前动态掩码率: 1.0000
+Epoch: 39
+Loss: 0.3088540414517576
+train: {'score': 0}	val: {'score': 0.5756794425087108}	test: {'score': 0.5393501805054152}
+
+Epoch [40/60] | 当前动态掩码率: 1.0000
+Epoch: 40
+Loss: 0.30453898486765946
+Epoch [41/60] | 当前动态掩码率: 1.0000
+Epoch: 41
+Loss: 0.32060184194283053
+Epoch [42/60] | 当前动态掩码率: 1.0000
+Epoch: 42
+Loss: 0.32081014662981033
+Epoch [43/60] | 当前动态掩码率: 1.0000
+Epoch: 43
+Loss: 0.2993270964785056
+Epoch [44/60] | 当前动态掩码率: 1.0000
+Epoch: 44
+Loss: 0.3084614791653373
+Epoch [45/60] | 当前动态掩码率: 1.0000
+Epoch: 45
+Loss: 0.3060713898051869
+Epoch [46/60] | 当前动态掩码率: 1.0000
+Epoch: 46
+Loss: 0.30858457020737906
+Epoch [47/60] | 当前动态掩码率: 1.0000
+Epoch: 47
+Loss: 0.3184190829369155
+Epoch [48/60] | 当前动态掩码率: 1.0000
+Epoch: 48
+Loss: 0.2913979881189086
+Epoch [49/60] | 当前动态掩码率: 1.0000
+Epoch: 49
+Loss: 0.2984654429284009
+Epoch [50/60] | 当前动态掩码率: 1.0000
+Epoch: 50
+Loss: 0.285408498888666
+Epoch [51/60] | 当前动态掩码率: 1.0000
+Epoch: 51
+Loss: 0.29373645172877744
+Epoch [52/60] | 当前动态掩码率: 1.0000
+Epoch: 52
+Loss: 0.26851786334406247
+Epoch [53/60] | 当前动态掩码率: 1.0000
+Epoch: 53
+Loss: 0.2686955820430409
+Epoch [54/60] | 当前动态掩码率: 1.0000
+Epoch: 54
+Loss: 0.30529801615259866
+Epoch [55/60] | 当前动态掩码率: 1.0000
+Epoch: 55
+Loss: 0.2806247394870628
+Epoch [56/60] | 当前动态掩码率: 1.0000
+Epoch: 56
+Loss: 0.27097724547440355
+Epoch [57/60] | 当前动态掩码率: 1.0000
+Epoch: 57
+Loss: 0.2991094355556098
+Epoch [58/60] | 当前动态掩码率: 1.0000
+Epoch: 58
+Loss: 0.3054171499203552
+Epoch [59/60] | 当前动态掩码率: 1.0000
+Epoch: 59
+Loss: 0.27818473225290125
+train: {'score': 0}	val: {'score': 0.6643670150987224}	test: {'score': 0.612867457452295}
+
+Epoch [60/60] | 当前动态掩码率: 1.0000
+Epoch: 60
+Loss: 0.291069932281971
+best train: {'score': 0}	val: {'score': 0.6643670150987224}	test: {'score': 0.612867457452295}
+Outputing result to file /root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv

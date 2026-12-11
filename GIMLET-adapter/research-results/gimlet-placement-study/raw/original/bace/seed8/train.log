@@ -1,0 +1,139 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-original/downstream_test.py:332: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=8, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='bace', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='linear', few_shot_prompt_fashion='traversal', output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/original/bace/seed8/results.csv', comparison_protocol_dir='/root/.cache/gift-study/formal-protocol', data_root='/root/.cache/gift-study/property_data')
+BACE(1513)
+Data(edge_attr=[70, 2], edge_index=[2, 70], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[66, 2], edge_index=[2, 66], x=[31, 2], y=[1, 1])
+label split:  0
+Shared protocol: f5bcd63f4d2af6523df4c4e38bc107a6475c473066235f89a59466bbc924bff0
+BACE1 is an aspartic-acid protease important in the pathogenesis of Alzheimer's disease, and in the formation of myelin sheaths. BACE1 is a member of family of aspartic proteases. Same as other aspartic proteases, BACE1 is a bilobal enzyme, each lobe contributing a catalytic Asp residue, with an extended active site cleft localized between the two lobes of the molecule. The assay tests whether the molecule can bind to the BACE1 protein. Is this molecule effective to the assay?
+Epoch: 1
+Loss: 0.7308984622359276
+Epoch: 2
+Loss: 0.7359025776386261
+Epoch: 3
+Loss: 0.7298061884939671
+Epoch: 4
+Loss: 0.7397874742746353
+Epoch: 5
+Loss: 0.6922907903790474
+Epoch: 6
+Loss: 0.733279075473547
+Epoch: 7
+Loss: 0.7131606414914131
+Epoch: 8
+Loss: 0.7158755697309971
+Epoch: 9
+Loss: 0.7125917132943869
+Epoch: 10
+Loss: 0.7083145305514336
+Epoch: 11
+Loss: 0.6966306641697884
+Epoch: 12
+Loss: 0.693990521132946
+Epoch: 13
+Loss: 0.686618272215128
+Epoch: 14
+Loss: 0.6990005150437355
+Epoch: 15
+Loss: 0.7207281701266766
+Epoch: 16
+Loss: 0.7248629610985518
+Epoch: 17
+Loss: 0.7039859779179096
+Epoch: 18
+Loss: 0.6787186563014984
+Epoch: 19
+Loss: 0.6928074955940247
+train: {'score': 0}	val: {'score': 0.6556776556776557}	test: {'score': 0.723526343244653}
+
+Epoch: 20
+Loss: 0.7048962190747261
+Epoch: 21
+Loss: 0.6891310997307301
+Epoch: 22
+Loss: 0.6888938173651695
+Epoch: 23
+Loss: 0.7043211124837399
+Epoch: 24
+Loss: 0.7146756462752819
+Epoch: 25
+Loss: 0.6782482266426086
+Epoch: 26
+Loss: 0.6763372458517551
+Epoch: 27
+Loss: 0.6901295147836208
+Epoch: 28
+Loss: 0.6842074915766716
+Epoch: 29
+Loss: 0.6881079599261284
+Epoch: 30
+Loss: 0.7071099393069744
+Epoch: 31
+Loss: 0.694332130253315
+Epoch: 32
+Loss: 0.6834113243967295
+Epoch: 33
+Loss: 0.6767407134175301
+Epoch: 34
+Loss: 0.6698977872729301
+Epoch: 35
+Loss: 0.6581651568412781
+Epoch: 36
+Loss: 0.6704012788832188
+Epoch: 37
+Loss: 0.6822146475315094
+Epoch: 38
+Loss: 0.6832703985273838
+Epoch: 39
+Loss: 0.6547144278883934
+train: {'score': 0}	val: {'score': 0.6875457875457877}	test: {'score': 0.7379586158928881}
+
+Epoch: 40
+Loss: 0.6843536198139191
+Epoch: 41
+Loss: 0.6780520379543304
+Epoch: 42
+Loss: 0.685562014579773
+Epoch: 43
+Loss: 0.661945004016161
+Epoch: 44
+Loss: 0.6567750237882137
+Epoch: 45
+Loss: 0.661455761641264
+Epoch: 46
+Loss: 0.6726638525724411
+Epoch: 47
+Loss: 0.696247860789299
+Epoch: 48
+Loss: 0.6531413532793522
+Epoch: 49
+Loss: 0.6657144650816917
+Epoch: 50
+Loss: 0.6752466484904289
+Epoch: 51
+Loss: 0.6677848622202873
+Epoch: 52
+Loss: 0.6792739927768707
+Epoch: 53
+Loss: 0.6698683761060238
+Epoch: 54
+Loss: 0.6710358131676912
+Epoch: 55
+Loss: 0.6667375899851322
+Epoch: 56
+Loss: 0.6681070923805237
+Epoch: 57
+Loss: 0.6764159202575684
+Epoch: 58
+Loss: 0.6706559471786022
+Epoch: 59
+Loss: 0.6572060436010361
+train: {'score': 0}	val: {'score': 0.7021978021978021}	test: {'score': 0.748565466875326}
+
+Epoch: 60
+Loss: 0.6700443997979164
+best train: {'score': 0}	val: {'score': 0.7021978021978021}	test: {'score': 0.748565466875326}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/original/bace/seed8/results.csv

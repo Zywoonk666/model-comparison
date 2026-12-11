@@ -1,0 +1,87 @@
+{
+  "arm": "original",
+  "plan": {
+    "dataset": "bace",
+    "command": [
+      "/root/.cache/gift-study/venv/bin/python",
+      "downstream_test.py",
+      "--transformer_backbone",
+      "gimlet",
+      "--model_name_or_path",
+      "haitengzhao/gimlet",
+      "--tokenizer_name",
+      "t5-small",
+      "--dataset",
+      "bace",
+      "--few_shot_fashion",
+      "linear",
+      "--few_shot",
+      "128",
+      "--runseed",
+      "7",
+      "--seed",
+      "42",
+      "--split",
+      "scaffold",
+      "--batch_size",
+      "128",
+      "--grad_accum_step",
+      "8",
+      "--lr",
+      "0.01",
+      "--decay",
+      "0.0",
+      "--epochs",
+      "60",
+      "--test_interval",
+      "20",
+      "--task_policy",
+      "traversal",
+      "--prompt_policy",
+      "traversal",
+      "--prompt_file",
+      "selected_prompt_downstream_task.json",
+      "--few_shot_prompt_fashion",
+      "traversal",
+      "--transform_in_collator",
+      "--no_eval_train",
+      "--comparison_protocol_dir",
+      "/root/.cache/gift-study/formal-protocol",
+      "--output_result_to_file",
+      "/root/.cache/gimlet-placement-study/raw/original/bace/seed7/results.csv",
+      "--data_root",
+      "/root/.cache/gift-study/property_data",
+      "--disable_tqdm"
+    ],
+    "settings": {
+      "few_shot": 128,
+      "runseed": 7,
+      "seed": 42,
+      "split": "scaffold",
+      "fractions": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "batch_size": 128,
+      "grad_accum_step": 8,
+      "epochs": 60,
+      "test_interval": 20,
+      "eval_epochs": [
+        19,
+        39,
+        59
+      ],
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "optimizer": "Adam",
+      "regression_metric": "residual_std_ddof1"
+    },
+    "manifests": [
+      {
+        "task": 0,
+        "protocol_sha256": "c8899bbaaf18c1ac8a5ec02e9f1c7fac9671cb96291dfddfeeb3738ce5dca075"
+      }
+    ]
+  }
+}

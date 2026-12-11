@@ -1,0 +1,145 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-adapter/downstream_test.py:343: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=7, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='bbbp', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='adapter', few_shot_prompt_fashion='traversal', adapter_dim=64, output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/none/bbbp/seed7/results.csv', comparison_protocol_dir='/root/.cache/gift-study/formal-protocol', data_root='/root/.cache/gift-study/property_data')
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.4.norm.weight', 'encoder.adapters.3.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.2.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.0.norm.bias', 'encoder.adapters.2.down.weight', 'encoder.adapters.0.up.bias', 'encoder.adapters.3.up.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.4.down.bias', 'encoder.adapters.0.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.2.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.up.bias', 'encoder.adapters.3.up.weight', 'encoder.adapters.0.down.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.norm.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.1.down.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+BBPB(2039)
+Data(edge_attr=[40, 2], edge_index=[2, 40], x=[20, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[46, 2], edge_index=[2, 46], x=[23, 2], y=[1, 1])
+label split:  0
+Shared protocol: 42ef5a20f4b54ead38734f13f9aa5bcc174516bf9550616f82181e012053f846
+In general, molecules that passively diffuse across the brain blood barrier have the molecular weight less than 500, with a LogP of 2-4, and no more than five hydrogen bond donors or acceptors. Does the molecule adhere to the three rules or not?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.4.norm.weight', 'encoder.adapters.3.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.2.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.0.norm.bias', 'encoder.adapters.2.down.weight', 'encoder.adapters.0.up.bias', 'encoder.adapters.3.up.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.4.down.bias', 'encoder.adapters.0.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.2.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.up.bias', 'encoder.adapters.3.up.weight', 'encoder.adapters.0.down.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.norm.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.1.down.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=0, total trainable=16435200
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 1.4169756509363651
+Epoch: 2
+Loss: 1.4806343838572502
+Epoch: 3
+Loss: 1.3435988277196884
+Epoch: 4
+Loss: 1.305007379502058
+Epoch: 5
+Loss: 1.2383401542901993
+Epoch: 6
+Loss: 1.1366347633302212
+Epoch: 7
+Loss: 1.2245360687375069
+Epoch: 8
+Loss: 1.111759189516306
+Epoch: 9
+Loss: 1.1191550120711327
+Epoch: 10
+Loss: 1.0264420099556446
+Epoch: 11
+Loss: 1.0139906890690327
+Epoch: 12
+Loss: 0.9439252614974976
+Epoch: 13
+Loss: 0.8962273020297289
+Epoch: 14
+Loss: 0.9390006065368652
+Epoch: 15
+Loss: 0.9437282364815474
+Epoch: 16
+Loss: 0.895505977794528
+Epoch: 17
+Loss: 0.8431137967854738
+Epoch: 18
+Loss: 0.9142720997333527
+Epoch: 19
+Loss: 0.8109688721597195
+train: {'score': 0}	val: {'score': 0.9058050383351588}	test: {'score': 0.619020061728395}
+
+Epoch: 20
+Loss: 0.8171952217817307
+Epoch: 21
+Loss: 0.8290088679641485
+Epoch: 22
+Loss: 0.8378732018172741
+Epoch: 23
+Loss: 0.8339537270367146
+Epoch: 24
+Loss: 0.7960802838206291
+Epoch: 25
+Loss: 0.7732172701507807
+Epoch: 26
+Loss: 0.7763237301260233
+Epoch: 27
+Loss: 0.7918784394860268
+Epoch: 28
+Loss: 0.7108605355024338
+Epoch: 29
+Loss: 0.8181167878210545
+Epoch: 30
+Loss: 0.7516212342306972
+Epoch: 31
+Loss: 0.7182046920061111
+Epoch: 32
+Loss: 0.7147164419293404
+Epoch: 33
+Loss: 0.7878692075610161
+Epoch: 34
+Loss: 0.7571444101631641
+Epoch: 35
+Loss: 0.7219305578619242
+Epoch: 36
+Loss: 0.7544061280786991
+Epoch: 37
+Loss: 0.7510837148874998
+Epoch: 38
+Loss: 0.7532681096345186
+Epoch: 39
+Loss: 0.7346937414258718
+train: {'score': 0}	val: {'score': 0.9140695011450761}	test: {'score': 0.6317515432098766}
+
+Epoch: 40
+Loss: 0.6835982082411647
+Epoch: 41
+Loss: 0.7213234603404999
+Epoch: 42
+Loss: 0.7287925239652395
+Epoch: 43
+Loss: 0.6928542945533991
+Epoch: 44
+Loss: 0.7148455828428268
+Epoch: 45
+Loss: 0.6930709611624479
+Epoch: 46
+Loss: 0.6698988098651171
+Epoch: 47
+Loss: 0.6824519000947475
+Epoch: 48
+Loss: 0.6962606012821198
+Epoch: 49
+Loss: 0.6756895016878843
+Epoch: 50
+Loss: 0.6605619248002768
+Epoch: 51
+Loss: 0.6858048401772976
+Epoch: 52
+Loss: 0.6670661233365536
+Epoch: 53
+Loss: 0.6215757466852665
+Epoch: 54
+Loss: 0.6356837283819914
+Epoch: 55
+Loss: 0.655661704018712
+Epoch: 56
+Loss: 0.6719235274940729
+Epoch: 57
+Loss: 0.6231225859373808
+Epoch: 58
+Loss: 0.6711395923048258
+Epoch: 59
+Loss: 0.6285059712827206
+train: {'score': 0}	val: {'score': 0.9176540874240765}	test: {'score': 0.6440972222222223}
+
+Epoch: 60
+Loss: 0.633556678891182
+best train: {'score': 0}	val: {'score': 0.9176540874240765}	test: {'score': 0.6440972222222223}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/none/bbbp/seed7/results.csv

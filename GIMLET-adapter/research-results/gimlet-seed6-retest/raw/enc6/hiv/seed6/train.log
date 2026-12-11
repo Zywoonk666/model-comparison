@@ -1,0 +1,145 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-adapter/downstream_test.py:343: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=6, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='hiv', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='adapter', few_shot_prompt_fashion='traversal', adapter_dim=64, output_model_dir='', output_result_to_file='/root/.cache/gimlet-seed6-retest/raw/enc6/hiv/seed6/results.csv', comparison_protocol_dir='/root/model-comparison/GIFT/cache/graph2token_protocol', data_root='/root/.cache/gift-study/property_data')
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.2.down.bias', 'encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.5.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.5.down.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.5.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.up.bias', 'encoder.adapters.4.up.weight', 'encoder.adapters.3.down.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.2.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+HIV(41127)
+Data(edge_attr=[40, 2], edge_index=[2, 40], x=[19, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[32, 2], edge_index=[2, 32], x=[16, 2], y=[1, 1])
+label split:  0
+Shared protocol: ebd748947e9f02734fd20ceb3c755b94c767ff842af2fd4e74517eb54b71d03a
+Human immunodeficiency viruses (HIV) are a type of retrovirus, which induces acquired immune deficiency syndrome (AIDs).  Now there are six main classes of antiretroviral drugs for treating AIDs patients approved by FDA, which are the nucleoside reverse transcriptase inhibitors (NRTIs), the non-nucleoside reverse transcriptase inhibitors (NNRTIs), the protease inhibitors, the integrase inhibitor, the fusion inhibitor, and the chemokine receptor CCR5 antagonist.  Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.2.down.bias', 'encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.4.up.bias', 'encoder.adapters.5.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.5.down.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.weight', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.5.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.up.bias', 'encoder.adapters.4.up.weight', 'encoder.adapters.3.down.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.2.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.8000398725271225
+Epoch: 2
+Loss: 0.6930412873625755
+Epoch: 3
+Loss: 0.6627530567348003
+Epoch: 4
+Loss: 0.662448588758707
+Epoch: 5
+Loss: 0.6376115120947361
+Epoch: 6
+Loss: 0.6377707049250603
+Epoch: 7
+Loss: 0.6152901574969292
+Epoch: 8
+Loss: 0.6248277965933084
+Epoch: 9
+Loss: 0.6125913430005312
+Epoch: 10
+Loss: 0.5881088823080063
+Epoch: 11
+Loss: 0.5779642388224602
+Epoch: 12
+Loss: 0.5559836886823177
+Epoch: 13
+Loss: 0.555714163929224
+Epoch: 14
+Loss: 0.5219351910054684
+Epoch: 15
+Loss: 0.50530587695539
+Epoch: 16
+Loss: 0.5051583107560873
+Epoch: 17
+Loss: 0.5217634662985802
+Epoch: 18
+Loss: 0.4924896191805601
+Epoch: 19
+Loss: 0.4607730284333229
+train: {'score': 0}	val: {'score': 0.6668503821281598}	test: {'score': 0.7087525830935322}
+
+Epoch: 20
+Loss: 0.4381096940487623
+Epoch: 21
+Loss: 0.4199325293302536
+Epoch: 22
+Loss: 0.40759183280169964
+Epoch: 23
+Loss: 0.36972734052687883
+Epoch: 24
+Loss: 0.3555051824077964
+Epoch: 25
+Loss: 0.3161926483735442
+Epoch: 26
+Loss: 0.3028735499829054
+Epoch: 27
+Loss: 0.31397839915007353
+Epoch: 28
+Loss: 0.25654394179582596
+Epoch: 29
+Loss: 0.2379671793896705
+Epoch: 30
+Loss: 0.29701329208910465
+Epoch: 31
+Loss: 0.2616553162224591
+Epoch: 32
+Loss: 0.2532539691310376
+Epoch: 33
+Loss: 0.22016596281901002
+Epoch: 34
+Loss: 0.2582530016079545
+Epoch: 35
+Loss: 0.21142427250742912
+Epoch: 36
+Loss: 0.22775689512491226
+Epoch: 37
+Loss: 0.2213904713280499
+Epoch: 38
+Loss: 0.16201426973566413
+Epoch: 39
+Loss: 0.1869141806382686
+train: {'score': 0}	val: {'score': 0.6699827307466196}	test: {'score': 0.7157438343730084}
+
+Epoch: 40
+Loss: 0.29618601128458977
+Epoch: 41
+Loss: 0.11598007794236764
+Epoch: 42
+Loss: 0.12894661101745442
+Epoch: 43
+Loss: 0.1242326779756695
+Epoch: 44
+Loss: 0.08541875908849761
+Epoch: 45
+Loss: 0.15596165985334665
+Epoch: 46
+Loss: 0.12043819815153256
+Epoch: 47
+Loss: 0.11143303249264136
+Epoch: 48
+Loss: 0.15519345353823155
+Epoch: 49
+Loss: 0.16297297808341682
+Epoch: 50
+Loss: 0.0894401821133215
+Epoch: 51
+Loss: 0.0996893186820671
+Epoch: 52
+Loss: 0.058907734346576035
+Epoch: 53
+Loss: 0.10634763617417775
+Epoch: 54
+Loss: 0.049465083167888224
+Epoch: 55
+Loss: 0.06298084279114846
+Epoch: 56
+Loss: 0.06005298451054841
+Epoch: 57
+Loss: 0.07238716427673353
+Epoch: 58
+Loss: 0.03614405181724578
+Epoch: 59
+Loss: 0.22405525234353263
+train: {'score': 0}	val: {'score': 0.6838532480893591}	test: {'score': 0.6988354352150487}
+
+Epoch: 60
+Loss: 0.08342554107366595
+best train: {'score': 0}	val: {'score': 0.6838532480893591}	test: {'score': 0.6988354352150487}
+Outputing result to file /root/.cache/gimlet-seed6-retest/raw/enc6/hiv/seed6/results.csv

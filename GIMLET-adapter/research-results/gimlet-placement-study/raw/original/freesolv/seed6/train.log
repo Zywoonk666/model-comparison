@@ -1,0 +1,139 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-original/downstream_test.py:332: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=6, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='freesolv', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='linear', few_shot_prompt_fashion='traversal', output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/original/freesolv/seed6/results.csv', comparison_protocol_dir='/root/model-comparison/GIFT/cache/graph2token_protocol', data_root='/root/.cache/gift-study/property_data')
+FreeSolv(642)
+Data(edge_attr=[26, 2], edge_index=[2, 26], x=[13, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[8, 2], edge_index=[2, 8], x=[5, 2], y=[1, 1])
+label split:  0
+Shared protocol: ea512f1fc2e1d310916f0a31aa455910d5d1028254ffb2d96d229cea0f7eaf4c
+The free energy of hydration can be approximated by ΔG_hyd = ΔG_solv,soln - ΔG_solv,gas + RT ln (10^(-pKa)). Can you tell me the free energy of hydration (by using the negative pka) of this molecule, predicted by using ΔG_solv and negative pka?
+Epoch: 1
+Loss: 1.7986788460702607
+Epoch: 2
+Loss: 1.767932678713943
+Epoch: 3
+Loss: 1.7030836560509421
+Epoch: 4
+Loss: 1.6838669632420395
+Epoch: 5
+Loss: 1.6604703303539392
+Epoch: 6
+Loss: 1.6482780088077893
+Epoch: 7
+Loss: 1.6349733345436328
+Epoch: 8
+Loss: 1.6578943332036336
+Epoch: 9
+Loss: 1.603621533422759
+Epoch: 10
+Loss: 1.6303628827586318
+Epoch: 11
+Loss: 1.5882205999258794
+Epoch: 12
+Loss: 1.5854697155229973
+Epoch: 13
+Loss: 1.5854935862801292
+Epoch: 14
+Loss: 1.5760017561190056
+Epoch: 15
+Loss: 1.5866526618148342
+Epoch: 16
+Loss: 1.5707358591484302
+Epoch: 17
+Loss: 1.5887050339669893
+Epoch: 18
+Loss: 1.5824932004466201
+Epoch: 19
+Loss: 1.5720529917514685
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 5.301650047302246, 'corrcoef': 0.526985786285193, 'R-Square': -0.05379702418585852, 'score': 5.301650047302246}	test: {'ratio': 1.0, 'RMSE': 3.83563494682312, 'corrcoef': 0.2618817847309142, 'R-Square': -1.1098952008790337, 'score': 3.83563494682312}
+
+Epoch: 20
+Loss: 1.6107620578823667
+Epoch: 21
+Loss: 1.560086727142334
+Epoch: 22
+Loss: 1.600222717631947
+Epoch: 23
+Loss: 1.5804089271661006
+Epoch: 24
+Loss: 1.5579708778496943
+Epoch: 25
+Loss: 1.573428005883188
+Epoch: 26
+Loss: 1.5652036161133738
+Epoch: 27
+Loss: 1.5542206366856892
+Epoch: 28
+Loss: 1.5430303848151006
+Epoch: 29
+Loss: 1.5680347681045532
+Epoch: 30
+Loss: 1.5359068711598713
+Epoch: 31
+Loss: 1.529178135322802
+Epoch: 32
+Loss: 1.5548148949940999
+Epoch: 33
+Loss: 1.5389538606007893
+Epoch: 34
+Loss: 1.5930708971890537
+Epoch: 35
+Loss: 1.5467272166049841
+Epoch: 36
+Loss: 1.53581677422379
+Epoch: 37
+Loss: 1.5226644711060957
+Epoch: 38
+Loss: 1.5286210811499394
+Epoch: 39
+Loss: 1.528375986850623
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 5.247856616973877, 'corrcoef': 0.5365893924025655, 'R-Square': -0.017153892993349684, 'score': 5.247856616973877}	test: {'ratio': 1.0, 'RMSE': 3.7027015686035156, 'corrcoef': 0.344659761020354, 'R-Square': -0.9948341644243548, 'score': 3.7027015686035156}
+
+Epoch: 40
+Loss: 1.5400598952264497
+Epoch: 41
+Loss: 1.524339665066112
+Epoch: 42
+Loss: 1.520216085694053
+Epoch: 43
+Loss: 1.5111188274441343
+Epoch: 44
+Loss: 1.5582454638047651
+Epoch: 45
+Loss: 1.5201335639664622
+Epoch: 46
+Loss: 1.5202486045432813
+Epoch: 47
+Loss: 1.5362578666571416
+Epoch: 48
+Loss: 1.518806587566029
+Epoch: 49
+Loss: 1.5264594482653069
+Epoch: 50
+Loss: 1.5154337160515063
+Epoch: 51
+Loss: 1.5082472887906162
+Epoch: 52
+Loss: 1.5120477640267573
+Epoch: 53
+Loss: 1.5220840844241055
+Epoch: 54
+Loss: 1.5153942866758867
+Epoch: 55
+Loss: 1.5028083252184319
+Epoch: 56
+Loss: 1.5091849673878064
+Epoch: 57
+Loss: 1.5074434858379941
+Epoch: 58
+Loss: 1.4952253825736768
+Epoch: 59
+Loss: 1.4995356436931726
+train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 5.310901165008545, 'corrcoef': 0.5028425190938677, 'R-Square': -0.027647370515513803, 'score': 5.310901165008545}	test: {'ratio': 1.0, 'RMSE': 3.4129271507263184, 'corrcoef': 0.4477048805303466, 'R-Square': -0.6349608588167244, 'score': 3.4129271507263184}
+
+Epoch: 60
+Loss: 1.4967214916691636
+best train: {'score': 0}	val: {'ratio': 1.0, 'RMSE': 5.247856616973877, 'corrcoef': 0.5365893924025655, 'R-Square': -0.017153892993349684, 'score': 5.247856616973877}	test: {'ratio': 1.0, 'RMSE': 3.7027015686035156, 'corrcoef': 0.344659761020354, 'R-Square': -0.9948341644243548, 'score': 3.7027015686035156}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/original/freesolv/seed6/results.csv

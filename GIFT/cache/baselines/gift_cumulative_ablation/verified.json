@@ -1,0 +1,1154 @@
+[
+  {
+    "stage": "full",
+    "dataset": "bace",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.7333333333333334,
+        "test": 0.78716744913928,
+        "gimlet": 0.8287254390540776,
+        "historical_full": 0.78716744913928,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "bace",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.7117216117216117,
+        "test": 0.758129021039819,
+        "gimlet": 0.8287254390540776,
+        "historical_full": 0.78716744913928,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "bace",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.7018315018315019,
+        "test": 0.7925578160319945,
+        "gimlet": 0.8287254390540776,
+        "historical_full": 0.78716744913928,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "bace",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 0.694871794871795,
+        "test": 0.7708224656581464,
+        "gimlet": 0.8287254390540776,
+        "historical_full": 0.78716744913928,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "bbbp",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.9246241162999105,
+        "test": 0.6630015432098765,
+        "gimlet": 0.6977237654320987,
+        "historical_full": 0.6630015432098765,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "bbbp",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.9225331076371602,
+        "test": 0.6536458333333334,
+        "gimlet": 0.6977237654320987,
+        "historical_full": 0.6630015432098765,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "bbbp",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.9181519466294931,
+        "test": 0.6326195987654321,
+        "gimlet": 0.6977237654320987,
+        "historical_full": 0.6630015432098765,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "bbbp",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 0.9307975704470776,
+        "test": 0.6594328703703705,
+        "gimlet": 0.6977237654320987,
+        "historical_full": 0.6630015432098765,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "hiv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.7492437046835195,
+        "test": 0.683788794685104,
+        "gimlet": 0.6988354352150487,
+        "historical_full": 0.683788794685104,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "hiv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.7662037037037037,
+        "test": 0.7011838776337896,
+        "gimlet": 0.6988354352150487,
+        "historical_full": 0.683788794685104,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "hiv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.7438424701156182,
+        "test": 0.680177291952336,
+        "gimlet": 0.6988354352150487,
+        "historical_full": 0.683788794685104,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "hiv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.7410836762688614,
+        "test": 0.693528264354275,
+        "gimlet": 0.6988354352150487,
+        "historical_full": 0.683788794685104,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "tox21",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.7523510971786834,
+        "test": 0.7695254800590842,
+        "gimlet": 0.7486613737075332,
+        "historical_full": 0.7695254800590842,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 1,
+        "epoch": 59,
+        "valid": 0.6984053156146179,
+        "test": 0.7800488102501526,
+        "gimlet": 0.810097620500305,
+        "historical_full": 0.7800488102501526,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          39
+        ]
+      },
+      {
+        "task": 2,
+        "epoch": 39,
+        "valid": 0.7585856662223068,
+        "test": 0.6964813719692489,
+        "gimlet": 0.7416363943566782,
+        "historical_full": 0.6964813719692489,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 3,
+        "epoch": 19,
+        "valid": 0.5638731806804487,
+        "test": 0.48817403153591593,
+        "gimlet": 0.533141911621569,
+        "historical_full": 0.4881740315359159,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          10
+        ]
+      },
+      {
+        "task": 4,
+        "epoch": 59,
+        "valid": 0.5731944951893801,
+        "test": 0.572732764064688,
+        "gimlet": 0.5514812882677576,
+        "historical_full": 0.572732764064688,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 5,
+        "epoch": 59,
+        "valid": 0.7421413502109705,
+        "test": 0.5253507431587721,
+        "gimlet": 0.6461314071398805,
+        "historical_full": 0.5253507431587721,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 6,
+        "epoch": 59,
+        "valid": 0.6191086691086691,
+        "test": 0.688168449197861,
+        "gimlet": 0.6292613636363635,
+        "historical_full": 0.688168449197861,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 7,
+        "epoch": 19,
+        "valid": 0.6109813084112149,
+        "test": 0.5079944303068132,
+        "gimlet": 0.5547846545349786,
+        "historical_full": 0.5079944303068132,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 8,
+        "epoch": 39,
+        "valid": 0.6061084026383711,
+        "test": 0.593398382559775,
+        "gimlet": 0.6304061181434598,
+        "historical_full": 0.593398382559775,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 9,
+        "epoch": 59,
+        "valid": 0.5516171328671329,
+        "test": 0.643578402737211,
+        "gimlet": 0.6110322957523158,
+        "historical_full": 0.643578402737211,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 10,
+        "epoch": 59,
+        "valid": 0.6184368387758218,
+        "test": 0.5911396181384247,
+        "gimlet": 0.7591984884645984,
+        "historical_full": 0.5911396181384247,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 11,
+        "epoch": 19,
+        "valid": 0.5817421602787456,
+        "test": 0.5623775141825684,
+        "gimlet": 0.5982465188241362,
+        "historical_full": 0.5623775141825684,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "tox21",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.7576752749166542,
+        "test": 0.7904357459379616,
+        "gimlet": 0.7486613737075332,
+        "historical_full": 0.7695254800590842,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 1,
+        "epoch": 59,
+        "valid": 0.7029235880398672,
+        "test": 0.8073520439292251,
+        "gimlet": 0.810097620500305,
+        "historical_full": 0.7800488102501526,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          39
+        ]
+      },
+      {
+        "task": 2,
+        "epoch": 39,
+        "valid": 0.781078736325356,
+        "test": 0.7266621610205287,
+        "gimlet": 0.7416363943566782,
+        "historical_full": 0.6964813719692489,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 3,
+        "epoch": 39,
+        "valid": 0.6459627329192547,
+        "test": 0.5831224450068133,
+        "gimlet": 0.533141911621569,
+        "historical_full": 0.4881740315359159,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          10
+        ]
+      },
+      {
+        "task": 4,
+        "epoch": 59,
+        "valid": 0.6026671538180489,
+        "test": 0.6526866368304001,
+        "gimlet": 0.5514812882677576,
+        "historical_full": 0.572732764064688,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 5,
+        "epoch": 59,
+        "valid": 0.6325949367088607,
+        "test": 0.5740380608417835,
+        "gimlet": 0.6461314071398805,
+        "historical_full": 0.5253507431587721,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 6,
+        "epoch": 59,
+        "valid": 0.41794871794871796,
+        "test": 0.5408589572192514,
+        "gimlet": 0.6292613636363635,
+        "historical_full": 0.688168449197861,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 7,
+        "epoch": 39,
+        "valid": 0.6609813084112149,
+        "test": 0.5587938733374946,
+        "gimlet": 0.5547846545349786,
+        "historical_full": 0.5079944303068132,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 8,
+        "epoch": 59,
+        "valid": 0.6276646592104006,
+        "test": 0.684818917018284,
+        "gimlet": 0.6304061181434598,
+        "historical_full": 0.593398382559775,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 9,
+        "epoch": 39,
+        "valid": 0.546284965034965,
+        "test": 0.5821997830259535,
+        "gimlet": 0.6110322957523158,
+        "historical_full": 0.643578402737211,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 10,
+        "epoch": 59,
+        "valid": 0.6437187793119997,
+        "test": 0.611873508353222,
+        "gimlet": 0.7591984884645984,
+        "historical_full": 0.5911396181384247,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 11,
+        "epoch": 19,
+        "valid": 0.5923344947735192,
+        "test": 0.5672769468798349,
+        "gimlet": 0.5982465188241362,
+        "historical_full": 0.5623775141825684,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "tox21",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.7558342041100661,
+        "test": 0.8019756277695715,
+        "gimlet": 0.7486613737075332,
+        "historical_full": 0.7695254800590842,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 1,
+        "epoch": 59,
+        "valid": 0.7273089700996678,
+        "test": 0.8083435021354485,
+        "gimlet": 0.810097620500305,
+        "historical_full": 0.7800488102501526,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          39
+        ]
+      },
+      {
+        "task": 2,
+        "epoch": 39,
+        "valid": 0.7695677013902115,
+        "test": 0.7146869983948635,
+        "gimlet": 0.7416363943566782,
+        "historical_full": 0.6964813719692489,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 3,
+        "epoch": 19,
+        "valid": 0.6317789932325948,
+        "test": 0.5636558302511193,
+        "gimlet": 0.533141911621569,
+        "historical_full": 0.4881740315359159,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          10
+        ]
+      },
+      {
+        "task": 4,
+        "epoch": 59,
+        "valid": 0.5937766410912191,
+        "test": 0.6424727492380768,
+        "gimlet": 0.5514812882677576,
+        "historical_full": 0.572732764064688,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 5,
+        "epoch": 39,
+        "valid": 0.6296940928270042,
+        "test": 0.5863314349215168,
+        "gimlet": 0.6461314071398805,
+        "historical_full": 0.5253507431587721,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 6,
+        "epoch": 59,
+        "valid": 0.42820512820512824,
+        "test": 0.5810494652406417,
+        "gimlet": 0.6292613636363635,
+        "historical_full": 0.688168449197861,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 7,
+        "epoch": 39,
+        "valid": 0.6718328141225337,
+        "test": 0.558985931723244,
+        "gimlet": 0.5547846545349786,
+        "historical_full": 0.5079944303068132,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 8,
+        "epoch": 59,
+        "valid": 0.6256572029442692,
+        "test": 0.6736550632911392,
+        "gimlet": 0.6304061181434598,
+        "historical_full": 0.593398382559775,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 9,
+        "epoch": 59,
+        "valid": 0.5568181818181818,
+        "test": 0.6464992072102145,
+        "gimlet": 0.6110322957523158,
+        "historical_full": 0.643578402737211,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 10,
+        "epoch": 59,
+        "valid": 0.6502628536526841,
+        "test": 0.7038583929992044,
+        "gimlet": 0.7591984884645984,
+        "historical_full": 0.5911396181384247,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 11,
+        "epoch": 19,
+        "valid": 0.5998373983739838,
+        "test": 0.5534811758638474,
+        "gimlet": 0.5982465188241362,
+        "historical_full": 0.5623775141825684,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "tox21",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.7568293775190328,
+        "test": 0.8077917282127032,
+        "gimlet": 0.7486613737075332,
+        "historical_full": 0.7695254800590842,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 1,
+        "epoch": 39,
+        "valid": 0.6974086378737542,
+        "test": 0.8008694325808421,
+        "gimlet": 0.810097620500305,
+        "historical_full": 0.7800488102501526,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          39
+        ]
+      },
+      {
+        "task": 2,
+        "epoch": 59,
+        "valid": 0.7680653420512494,
+        "test": 0.7181295936470389,
+        "gimlet": 0.7416363943566782,
+        "historical_full": 0.6964813719692489,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 3,
+        "epoch": 39,
+        "valid": 0.6667748215444517,
+        "test": 0.6015670624878334,
+        "gimlet": 0.533141911621569,
+        "historical_full": 0.4881740315359159,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": [
+          10
+        ]
+      },
+      {
+        "task": 4,
+        "epoch": 39,
+        "valid": 0.5933503836317136,
+        "test": 0.6389308366052553,
+        "gimlet": 0.5514812882677576,
+        "historical_full": 0.572732764064688,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 5,
+        "epoch": 39,
+        "valid": 0.6157700421940928,
+        "test": 0.5382692040561189,
+        "gimlet": 0.6461314071398805,
+        "historical_full": 0.5253507431587721,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 6,
+        "epoch": 39,
+        "valid": 0.3971306471306471,
+        "test": 0.5037600267379679,
+        "gimlet": 0.6292613636363635,
+        "historical_full": 0.688168449197861,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 7,
+        "epoch": 39,
+        "valid": 0.6577881619937694,
+        "test": 0.5619868440005762,
+        "gimlet": 0.5547846545349786,
+        "historical_full": 0.5079944303068132,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 8,
+        "epoch": 59,
+        "valid": 0.6084026383710927,
+        "test": 0.6486902250351618,
+        "gimlet": 0.6304061181434598,
+        "historical_full": 0.593398382559775,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 9,
+        "epoch": 59,
+        "valid": 0.5367132867132867,
+        "test": 0.630726863055996,
+        "gimlet": 0.6110322957523158,
+        "historical_full": 0.643578402737211,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 10,
+        "epoch": 59,
+        "valid": 0.651244464803787,
+        "test": 0.6939638027048528,
+        "gimlet": 0.7591984884645984,
+        "historical_full": 0.5911396181384247,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      },
+      {
+        "task": 11,
+        "epoch": 39,
+        "valid": 0.5951219512195122,
+        "test": 0.5727178958225889,
+        "gimlet": 0.5982465188241362,
+        "historical_full": 0.5623775141825684,
+        "historical_epoch": 19,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "esol",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 1.0563803911209106,
+        "test": 1.0947775840759277,
+        "gimlet": 1.0328255891799927,
+        "historical_full": 1.0947775840759277,
+        "historical_epoch": 39,
+        "coverage": 1.0,
+        "rmse": 1.3450791835784912,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "esol",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 1.1593449115753174,
+        "test": 0.9366914629936218,
+        "gimlet": 1.0328255891799927,
+        "historical_full": 1.0947775840759277,
+        "historical_epoch": 39,
+        "coverage": 1.0,
+        "rmse": 1.0685399770736694,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "esol",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 1.047482967376709,
+        "test": 1.1113380193710327,
+        "gimlet": 1.0328255891799927,
+        "historical_full": 1.0947775840759277,
+        "historical_epoch": 39,
+        "coverage": 1.0,
+        "rmse": 1.222326636314392,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "esol",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 1.0998865365982056,
+        "test": 1.0338259935379028,
+        "gimlet": 1.0328255891799927,
+        "historical_full": 1.0947775840759277,
+        "historical_epoch": 39,
+        "coverage": 1.0,
+        "rmse": 1.0424885749816895,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "freesolv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 3.604987382888794,
+        "test": 2.243765115737915,
+        "gimlet": 2.4556219577789307,
+        "historical_full": 2.243765115737915,
+        "historical_epoch": 19,
+        "coverage": 1.0,
+        "rmse": 2.2445759773254395,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "freesolv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 3.7937698364257812,
+        "test": 2.608734607696533,
+        "gimlet": 2.4556219577789307,
+        "historical_full": 2.243765115737915,
+        "historical_epoch": 19,
+        "coverage": 1.0,
+        "rmse": 2.59102463722229,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "freesolv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 3.726449728012085,
+        "test": 2.45715594291687,
+        "gimlet": 2.4556219577789307,
+        "historical_full": 2.243765115737915,
+        "historical_epoch": 19,
+        "coverage": 1.0,
+        "rmse": 2.6110095977783203,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "freesolv",
+    "seed": 6,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 3.859490156173706,
+        "test": 2.353649139404297,
+        "gimlet": 2.4556219577789307,
+        "historical_full": 2.243765115737915,
+        "historical_epoch": 19,
+        "coverage": 1.0,
+        "rmse": 2.5377211570739746,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "bbbp",
+    "seed": 7,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 39,
+        "valid": 0.9262172657572438,
+        "test": 0.6647376543209877,
+        "gimlet": 0.7182677469135802,
+        "historical_full": 0.6647376543209877,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "bbbp",
+    "seed": 7,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 0.9342825848849945,
+        "test": 0.6532600308641974,
+        "gimlet": 0.7182677469135802,
+        "historical_full": 0.6647376543209877,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "bbbp",
+    "seed": 7,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 0.932689435427661,
+        "test": 0.6708140432098765,
+        "gimlet": 0.7182677469135802,
+        "historical_full": 0.6647376543209877,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "bbbp",
+    "seed": 7,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 19,
+        "valid": 0.9340834412028278,
+        "test": 0.6702353395061729,
+        "gimlet": 0.7182677469135802,
+        "historical_full": 0.6647376543209877,
+        "historical_epoch": 39,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "full",
+    "dataset": "bbbp",
+    "seed": 8,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.9229313950014936,
+        "test": 0.6640625,
+        "gimlet": 0.689332561728395,
+        "historical_full": 0.6640625,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot",
+    "dataset": "bbbp",
+    "seed": 8,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.9235288260479937,
+        "test": 0.6545138888888887,
+        "gimlet": 0.689332561728395,
+        "historical_full": 0.6640625,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem",
+    "dataset": "bbbp",
+    "seed": 8,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.9230309668425769,
+        "test": 0.6750578703703703,
+        "gimlet": 0.689332561728395,
+        "historical_full": 0.6640625,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  },
+  {
+    "stage": "no_ot_gem_relax",
+    "dataset": "bbbp",
+    "seed": 8,
+    "tasks": [
+      {
+        "task": 0,
+        "epoch": 59,
+        "valid": 0.9228318231604102,
+        "test": 0.644675925925926,
+        "gimlet": 0.689332561728395,
+        "historical_full": 0.6640625,
+        "historical_epoch": 59,
+        "coverage": null,
+        "rmse": null,
+        "nonfinite": []
+      }
+    ]
+  }
+]

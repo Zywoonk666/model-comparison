@@ -1,0 +1,139 @@
+Total Trainable Model size: 39681176
+HIV(41127)
+Data(edge_attr=[40, 2], edge_index=[2, 40], x=[19, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[32, 2], edge_index=[2, 32], x=[16, 2], y=[1, 1])
+label split:  0
+Shared protocol: ebd748947e9f02734fd20ceb3c755b94c767ff842af2fd4e74517eb54b71d03a
+Human immunodeficiency viruses (HIV) are a type of retrovirus, which induces acquired immune deficiency syndrome (AIDs).  Now there are six main classes of antiretroviral drugs for treating AIDs patients approved by FDA, which are the nucleoside reverse transcriptase inhibitors (NRTIs), the non-nucleoside reverse transcriptase inhibitors (NNRTIs), the protease inhibitors, the integrase inhibitor, the fusion inhibitor, and the chemokine receptor CCR5 antagonist.  Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.8424499966204166
+Epoch: 2
+Loss: 0.7588777355849743
+Epoch: 3
+Loss: 0.7159852534532547
+Epoch: 4
+Loss: 0.7383546195924282
+Epoch: 5
+Loss: 0.7246829234063625
+Epoch: 6
+Loss: 0.7182090505957603
+Epoch: 7
+Loss: 0.7227903082966805
+Epoch: 8
+Loss: 0.6971545740962029
+Epoch: 9
+Loss: 0.6956196427345276
+Epoch: 10
+Loss: 0.7013707384467125
+Epoch: 11
+Loss: 0.691411953419447
+Epoch: 12
+Loss: 0.6812445484101772
+Epoch: 13
+Loss: 0.679925799369812
+Epoch: 14
+Loss: 0.6991019174456596
+Epoch: 15
+Loss: 0.6719961427152157
+Epoch: 16
+Loss: 0.6808049567043781
+Epoch: 17
+Loss: 0.6771236062049866
+Epoch: 18
+Loss: 0.6674799770116806
+Epoch: 19
+Loss: 0.6768269017338753
+train: {'score': 0}	val: {'score': 0.7179600235155791}	test: {'score': 0.7251878174549529}
+
+Epoch: 20
+Loss: 0.6980171129107475
+Epoch: 21
+Loss: 0.6708393394947052
+Epoch: 22
+Loss: 0.6594273336231709
+Epoch: 23
+Loss: 0.6633829437196255
+Epoch: 24
+Loss: 0.6426427252590656
+Epoch: 25
+Loss: 0.6682161130011082
+Epoch: 26
+Loss: 0.6462264806032181
+Epoch: 27
+Loss: 0.6470212638378143
+Epoch: 28
+Loss: 0.6271776761859655
+Epoch: 29
+Loss: 0.6348020788282156
+Epoch: 30
+Loss: 0.6729602999985218
+Epoch: 31
+Loss: 0.6370416674762964
+Epoch: 32
+Loss: 0.6545254066586494
+Epoch: 33
+Loss: 0.6375191360712051
+Epoch: 34
+Loss: 0.6144474036991596
+Epoch: 35
+Loss: 0.628295298665762
+Epoch: 36
+Loss: 0.6073192767798901
+Epoch: 37
+Loss: 0.6197902541607618
+Epoch: 38
+Loss: 0.6433929353952408
+Epoch: 39
+Loss: 0.6261515785008669
+train: {'score': 0}	val: {'score': 0.7410836762688614}	test: {'score': 0.693528264354275}
+
+Epoch: 40
+Loss: 0.6090603340417147
+Epoch: 41
+Loss: 0.6156212408095598
+Epoch: 42
+Loss: 0.6248971335589886
+Epoch: 43
+Loss: 0.5965484771877527
+Epoch: 44
+Loss: 0.6335007175803185
+Epoch: 45
+Loss: 0.5995104406028986
+Epoch: 46
+Loss: 0.6153398025780916
+Epoch: 47
+Loss: 0.5893678702414036
+Epoch: 48
+Loss: 0.5905059222131968
+Epoch: 49
+Loss: 0.6068815663456917
+Epoch: 50
+Loss: 0.5890028066933155
+Epoch: 51
+Loss: 0.602435264736414
+Epoch: 52
+Loss: 0.6009967606514692
+Epoch: 53
+Loss: 0.5942872818559408
+Epoch: 54
+Loss: 0.58902389369905
+Epoch: 55
+Loss: 0.5812247004359961
+Epoch: 56
+Loss: 0.5825243480503559
+Epoch: 57
+Loss: 0.5933105293661356
+Epoch: 58
+Loss: 0.5941253956407309
+Epoch: 59
+Loss: 0.6030102763324976
+train: {'score': 0}	val: {'score': 0.737580834803057}	test: {'score': 0.6422198188454779}
+
+Epoch: 60
+Loss: 0.5910884905606508
+best train: {'score': 0}	val: {'score': 0.7410836762688614}	test: {'score': 0.693528264354275}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/hiv/seed6/result.csv

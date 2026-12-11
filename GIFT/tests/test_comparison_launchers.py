@@ -98,7 +98,8 @@ def test_validation_selection_never_falls_back_to_test():
 
 
 @pytest.mark.parametrize("repo,variant,fashion", [
-    ("GIFT", "gift", "innovation"), ("GIMLET-original", "gimlet_original", "linear"),
+    ("GIFT", "gift", "innovation"), ("GIFT", "gift_adapter", "adapter"),
+    ("GIMLET-original", "gimlet_original", "linear"),
     ("GIMLET-adapter", "gimlet_adapter", "adapter")])
 def test_launch_plan_uses_manifest_and_correct_model(tmp_path, repo, variant, fashion):
     source = json.loads((ROOT.parent / repo / "prompts/selected_prompt_downstream_task.json").read_text())
@@ -118,6 +119,10 @@ def test_launch_plan_uses_manifest_and_correct_model(tmp_path, repo, variant, fa
     assert cmd[cmd.index("--batch_size") + 1] == "128"
     assert cmd[cmd.index("--grad_accum_step") + 1] == "8"
     assert "--not_retest_tasks_in_result_file" not in cmd
+    if variant == "gift_adapter":
+        assert output.parent.name == "gift_adapter_encoder"
+        assert cmd[cmd.index("--adapter_dim") + 1] == "64"
+        assert cmd[cmd.index("--use_graph_expert") + 1] == "True"
     assert variant in str(output)
     assert plans[0]["manifests"][0]["protocol_sha256"]
 
@@ -162,3 +167,16 @@ def test_summary_checks_protocol_and_averages_tasks(tmp_path):
     target.write_text(target.read_text().replace("task_0", "other_protocol"))
     with pytest.raises(ValueError, match="differs"):
         compare(folders)
+
+
+def test_paired_gift_can_run_a_single_complete_assay(tmp_path):
+    command = [sys.executable, str(ROOT / 'run_gimlet_baseline.py'), '--repo', str(ROOT),
+               '--variant', 'gift', '--datasets', 'tox21', '--paired_scoring',
+               '--alignment_mode', 'broadcast', '--dry_run', '--output_dir', str(tmp_path)]
+    selected = subprocess.run(command + ['--comparison_tasks', '7'], capture_output=True, text=True)
+    assert selected.returncode == 0, selected.stderr
+    assert 'tox21: 1 tasks' in selected.stdout
+    assert '--comparison_tasks 7' in selected.stdout
+    assert '--alignment_mode broadcast' in selected.stdout
+    invalid = subprocess.run(command + ['--comparison_tasks', '12'], capture_output=True, text=True)
+    assert invalid.returncode != 0

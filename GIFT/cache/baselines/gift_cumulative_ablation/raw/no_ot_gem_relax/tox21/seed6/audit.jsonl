@@ -1,0 +1,110 @@
+{"kind": "pretrained", "seq": 0, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 0, "flags": [false, false, false], "backbone": "T5Block", "adapters": "46057901be40a777c79e4589f4f8a1f08593a99f0fe18d561e189bbb436bfec9", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "1134486dfb40d6de0cf1341de15d59a2a3a07e685fe6cf6c2a6f035624a1dbfc", "gpu_rng": "62e6ffa7b32a092a60ef7f853dfae285cc1cfbd1fb3c0418c1bdafcbeefbcb97"}
+{"kind": "pretrained", "seq": 1, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 1, "flags": [false, false, false], "backbone": "T5Block", "adapters": "7ce89ad7908770d932e4478b11134605a50ffcfd6f2878f64b856eb9a88e910c", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "4061ac5bc1ba3df16667578c7cd3df046a2f6202509c45ae5993426f8ee7e059", "gpu_rng": "62e6ffa7b32a092a60ef7f853dfae285cc1cfbd1fb3c0418c1bdafcbeefbcb97"}
+{"kind": "first_batch", "seq": 1, "sha": "ee9ca9a0dde249915afaeae74d897f5436a824b5625ebf92e42bc5539fcbb479"}
+{"kind": "mask", "seq": 1, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 1, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 2, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 2, "flags": [false, false, false], "backbone": "T5Block", "adapters": "5eb32ae1a2b98ca4543b75a061f30740a5b07ff1101628b7435024c5c77bcd1f", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "908f98fd52387b71038b25261cf05f64ac46b616bf0e63ae01ff9148136b6eb2", "gpu_rng": "e11cd76dd9cddd616f49be61f3603341d9c5e36db9553f67f1f42750f451e3bb"}
+{"kind": "first_batch", "seq": 2, "sha": "db816563cc8f9bb7dd56c8cabbcffda1332d6909651dcd266e459c9a38b77ce3"}
+{"kind": "mask", "seq": 2, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 2, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 2, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 2, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 2, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 2, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 3, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 3, "flags": [false, false, false], "backbone": "T5Block", "adapters": "cbc28fbc00a942f53cdf6dde5bb662b1741c5698cbb71c9ac8653f743b37520e", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "444693868ee99ab75a235d79fb306e16c91acdc4cf5afbe0dea7a429b16557af", "gpu_rng": "aca1319a085b30cb38d6442acf4cbfe3b247bead1a90181b6970c395ba701e8f"}
+{"kind": "first_batch", "seq": 3, "sha": "379cf12b3fe971db26437dafef20c35a7467211144fa87c30a759af82d386537"}
+{"kind": "mask", "seq": 3, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 3, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 3, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 3, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 3, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 3, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 4, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 4, "flags": [false, false, false], "backbone": "T5Block", "adapters": "069e5a1067bb3573f23e185c4c531aee5e9baed73acadeccfc15d8ddf65314bd", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "8411a504aa0ce52ee8aa5fede6028e22532a5139634f3f36d0bdfec1608310fd", "gpu_rng": "67c17e7f555eb194b17fa16d62c90327229ed04542ecb77d59b5af33fd20afbc"}
+{"kind": "first_batch", "seq": 4, "sha": "05b5c2e85bd96c0bb1bc0bc2a2f50a5782150f394823d617a92adb0507c6e85f"}
+{"kind": "mask", "seq": 4, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 4, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 4, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 4, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 4, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 4, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 5, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 5, "flags": [false, false, false], "backbone": "T5Block", "adapters": "969ba80df5b2b395f988df02f91fc20e76bdf89bd9f3af60f76197ec0075d3ff", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "40978095e54f268c15b60d435b9e955e1ae577b3b25d10663894354f3e3562b7", "gpu_rng": "78ff56105ce484c9d2d8824b8ff3059050545fdc85810c41f2f4bf095b94f25b"}
+{"kind": "first_batch", "seq": 5, "sha": "add9aa2ffc4bbde3bbf51c0b0c41b8667eee8e8719dd0fb2c7880c4e16c0b185"}
+{"kind": "mask", "seq": 5, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 5, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 5, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 5, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 5, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 5, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 6, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 6, "flags": [false, false, false], "backbone": "T5Block", "adapters": "1fd2da03623e3a180a9aa51931092f611e7faf503273f95788caff7643c5e2f3", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "a8d04e0ca483d174a96959b9bd5a56e48a47875f851f0b179f0a61af9fba6acb", "gpu_rng": "0a69a3156dc40ace1919ef2784b79b067ce8521f01d0e611ee639eb42ec8167c"}
+{"kind": "first_batch", "seq": 6, "sha": "15c7a1a0e041c5bb91f654dba72e77414ba7003d78fe0e799c83864490728759"}
+{"kind": "mask", "seq": 6, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 6, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 6, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 6, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 6, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 6, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 7, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 7, "flags": [false, false, false], "backbone": "T5Block", "adapters": "6b91f9001ee1ee187852fcf2d40be6d579302d4d89e6d197fe0ebf0277d6a2de", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "8805a4147a50970e2c530164d5e8dd02b82ca1d8785323cbc83b5f8985ca43bb", "gpu_rng": "2aa4cdc12745ef6b518f21b2b614e0d094474fc7f06122dce3864f2c48d01235"}
+{"kind": "first_batch", "seq": 7, "sha": "a5862eac2960cebcc4cf9cb3424adebdfb7fe78d0fd5ae5eba4bafbe1f18300c"}
+{"kind": "mask", "seq": 7, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 7, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 7, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 7, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 7, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 7, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 8, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 8, "flags": [false, false, false], "backbone": "T5Block", "adapters": "c72454b892ab16fdc6428ea1499a01726c82beeac316a89d724326c3951282ad", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "485f19025e8f44bb5d22647b6596ded1b3d447a699d4b0fee52ddcba280db4ee", "gpu_rng": "2889adcc84c694f0757451582dde9ff726591a2c3337c3454a621634e453dce3"}
+{"kind": "first_batch", "seq": 8, "sha": "ec48e22486169754eaad73b6549ea3674b667f3e7f56b1f2156fd997b9c26db5"}
+{"kind": "mask", "seq": 8, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 8, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 8, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 8, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 8, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 8, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 9, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 9, "flags": [false, false, false], "backbone": "T5Block", "adapters": "d5c801408e8d1f015cda3e252ad2aeeb7b478f8767bc0404db46ee82dc7dfcb6", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "074bf2824e887a80f754b0fe8e8fda2199b879a0d447197e662e1729a4965a8a", "gpu_rng": "214d8eedc283a1d877a5b984d295a4a743a59780e88836eabd5967d8ebce2ce7"}
+{"kind": "first_batch", "seq": 9, "sha": "70a81c326702188e04455ee2b86bf774e8dc4528f8e4668aaf3da66cce79e8a8"}
+{"kind": "mask", "seq": 9, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 9, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 9, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 9, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 9, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 9, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 10, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 10, "flags": [false, false, false], "backbone": "T5Block", "adapters": "c6d58f8f8d7787086bb8b57160d7ed3130e69a7621c249a4d2a579b50ed773a7", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "593126f1adac61acfd5ab92df2ec67e9fb521be8949c27db526630048fde9a9a", "gpu_rng": "d013edcb0ec6f7132074c2d5e578cae2fda511b36c6f367c67192cc7ce1ef107"}
+{"kind": "first_batch", "seq": 10, "sha": "967a3e694ae42bf5e028758206a9bfa5d09fbcc96d94ef0e1497ed62010cc146"}
+{"kind": "mask", "seq": 10, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 10, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 10, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 10, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 10, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 10, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 11, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 11, "flags": [false, false, false], "backbone": "T5Block", "adapters": "afc928b8582678c9ffaf653e8ea16a0d4ea1fbed47b8c785d96eca4a2c18fc3f", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "a89df924d1bffb4a4d1b4187125ff7de3fa7ea7d53dec86c3e106793b6dd8055", "gpu_rng": "a88df874b8681e9bc0e7d31fdf3bdd33bfa502b885050f3eaf2cccbc17a94ed5"}
+{"kind": "first_batch", "seq": 11, "sha": "33f17ecf1d03a6c253b3facc32da1633900c7511daf8ad1e1fc50d07228e8f8e"}
+{"kind": "mask", "seq": 11, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 11, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 11, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 11, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 11, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 11, "layer": 5, "blocked": true}
+{"kind": "pretrained", "seq": 12, "sha": "f21c4a30ff5941b0e8718cdf4a08e5cb539a78cff9d16257739668f276057154"}
+{"kind": "init", "seq": 12, "flags": [false, false, false], "backbone": "T5Block", "adapters": "5fb40dd2c12e1ca8d78e01617f62a3563fe0502e9555056942baef1eb9cee5a7", "projector": "c0236522fe5b50582b90105a5b30784ab174642b3b11f84c6f16b75279bb8576", "head": "10e582feb63688c82fa80af3d5979d077057958ce4ea3a393f2bd4eb11dc6f9e", "cpu_rng": "faa9dfb812ec9eaecf6dff62c818115d9ee82ea754ce1dab02eefc71d4e93ed7", "gpu_rng": "fbabaa5970218fd9d272074232db5b56e9dbe6549aacccecc28ca4b1eabc0c0b"}
+{"kind": "first_batch", "seq": 12, "sha": "5cabe78bc9f91b28ee8cf7d2b559b23fc3341af314fcdbbaf6db3d9cd95869ec"}
+{"kind": "mask", "seq": 12, "layer": 0, "blocked": true}
+{"kind": "mask", "seq": 12, "layer": 1, "blocked": true}
+{"kind": "mask", "seq": 12, "layer": 2, "blocked": true}
+{"kind": "mask", "seq": 12, "layer": 3, "blocked": true}
+{"kind": "mask", "seq": 12, "layer": 4, "blocked": true}
+{"kind": "mask", "seq": 12, "layer": 5, "blocked": true}

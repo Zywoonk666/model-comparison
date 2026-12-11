@@ -1,0 +1,145 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-adapter/downstream_test.py:343: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=6, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='bace', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='adapter', few_shot_prompt_fashion='traversal', adapter_dim=64, output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/enc6/bace/seed6/results.csv', comparison_protocol_dir='/root/model-comparison/GIFT/cache/graph2token_protocol', data_root='/root/.cache/gift-study/property_data')
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.0.down.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.3.norm.bias', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.4.down.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.3.down.bias', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.0.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.5.norm.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.3.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.5.up.bias', 'encoder.adapters.2.norm.bias', 'encoder.adapters.1.down.weight', 'encoder.adapters.3.norm.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.2.up.weight', 'encoder.adapters.5.down.weight', 'encoder.adapters.2.norm.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.3.down.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+BACE(1513)
+Data(edge_attr=[70, 2], edge_index=[2, 70], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[66, 2], edge_index=[2, 66], x=[31, 2], y=[1, 1])
+label split:  0
+Shared protocol: 9bd2732ba868d50fed0ed550508a65b6fc44e03f001da56b34476bc6960d5ab2
+BACE1 is an aspartic-acid protease important in the pathogenesis of Alzheimer's disease, and in the formation of myelin sheaths. BACE1 is a member of family of aspartic proteases. Same as other aspartic proteases, BACE1 is a bilobal enzyme, each lobe contributing a catalytic Asp residue, with an extended active site cleft localized between the two lobes of the molecule. The assay tests whether the molecule can bind to the BACE1 protein. Is this molecule effective to the assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.0.down.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.1.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.3.norm.bias', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.4.down.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.3.down.bias', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.0.norm.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.1.up.weight', 'encoder.adapters.0.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.5.norm.weight', 'encoder.adapters.5.down.bias', 'encoder.adapters.3.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.5.up.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.0.down.bias', 'encoder.adapters.5.up.bias', 'encoder.adapters.2.norm.bias', 'encoder.adapters.1.down.weight', 'encoder.adapters.3.norm.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.2.up.weight', 'encoder.adapters.5.down.weight', 'encoder.adapters.2.norm.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.3.down.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.7595915272831917
+Epoch: 2
+Loss: 0.6561940498650074
+Epoch: 3
+Loss: 0.6902875937521458
+Epoch: 4
+Loss: 0.6853038147091866
+Epoch: 5
+Loss: 0.6624436192214489
+Epoch: 6
+Loss: 0.6303260326385498
+Epoch: 7
+Loss: 0.6250363755971193
+Epoch: 8
+Loss: 0.6097879149019718
+Epoch: 9
+Loss: 0.5913076810538769
+Epoch: 10
+Loss: 0.5719876326620579
+Epoch: 11
+Loss: 0.530159754678607
+Epoch: 12
+Loss: 0.521115742623806
+Epoch: 13
+Loss: 0.4985937010496855
+Epoch: 14
+Loss: 0.5208375491201878
+Epoch: 15
+Loss: 0.49229446798563004
+Epoch: 16
+Loss: 0.46344106271862984
+Epoch: 17
+Loss: 0.48229403141885996
+Epoch: 18
+Loss: 0.4531065449118614
+Epoch: 19
+Loss: 0.43648749496787786
+train: {'score': 0}	val: {'score': 0.589010989010989}	test: {'score': 0.7763867153538514}
+
+Epoch: 20
+Loss: 0.4365131538361311
+Epoch: 21
+Loss: 0.44312652479857206
+Epoch: 22
+Loss: 0.4261605544015765
+Epoch: 23
+Loss: 0.403095131739974
+Epoch: 24
+Loss: 0.411232540383935
+Epoch: 25
+Loss: 0.3914000215008855
+Epoch: 26
+Loss: 0.39776268415153027
+Epoch: 27
+Loss: 0.36795323342084885
+Epoch: 28
+Loss: 0.3765224674716592
+Epoch: 29
+Loss: 0.3788098432123661
+Epoch: 30
+Loss: 0.3603310501202941
+Epoch: 31
+Loss: 0.3360512568615377
+Epoch: 32
+Loss: 0.3744790693745017
+Epoch: 33
+Loss: 0.37872152402997017
+Epoch: 34
+Loss: 0.3507532859221101
+Epoch: 35
+Loss: 0.3775259181857109
+Epoch: 36
+Loss: 0.3254726491868496
+Epoch: 37
+Loss: 0.37704427540302277
+Epoch: 38
+Loss: 0.35930017102509737
+Epoch: 39
+Loss: 0.33468476217240095
+train: {'score': 0}	val: {'score': 0.6615384615384615}	test: {'score': 0.8287254390540776}
+
+Epoch: 40
+Loss: 0.3935432806611061
+Epoch: 41
+Loss: 0.3223300063982606
+Epoch: 42
+Loss: 0.2926286915317178
+Epoch: 43
+Loss: 0.34514536475762725
+Epoch: 44
+Loss: 0.3436104040592909
+Epoch: 45
+Loss: 0.34328679367899895
+Epoch: 46
+Loss: 0.3098165728151798
+Epoch: 47
+Loss: 0.31839029025286436
+Epoch: 48
+Loss: 0.2821869635954499
+Epoch: 49
+Loss: 0.2673208648338914
+Epoch: 50
+Loss: 0.2673633308149874
+Epoch: 51
+Loss: 0.2913123769685626
+Epoch: 52
+Loss: 0.30260588601231575
+Epoch: 53
+Loss: 0.29358511604368687
+Epoch: 54
+Loss: 0.30834020767360926
+Epoch: 55
+Loss: 0.31545833870768547
+Epoch: 56
+Loss: 0.31012057792395353
+Epoch: 57
+Loss: 0.28557788860052824
+Epoch: 58
+Loss: 0.3281242707744241
+Epoch: 59
+Loss: 0.31488373735919595
+train: {'score': 0}	val: {'score': 0.6432234432234433}	test: {'score': 0.8106416275430359}
+
+Epoch: 60
+Loss: 0.32291245413944125
+best train: {'score': 0}	val: {'score': 0.6615384615384615}	test: {'score': 0.8287254390540776}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/bace/seed6/results.csv

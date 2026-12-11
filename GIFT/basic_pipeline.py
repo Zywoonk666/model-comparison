@@ -4,7 +4,6 @@ import numpy as np
 import torch
 from sklearn.metrics import (r2_score,
                              roc_auc_score)
-import plotly.graph_objects as go
 from transformers import (
     HfArgumentParser,
 )
@@ -252,6 +251,7 @@ def eval_result(model, loader,label_dict,tokenizer,task_type,transformer_backbon
             r2=np.nan
 
         if args.plot_regression:
+            import plotly.graph_objects as go
             fig = go.Figure()
             fig.add_trace(go.Scatter(
                 x=y_true,
@@ -283,4 +283,5 @@ def eval_result(model, loader,label_dict,tokenizer,task_type,transformer_backbon
             fig.write_image('cache/'+('{}_{}_fig{}.png'.format(args.dataset,args.model_name_or_path,fig_number)).replace('/','_'))
             fig_number+=1
 
-        return {'ratio':float(ratio),'RMSE':float(mrs),'corrcoef':float(corrcoef),'R-Square':float(r2),'score':float(mrs)}, 0, y_true, y_scores
+        return {'rmse_standard':float((y_true-y_scores).square().mean().sqrt()),
+                'ratio':float(ratio),'RMSE':float(mrs),'corrcoef':float(corrcoef),'R-Square':float(r2),'score':float(mrs)}, 0, y_true, y_scores

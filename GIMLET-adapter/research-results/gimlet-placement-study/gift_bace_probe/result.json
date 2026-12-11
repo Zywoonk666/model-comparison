@@ -1,0 +1,16 @@
+{
+  "dataset": "BACE",
+  "seed": 6,
+  "epoch": 19,
+  "n_test": 152,
+  "archived_validation_auc": 0.7062271062271063,
+  "replay_validation_auc": 0.7062271062271063,
+  "archived_test_auc": 0.7689097548252478,
+  "replay_test_auc_adapter_on": 0.7689097548252478,
+  "replay_test_auc_adapter_off": 0.7689097548252478,
+  "changed_yes_no_logit_margins": 152,
+  "changed_zero_threshold_decisions": 82,
+  "mean_abs_margin_change": 0.8134567141532898,
+  "trained_up_weight_frobenius_norm": 6.632022857666016,
+  "restored_adapter_predictions_match": true
+}

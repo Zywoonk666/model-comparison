@@ -1,0 +1,28 @@
+{
+  "head": "cfdf7a02c9b3061af2a3647dfca92877650e78bd",
+  "source_sha256": {
+    "GIMLET-original/downstream_test.py": "c8c69bfddcf0121d9c1afe7fe2c1629e5c63b7506874c921aea0b5fdd2344887",
+    "GIMLET-original/basic_pipeline.py": "b5952608bda6c3673690a32f8bd7b1a2b3bf8719535ee784be9cb125cdfcb422",
+    "GIMLET-original/prompts/selected_prompt_downstream_task.json": "c263cd93515b01fdad4610a206b5cc61faf7272867bba4dcdef8a37a01a1485d",
+    "GIMLET-original/model/__init__.py": "60d7ba9777c0e0bcb870e7803b593224c00cc5a35546768a65a028f69a96bb54",
+    "GIMLET-original/model/GIMLET/GIMLETEncoderStack.py": "b734bc3b4034144a8abe2501997a9e288accceaa097f8e6d713a23bfe3f93f0d",
+    "GIMLET-original/model/GIMLET/GIMLETTransformerForConditionalGeneration.py": "ab098964ce14cf52181564846eb82d0caeb9efebcd902443eea92a627c40c2ad",
+    "GIMLET-adapter/downstream_test.py": "2dbc67c8b2080a004603bebac4c99cd7fb3cbaf414073fa89a168213e8ab5255",
+    "GIMLET-adapter/basic_pipeline.py": "b5952608bda6c3673690a32f8bd7b1a2b3bf8719535ee784be9cb125cdfcb422",
+    "GIMLET-adapter/prompts/selected_prompt_downstream_task.json": "c263cd93515b01fdad4610a206b5cc61faf7272867bba4dcdef8a37a01a1485d",
+    "GIMLET-adapter/model/__init__.py": "583cdc1e76bf79f4335142be76788b4b185445580f1915079714ab0318e6a7de",
+    "GIMLET-adapter/model/GIMLET/GIMLETEncoderStack.py": "dec70df80c33721b12a68662f71bcad61688d288a0fb8faf62b69eac9c72699f",
+    "GIMLET-adapter/model/GIMLET/GIMLETTransformerForConditionalGeneration.py": "ab098964ce14cf52181564846eb82d0caeb9efebcd902443eea92a627c40c2ad",
+    "GIMLET-adapter/model/GIMLET/adapter.py": "271aa6fc9b38bb91d5005a0d56a728ac626c5cfa245c065820962bda3edfd843",
+    "GIFT/downstream_test.py": "9a4282b5676ae71fb5727abae4769dca594906201d86fc9455cd9d948062870e",
+    "GIFT/basic_pipeline.py": "4503e79709aff898c84ad295003f0f652ce7bf1efd34573b55b26ce46a047ebc",
+    "GIFT/prompts/selected_prompt_downstream_task.json": "c263cd93515b01fdad4610a206b5cc61faf7272867bba4dcdef8a37a01a1485d",
+    "GIFT/model/__init__.py": "653b2d27a8ae5b2240cde459027eb78271d5da9dc14bf9b655fd34b9a10f5033",
+    "GIFT/model/GIFT/GIMLETEncoderStack.py": "83a3e9ac50b4a857a1e89d56ae5d5ea9e0469b5b0b4388fb6a18e60991835ea3",
+    "GIFT/model/GIFT/GIMLETTransformerForConditionalGeneration.py": "500c907355e323717d64e949475e23753729f48ba87de75c676f33a5c2b8397a",
+    "GIFT/model/GIFT/adapter.py": "9de70e9984e693208eafb0bcff286c1f4354ba8ebe1e4fbe8651e342cc90dbf4",
+    "GIFT/comparison_protocol.py": "d0b4e2f31c4c1f1090b0dd7809f2a0381e7c5e2dded11f96fa0ed7961ed58977",
+    "GIFT/run_gimlet_baseline.py": "3c8c7156c025b761337b79c1948642d13be03a69f808b9b31d5f0fb64c5e0cce"
+  },
+  "pretrained_checkpoint_sha256": "d7e081be25379599645d22843caee9d717bdd2c762f7b604218278c61547ab68"
+}

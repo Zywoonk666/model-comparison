@@ -1,0 +1,458 @@
+{
+  "bace": {
+    "baseline_result": "/root/model-comparison/GIFT/cache/bace_seed5_ot_gem_mask/result.csv",
+    "corrected_result": "/root/model-comparison/GIFT/research-results/prompt-correction-seed5/bace/result.csv",
+    "baseline_csv_sha256": "f26227faa0dc006b02cc279dd93168322d45f10b2c3f38fe024cc29793ab0245",
+    "corrected_csv_sha256": "f26227faa0dc006b02cc279dd93168322d45f10b2c3f38fe024cc29793ab0245",
+    "tasks": [
+      {
+        "task": 0,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 256,
+          "valid": 151,
+          "test": 152
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 0,
+          "epoch": 59,
+          "val": 0.6754578754578755,
+          "test": 0.7998608937576074,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 0,
+          "epoch": 59,
+          "val": 0.6754578754578755,
+          "test": 0.7998608937576074,
+          "nonfinite_losses": 0
+        }
+      }
+    ]
+  },
+  "hiv": {
+    "baseline_result": "/root/model-comparison/GIFT/cache/gift_5datasets_seeds5-9/hiv/seed5/result.csv",
+    "corrected_result": "/root/model-comparison/GIFT/research-results/prompt-correction-seed5/hiv/result.csv",
+    "baseline_csv_sha256": "4ae323d0af93e4f3cd31b830abd459775da792b48f8467f7ab6535ca6079ae1c",
+    "corrected_csv_sha256": "4ae323d0af93e4f3cd31b830abd459775da792b48f8467f7ab6535ca6079ae1c",
+    "tasks": [
+      {
+        "task": 0,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 256,
+          "valid": 4113,
+          "test": 4113
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 0,
+          "epoch": 39,
+          "val": 0.7127149470899471,
+          "test": 0.7050194094130826,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 0,
+          "epoch": 39,
+          "val": 0.7127149470899471,
+          "test": 0.7050194094130826,
+          "nonfinite_losses": 0
+        }
+      }
+    ]
+  },
+  "bbbp": {
+    "baseline_result": "/root/model-comparison/GIFT/cache/gift_5datasets_seeds5-9/bbbp/seed5/result.csv",
+    "corrected_result": "/root/model-comparison/GIFT/research-results/prompt-correction-seed5/bbbp/result.csv",
+    "baseline_csv_sha256": "f21f9bb8826c3c7e616e2a0bb9404b342de96336a4a077d5e87772cc0e107010",
+    "corrected_csv_sha256": "f21f9bb8826c3c7e616e2a0bb9404b342de96336a4a077d5e87772cc0e107010",
+    "tasks": [
+      {
+        "task": 0,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 256,
+          "valid": 204,
+          "test": 204
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 0,
+          "epoch": 59,
+          "val": 0.9161605098078263,
+          "test": 0.6619405864197532,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 0,
+          "epoch": 59,
+          "val": 0.9161605098078263,
+          "test": 0.6619405864197532,
+          "nonfinite_losses": 0
+        }
+      }
+    ]
+  },
+  "tox21": {
+    "baseline_result": "/root/model-comparison/GIFT/cache/gift_5datasets_seeds5-9/tox21/seed5/result.csv",
+    "corrected_result": "/root/model-comparison/GIFT/research-results/prompt-correction-seed5/tox21/result.csv",
+    "baseline_csv_sha256": "93b43d176f05454610d856fcc3f8d44a7b7a40bcb3aa3cef2e5fa259bbcc3cf4",
+    "corrected_csv_sha256": "84e164713051a071f55f2e469b2d32183f6aa602c8192199dfdab22226bb4de7",
+    "tasks": [
+      {
+        "task": 0,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 384,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 0,
+          "epoch": 59,
+          "val": 0.7457829526795043,
+          "test": 0.7578932791728212,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 0,
+          "epoch": 59,
+          "val": 0.7632980046773151,
+          "test": 0.7971288774002955,
+          "nonfinite_losses": 0
+        }
+      },
+      {
+        "task": 1,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 322,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 1,
+          "epoch": 39,
+          "val": 0.7769435215946844,
+          "test": 0.7763880414887127,
+          "nonfinite_losses": 7
+        },
+        "after": {
+          "task": 1,
+          "epoch": 39,
+          "val": 0.7989368770764119,
+          "test": 0.7554911531421598,
+          "nonfinite_losses": 7
+        }
+      },
+      {
+        "task": 2,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 279,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 2,
+          "epoch": 19,
+          "val": 0.7619924247233331,
+          "test": 0.7142223536369013,
+          "nonfinite_losses": 1
+        },
+        "after": {
+          "task": 2,
+          "epoch": 39,
+          "val": 0.7870881736812037,
+          "test": 0.7536960378474276,
+          "nonfinite_losses": 1
+        }
+      },
+      {
+        "task": 3,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 227,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 3,
+          "epoch": 39,
+          "val": 0.5874663947344025,
+          "test": 0.5486178703523457,
+          "nonfinite_losses": 12
+        },
+        "after": {
+          "task": 3,
+          "epoch": 39,
+          "val": 0.5770835264670436,
+          "test": 0.5753357991045357,
+          "nonfinite_losses": 12
+        }
+      },
+      {
+        "task": 4,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 227,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 4,
+          "epoch": 59,
+          "val": 0.6483071489465352,
+          "test": 0.6121880233930974,
+          "nonfinite_losses": 9
+        },
+        "after": {
+          "task": 4,
+          "epoch": 59,
+          "val": 0.6388076969918401,
+          "test": 0.6237747453392273,
+          "nonfinite_losses": 9
+        }
+      },
+      {
+        "task": 5,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 227,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 5,
+          "epoch": 59,
+          "val": 0.5873417721518988,
+          "test": 0.7407278788720655,
+          "nonfinite_losses": 1
+        },
+        "after": {
+          "task": 5,
+          "epoch": 19,
+          "val": 0.6562236286919833,
+          "test": 0.6555771634949298,
+          "nonfinite_losses": 1
+        }
+      },
+      {
+        "task": 6,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 221,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 6,
+          "epoch": 59,
+          "val": 0.6826617826617827,
+          "test": 0.6557486631016043,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 6,
+          "epoch": 59,
+          "val": 0.73003663003663,
+          "test": 0.5793783422459893,
+          "nonfinite_losses": 0
+        }
+      },
+      {
+        "task": 7,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 209,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 7,
+          "epoch": 39,
+          "val": 0.6434968847352024,
+          "test": 0.5372353195371393,
+          "nonfinite_losses": 23
+        },
+        "after": {
+          "task": 7,
+          "epoch": 19,
+          "val": 0.6328141225337487,
+          "test": 0.537115283046046,
+          "nonfinite_losses": 23
+        }
+      },
+      {
+        "task": 8,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 209,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 8,
+          "epoch": 39,
+          "val": 0.6032406079724691,
+          "test": 0.6183192686357244,
+          "nonfinite_losses": 13
+        },
+        "after": {
+          "task": 8,
+          "epoch": 59,
+          "val": 0.6308670299206577,
+          "test": 0.6860056258790436,
+          "nonfinite_losses": 13
+        }
+      },
+      {
+        "task": 9,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 170,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": true,
+        "before": {
+          "task": 9,
+          "epoch": 39,
+          "val": 0.5863199300699301,
+          "test": 0.6171659851456229,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 9,
+          "epoch": 59,
+          "val": 0.5265734265734265,
+          "test": 0.5887090044229325,
+          "nonfinite_losses": 0
+        }
+      },
+      {
+        "task": 10,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 170,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 10,
+          "epoch": 59,
+          "val": 0.6379599938921972,
+          "test": 0.6196300715990455,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 10,
+          "epoch": 59,
+          "val": 0.6410575224134547,
+          "test": 0.6269640015910899,
+          "nonfinite_losses": 0
+        }
+      },
+      {
+        "task": 11,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 170,
+          "valid": 783,
+          "test": 784
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 11,
+          "epoch": 59,
+          "val": 0.6832984901277585,
+          "test": 0.6282104177411038,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 11,
+          "epoch": 59,
+          "val": 0.6643670150987224,
+          "test": 0.612867457452295,
+          "nonfinite_losses": 0
+        }
+      }
+    ]
+  },
+  "esol": {
+    "baseline_result": "/root/model-comparison/GIFT/cache/gift_5datasets_seeds5-9/esol/seed5/result.csv",
+    "corrected_result": "/root/model-comparison/GIFT/research-results/prompt-correction-seed5/esol/result.csv",
+    "baseline_csv_sha256": "7d3dfb274ccd1e53cf02669ecacc588b82328a5a796afd8995b498096e8e136e",
+    "corrected_csv_sha256": "7d3dfb274ccd1e53cf02669ecacc588b82328a5a796afd8995b498096e8e136e",
+    "tasks": [
+      {
+        "task": 0,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 774,
+          "valid": 113,
+          "test": 113
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 0,
+          "epoch": 59,
+          "val": 1.0248087644577026,
+          "test": 0.9781475067138672,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 0,
+          "epoch": 59,
+          "val": 1.0248087644577026,
+          "test": 0.9781475067138672,
+          "nonfinite_losses": 0
+        }
+      }
+    ]
+  },
+  "freesolv": {
+    "baseline_result": "/root/model-comparison/GIFT/cache/gift_5datasets_seeds5-9/freesolv/seed5/result.csv",
+    "corrected_result": "/root/model-comparison/GIFT/research-results/prompt-correction-seed5/freesolv/result.csv",
+    "baseline_csv_sha256": "e10403f1cba32dcf13c8695c28532d38a9913a72f65e123455757f84e12b7f99",
+    "corrected_csv_sha256": "e10403f1cba32dcf13c8695c28532d38a9913a72f65e123455757f84e12b7f99",
+    "tasks": [
+      {
+        "task": 0,
+        "ordered_split_rows_match": true,
+        "split_sizes": {
+          "train": 513,
+          "valid": 64,
+          "test": 65
+        },
+        "prompt_changed": false,
+        "before": {
+          "task": 0,
+          "epoch": 19,
+          "val": 3.7751362323760986,
+          "test": 2.3437423706054688,
+          "nonfinite_losses": 0
+        },
+        "after": {
+          "task": 0,
+          "epoch": 19,
+          "val": 3.7751362323760986,
+          "test": 2.3437423706054688,
+          "nonfinite_losses": 0
+        }
+      }
+    ]
+  }
+}

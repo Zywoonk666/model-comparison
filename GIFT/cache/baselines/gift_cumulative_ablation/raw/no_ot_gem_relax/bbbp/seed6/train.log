@@ -1,0 +1,139 @@
+Total Trainable Model size: 39681176
+BBPB(2039)
+Data(edge_attr=[40, 2], edge_index=[2, 40], x=[20, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[46, 2], edge_index=[2, 46], x=[23, 2], y=[1, 1])
+label split:  0
+Shared protocol: 8f934d0e49b8092e028f998226a711e2b0a1e2c61fa201d50f18daccaf71d18d
+In general, molecules that passively diffuse across the brain blood barrier have the molecular weight less than 500, with a LogP of 2-4, and no more than five hydrogen bond donors or acceptors. Does the molecule adhere to the three rules or not?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 1.1450422778725624
+Epoch: 2
+Loss: 0.7619359157979488
+Epoch: 3
+Loss: 0.7423898242413998
+Epoch: 4
+Loss: 0.698935616761446
+Epoch: 5
+Loss: 0.6880741566419601
+Epoch: 6
+Loss: 0.6883058063685894
+Epoch: 7
+Loss: 0.685281828045845
+Epoch: 8
+Loss: 0.685083445161581
+Epoch: 9
+Loss: 0.690120629966259
+Epoch: 10
+Loss: 0.6676727831363678
+Epoch: 11
+Loss: 0.6709025576710701
+Epoch: 12
+Loss: 0.6729906648397446
+Epoch: 13
+Loss: 0.681630827486515
+Epoch: 14
+Loss: 0.6657960973680019
+Epoch: 15
+Loss: 0.6418609395623207
+Epoch: 16
+Loss: 0.6305198445916176
+Epoch: 17
+Loss: 0.6076287124305964
+Epoch: 18
+Loss: 0.6042984034866095
+Epoch: 19
+Loss: 0.5475115142762661
+train: {'score': 0}	val: {'score': 0.9307975704470776}	test: {'score': 0.6594328703703705}
+
+Epoch: 20
+Loss: 0.5666720848530531
+Epoch: 21
+Loss: 0.5954148396849632
+Epoch: 22
+Loss: 0.5639105215668678
+Epoch: 23
+Loss: 0.5776117946952581
+Epoch: 24
+Loss: 0.5792288761585951
+Epoch: 25
+Loss: 0.5553962551057339
+Epoch: 26
+Loss: 0.552696106955409
+Epoch: 27
+Loss: 0.5368705615401268
+Epoch: 28
+Loss: 0.5444137323647738
+Epoch: 29
+Loss: 0.5262125488370657
+Epoch: 30
+Loss: 0.5288528557866812
+Epoch: 31
+Loss: 0.5175404259935021
+Epoch: 32
+Loss: 0.5056141167879105
+Epoch: 33
+Loss: 0.5126111041754484
+Epoch: 34
+Loss: 0.5105428267270327
+Epoch: 35
+Loss: 0.5045016426593065
+Epoch: 36
+Loss: 0.498356020078063
+Epoch: 37
+Loss: 0.5068382900208235
+Epoch: 38
+Loss: 0.488885959610343
+Epoch: 39
+Loss: 0.4933236874639988
+train: {'score': 0}	val: {'score': 0.9241262570944937}	test: {'score': 0.6296296296296297}
+
+Epoch: 40
+Loss: 0.47419243678450584
+Epoch: 41
+Loss: 0.49367632903158665
+Epoch: 42
+Loss: 0.4871308784931898
+Epoch: 43
+Loss: 0.48392366617918015
+Epoch: 44
+Loss: 0.4869721997529268
+Epoch: 45
+Loss: 0.4801380056887865
+Epoch: 46
+Loss: 0.49616421200335026
+Epoch: 47
+Loss: 0.4871562346816063
+Epoch: 48
+Loss: 0.4528461303561926
+Epoch: 49
+Loss: 0.4751084130257368
+Epoch: 50
+Loss: 0.48569751204922795
+Epoch: 51
+Loss: 0.48658037930727005
+Epoch: 52
+Loss: 0.4673315938562155
+Epoch: 53
+Loss: 0.455057954415679
+Epoch: 54
+Loss: 0.4589036460965872
+Epoch: 55
+Loss: 0.451823353767395
+Epoch: 56
+Loss: 0.4627452064305544
+Epoch: 57
+Loss: 0.48020495288074017
+Epoch: 58
+Loss: 0.4585764482617378
+Epoch: 59
+Loss: 0.46655393578112125
+train: {'score': 0}	val: {'score': 0.9114806332769093}	test: {'score': 0.6496913580246914}
+
+Epoch: 60
+Loss: 0.498462351039052
+best train: {'score': 0}	val: {'score': 0.9307975704470776}	test: {'score': 0.6594328703703705}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/bbbp/seed6/result.csv

@@ -1,0 +1,139 @@
+Total Trainable Model size: 39681176
+ESOL(1128)
+Data(edge_attr=[68, 2], edge_index=[2, 68], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 1])
+label split:  0
+Shared protocol: 9ed791f5c52451f40096f16af5aa700064e26796324113aaf1002fef4e6c11dd
+Solubility (logS) can be approximated by negative LogP -0.01 * (MPt – 25) + 0.5 . Can you approximate the logS of this molecule by its negative logP and MPt?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 1.6447224179092719
+Epoch: 2
+Loss: 1.4398392390231698
+Epoch: 3
+Loss: 1.4068747029012563
+Epoch: 4
+Loss: 1.4029801427101602
+Epoch: 5
+Loss: 1.3895733867372786
+Epoch: 6
+Loss: 1.3789953723245738
+Epoch: 7
+Loss: 1.3682264186898057
+Epoch: 8
+Loss: 1.3566952797831322
+Epoch: 9
+Loss: 1.3462256971670656
+Epoch: 10
+Loss: 1.3225672318010915
+Epoch: 11
+Loss: 1.313373478091493
+Epoch: 12
+Loss: 1.3027746166501726
+Epoch: 13
+Loss: 1.3055085624967302
+Epoch: 14
+Loss: 1.2963914287333587
+Epoch: 15
+Loss: 1.2891398522318627
+Epoch: 16
+Loss: 1.2851602568918346
+Epoch: 17
+Loss: 1.2757344659493894
+Epoch: 18
+Loss: 1.2695695040177326
+Epoch: 19
+Loss: 1.2685381320058082
+train: {'score': 0}	val: {'rmse_standard': 1.221328854560852, 'ratio': 1.0, 'RMSE': 1.1879117488861084, 'corrcoef': 0.8118271848733414, 'R-Square': 0.6182910500759919, 'score': 1.1879117488861084}	test: {'rmse_standard': 1.0777533054351807, 'ratio': 1.0, 'RMSE': 1.0796464681625366, 'corrcoef': 0.8619871593182209, 'R-Square': 0.7414868452127983, 'score': 1.0796464681625366}
+
+Epoch: 20
+Loss: 1.2707187204944843
+Epoch: 21
+Loss: 1.2550274595922353
+Epoch: 22
+Loss: 1.2492274629826448
+Epoch: 23
+Loss: 1.2464726384805174
+Epoch: 24
+Loss: 1.2360345928036436
+Epoch: 25
+Loss: 1.2449242995709788
+Epoch: 26
+Loss: 1.2447169435267547
+Epoch: 27
+Loss: 1.246932686591635
+Epoch: 28
+Loss: 1.2408581217940973
+Epoch: 29
+Loss: 1.2397369608587148
+Epoch: 30
+Loss: 1.2398970151434139
+Epoch: 31
+Loss: 1.2303981270108904
+Epoch: 32
+Loss: 1.2258631063967336
+Epoch: 33
+Loss: 1.2187909909657069
+Epoch: 34
+Loss: 1.2189404988775447
+Epoch: 35
+Loss: 1.2269807105161705
+Epoch: 36
+Loss: 1.2194978363659916
+Epoch: 37
+Loss: 1.2133425839093266
+Epoch: 38
+Loss: 1.2285973831098906
+Epoch: 39
+Loss: 1.2154128600140006
+train: {'score': 0}	val: {'rmse_standard': 1.100698471069336, 'ratio': 1.0, 'RMSE': 1.0998865365982056, 'corrcoef': 0.8359441153849748, 'R-Square': 0.6899699445413281, 'score': 1.0998865365982056}	test: {'rmse_standard': 1.0424885749816895, 'ratio': 1.0, 'RMSE': 1.0338259935379028, 'corrcoef': 0.874225305651302, 'R-Square': 0.7581275110445482, 'score': 1.0338259935379028}
+
+Epoch: 40
+Loss: 1.2062775042592262
+Epoch: 41
+Loss: 1.216101159854811
+Epoch: 42
+Loss: 1.2019442246884715
+Epoch: 43
+Loss: 1.2064135853125124
+Epoch: 44
+Loss: 1.2154777609572118
+Epoch: 45
+Loss: 1.2046888604456065
+Epoch: 46
+Loss: 1.2084964294822849
+Epoch: 47
+Loss: 1.1916128932213297
+Epoch: 48
+Loss: 1.1948771209132916
+Epoch: 49
+Loss: 1.2058263992776677
+Epoch: 50
+Loss: 1.2025258711406164
+Epoch: 51
+Loss: 1.199580124446324
+Epoch: 52
+Loss: 1.1933234784067894
+Epoch: 53
+Loss: 1.1819909908333603
+Epoch: 54
+Loss: 1.184862105213866
+Epoch: 55
+Loss: 1.1864242626696218
+Epoch: 56
+Loss: 1.1823438454647452
+Epoch: 57
+Loss: 1.1824391837022743
+Epoch: 58
+Loss: 1.183053444842903
+Epoch: 59
+Loss: 1.185472532194488
+train: {'score': 0}	val: {'rmse_standard': 1.1502485275268555, 'ratio': 1.0, 'RMSE': 1.15534508228302, 'corrcoef': 0.8235523226515503, 'R-Square': 0.6614284755348423, 'score': 1.15534508228302}	test: {'rmse_standard': 1.0349935293197632, 'ratio': 1.0, 'RMSE': 1.0183826684951782, 'corrcoef': 0.8795455996818636, 'R-Square': 0.7615929214598403, 'score': 1.0183826684951782}
+
+Epoch: 60
+Loss: 1.1782195689726849
+best train: {'score': 0}	val: {'rmse_standard': 1.100698471069336, 'ratio': 1.0, 'RMSE': 1.0998865365982056, 'corrcoef': 0.8359441153849748, 'R-Square': 0.6899699445413281, 'score': 1.0998865365982056}	test: {'rmse_standard': 1.0424885749816895, 'ratio': 1.0, 'RMSE': 1.0338259935379028, 'corrcoef': 0.874225305651302, 'R-Square': 0.7581275110445482, 'score': 1.0338259935379028}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/esol/seed6/result.csv

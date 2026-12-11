@@ -1,0 +1,51 @@
+{
+  "python": "3.9.7",
+  "packages": {
+    "torch": "2.0.0",
+    "torch-geometric": "1.7.2",
+    "torch-scatter": "2.1.2+pt20cpu",
+    "torch-sparse": "0.6.18+pt20cpu",
+    "transformers": "4.28.1",
+    "huggingface-hub": "0.16.4",
+    "tokenizers": "0.13.3",
+    "rdkit": "2023.9.6",
+    "ogb": "1.3.6",
+    "numpy": "1.20.3",
+    "pandas": "1.3.4",
+    "scikit-learn": "0.24.2",
+    "Cython": "0.29.24"
+  },
+  "cpu": "Intel Xeon Gold 6133 @ 2.50GHz (guest: 1 physical core, 2 logical CPUs)",
+  "ram_kib": "MemTotal:        1987288 kB",
+  "device": "cpu",
+  "model_revision": "dda4130774cc2ed02daf8cf65383d55241a22b22",
+  "tokenizer_revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+  "assets": {
+    "gimlet/pytorch_model.bin": "d7e081be25379599645d22843caee9d717bdd2c762f7b604218278c61547ab68",
+    "raw/BBBP.csv": "d07a38487aeac5cee5508413e468043ef3097451d2a112701c2d60be9ec6b662",
+    "raw/HIV.csv": "9ffa7fe57dc86c342627ee1d5255e937e2ab812393c73c4d16c697022f6e1d22",
+    "raw/SAMPL.csv": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72",
+    "raw/bace.csv": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+    "raw/delaney-processed.csv": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+    "raw/tox21.csv.gz": "45d09792492ce049039dd24aa27b07fc79ce20c573187d4d90bcd178c0c0d360",
+    "t5-small/config.json": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1",
+    "t5-small/spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "t5-small/tokenizer.json": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066",
+    "t5-small/tokenizer_config.json": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+  },
+  "checkout": "cfdf7a02c9b3061af2a3647dfca92877650e78bd",
+  "upstream_pad_fix": "555210c502ea8fd7e01c08edccb8177efb530ed5",
+  "additional_execution": {
+    "host_cpu": "Intel(R) Xeon(R) Platinum 8352V CPU @ 2.10GHz",
+    "ram_kib": "MemTotal:       16350544 kB",
+    "gpu": "NVIDIA GeForce RTX 4090, 49140 MiB, 535.129.03",
+    "torch": "2.0.0+cu117",
+    "cuda_runtime": "11.7",
+    "full_one_epoch_cpu_on_this_host": [
+      "esol/seed8/sinkhorn",
+      "esol/seed8/broadcast"
+    ],
+    "full_one_epoch_device": "CPU with DEVICE=-1 and one PyTorch thread",
+    "formal60_profile": "GPU 0. Jobs for seeds 6 through 10 may share the card. Both arms have the same microbatch, gradient accumulation and evaluation budget within each task and seed."
+  }
+}

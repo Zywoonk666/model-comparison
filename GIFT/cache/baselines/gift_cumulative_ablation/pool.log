@@ -1,0 +1,64 @@
+START ('full', 'tox21', 6)
+START ('full', 'bbbp', 6)
+START ('full', 'hiv', 6)
+START ('no_ot', 'bbbp', 6)
+FINISHED ('no_ot', 'bbbp', 6) 0
+START ('no_ot_gem', 'bbbp', 6)
+FINISHED ('full', 'bbbp', 6) 0
+START ('no_ot_gem_relax', 'bbbp', 6)
+FINISHED ('no_ot_gem', 'bbbp', 6) 0
+START ('full', 'esol', 6)
+FINISHED ('no_ot_gem_relax', 'bbbp', 6) 0
+START ('no_ot', 'esol', 6)
+FINISHED ('no_ot', 'esol', 6) 0
+START ('no_ot_gem', 'esol', 6)
+FINISHED ('full', 'esol', 6) 0
+START ('no_ot', 'tox21', 6)
+FINISHED ('full', 'hiv', 6) 0
+START ('no_ot', 'hiv', 6)
+FINISHED ('no_ot_gem', 'esol', 6) 0
+START ('no_ot_gem_relax', 'esol', 6)
+FINISHED ('no_ot_gem_relax', 'esol', 6) 0
+START ('full', 'freesolv', 6)
+FINISHED ('full', 'freesolv', 6) 0
+START ('no_ot_gem', 'tox21', 6)
+FINISHED ('no_ot', 'hiv', 6) 0
+START ('no_ot_gem', 'hiv', 6)
+FINISHED ('no_ot_gem', 'hiv', 6) 0
+START ('no_ot_gem_relax', 'tox21', 6)
+FINISHED ('no_ot', 'tox21', 6) 0
+START ('no_ot_gem_relax', 'hiv', 6)
+FINISHED ('full', 'tox21', 6) 0
+START ('no_ot', 'freesolv', 6)
+FINISHED ('no_ot', 'freesolv', 6) 0
+START ('no_ot_gem', 'freesolv', 6)
+FINISHED ('no_ot_gem', 'freesolv', 6) 0
+START ('no_ot_gem_relax', 'freesolv', 6)
+FINISHED ('no_ot_gem_relax', 'freesolv', 6) 0
+START ('full', 'bace', 6)
+FINISHED ('no_ot_gem', 'tox21', 6) 0
+START ('no_ot', 'bace', 6)
+FINISHED ('no_ot_gem_relax', 'hiv', 6) 0
+START ('no_ot_gem', 'bace', 6)
+FINISHED ('no_ot', 'bace', 6) 0
+START ('no_ot_gem_relax', 'bace', 6)
+FINISHED ('full', 'bace', 6) 0
+START ('full', 'bbbp', 7)
+FINISHED ('no_ot_gem', 'bace', 6) 0
+START ('no_ot', 'bbbp', 7)
+FINISHED ('no_ot_gem_relax', 'bace', 6) 0
+START ('no_ot_gem', 'bbbp', 7)
+FINISHED ('full', 'bbbp', 7) 0
+START ('no_ot_gem_relax', 'bbbp', 7)
+FINISHED ('no_ot', 'bbbp', 7) 0
+START ('full', 'bbbp', 8)
+FINISHED ('no_ot_gem_relax', 'tox21', 6) 0
+START ('no_ot', 'bbbp', 8)
+FINISHED ('no_ot_gem', 'bbbp', 7) 0
+START ('no_ot_gem', 'bbbp', 8)
+FINISHED ('no_ot_gem_relax', 'bbbp', 7) 0
+START ('no_ot_gem_relax', 'bbbp', 8)
+FINISHED ('full', 'bbbp', 8) 0
+FINISHED ('no_ot', 'bbbp', 8) 0
+FINISHED ('no_ot_gem', 'bbbp', 8) 0
+FINISHED ('no_ot_gem_relax', 'bbbp', 8) 0

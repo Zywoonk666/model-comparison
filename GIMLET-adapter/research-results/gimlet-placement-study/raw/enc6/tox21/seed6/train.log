@@ -1,0 +1,1630 @@
+Better speed can be achieved with apex installed from https://www.github.com/nvidia/apex.
+/root/model-comparison/GIMLET-adapter/downstream_test.py:343: SyntaxWarning: "is not" with a literal. Did you mean "!="?
+  if args.output_model_dir is not '':
+arguments	 Namespace(seed=42, runseed=6, device=0, no_cuda=False, disable_tqdm=True, use_huggingface_pipeline=False, dataset='tox21', num_workers=0, rich_features=False, transform_in_collator=True, overwrite_data_cache=False, task_policy='traversal', single_split=None, tokenizer_name='t5-small', model_name_or_path='haitengzhao/gimlet', transformer_backbone='gimlet', return_model_size=False, split='scaffold', batch_size=128, grad_accum_step=8, epochs=60, lr=0.01, lr_scale=1, decay=0.0, eval_train=False, only_test=False, test_interval=20, not_retest_tasks_in_result_file=False, plot_regression=False, prompt_id=None, prompt_policy='traversal', prompt_augmentation='', prompt_file='selected_prompt_downstream_task.json', zero_shot=False, few_shot=128, few_shot_fashion='adapter', few_shot_prompt_fashion='traversal', adapter_dim=64, output_model_dir='', output_result_to_file='/root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv', comparison_protocol_dir='/root/model-comparison/GIFT/cache/graph2token_protocol', data_root='/root/.cache/gift-study/property_data')
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Tox21(7831)
+Data(edge_attr=[34, 2], edge_index=[2, 34], x=[16, 2], y=[1, 12])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 12])
+label split:  0
+Shared protocol: 0ea1bafdc3fc80df60b3b0501553e8a4704d3aa4302695e84d7107c2d414bf93
+Estrogen receptor alpha (ER aplha) is Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.6746437214314938
+Epoch: 2
+Loss: 0.5430534513046344
+Epoch: 3
+Loss: 0.45195618520180386
+Epoch: 4
+Loss: 0.43321703809003037
+Epoch: 5
+Loss: 0.44665006175637245
+Epoch: 6
+Loss: 0.4403489821900924
+Epoch: 7
+Loss: 0.4145352691411972
+Epoch: 8
+Loss: 0.41806260868906975
+Epoch: 9
+Loss: 0.40088216463724774
+Epoch: 10
+Loss: 0.35389289011557895
+Epoch: 11
+Loss: 0.373923541046679
+Epoch: 12
+Loss: 0.3598304142554601
+Epoch: 13
+Loss: 0.31017308961600065
+Epoch: 14
+Loss: 0.323380673614641
+Epoch: 15
+Loss: 0.3240433114891251
+Epoch: 16
+Loss: 0.29749657213687897
+Epoch: 17
+Loss: 0.3084050730491678
+Epoch: 18
+Loss: 0.3081870951379339
+Epoch: 19
+Loss: 0.3261900894964735
+train: {'score': 0}	val: {'score': 0.7499626809971638}	test: {'score': 0.7486613737075332}
+
+Epoch: 20
+Loss: 0.3497583521530032
+Epoch: 21
+Loss: 0.3532245724151532
+Epoch: 22
+Loss: 0.3114120000973344
+Epoch: 23
+Loss: 0.32512028235942125
+Epoch: 24
+Loss: 0.2689789712118606
+Epoch: 25
+Loss: 0.2934581257092456
+Epoch: 26
+Loss: 0.25869164631391567
+Epoch: 27
+Loss: 0.24045919689039388
+Epoch: 28
+Loss: 0.24440256025021276
+Epoch: 29
+Loss: 0.22861304366961122
+Epoch: 30
+Loss: 0.2084646082172791
+Epoch: 31
+Loss: 0.21916300267912447
+Epoch: 32
+Loss: 0.2417867142551889
+Epoch: 33
+Loss: 0.19083584131052098
+Epoch: 34
+Loss: 0.1686498544489344
+Epoch: 35
+Loss: 0.18214991331721345
+Epoch: 36
+Loss: 0.17643698134149113
+Epoch: 37
+Loss: 0.15837209532037377
+Epoch: 38
+Loss: 0.15348962449934334
+Epoch: 39
+Loss: 0.13881812205848595
+train: {'score': 0}	val: {'score': 0.7417027417027418}	test: {'score': 0.7791266617429837}
+
+Epoch: 40
+Loss: 0.12452933688958485
+Epoch: 41
+Loss: 0.14703551462541023
+Epoch: 42
+Loss: 0.14164126241424432
+Epoch: 43
+Loss: 0.12892542069312185
+Epoch: 44
+Loss: 0.13408156053628772
+Epoch: 45
+Loss: 0.10675548816410203
+Epoch: 46
+Loss: 0.17579104479712745
+Epoch: 47
+Loss: 0.12435877658814813
+Epoch: 48
+Loss: 0.13931287598097697
+Epoch: 49
+Loss: 0.1846473542197297
+Epoch: 50
+Loss: 0.16150285524781793
+Epoch: 51
+Loss: 0.1776605804140369
+Epoch: 52
+Loss: 0.16326885422070822
+Epoch: 53
+Loss: 0.1456957740786796
+Epoch: 54
+Loss: 0.15697076602373272
+Epoch: 55
+Loss: 0.1181209033432727
+Epoch: 56
+Loss: 0.10003766658095022
+Epoch: 57
+Loss: 0.12610820100720352
+Epoch: 58
+Loss: 0.07673242521317054
+Epoch: 59
+Loss: 0.08348788241467749
+train: {'score': 0}	val: {'score': 0.7239886550231378}	test: {'score': 0.7238737075332349}
+
+Epoch: 60
+Loss: 0.08897388214245439
+best train: {'score': 0}	val: {'score': 0.7499626809971638}	test: {'score': 0.7486613737075332}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  1
+Shared protocol: ab5181d3cc909dfc275519240104d87b122757d6edfb04d1a1f29c1e722a6964
+Estrogen receptor alpha (ER aplha) is Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Testing on the BG1 cell line, is this molecule toxic to the estrogen receptor alpha (ER-alpha) signaling pathway?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.6765975810232616
+Epoch: 2
+Loss: 0.5125366442260288
+Epoch: 3
+Loss: 0.4611300726731618
+Epoch: 4
+Loss: 0.4060672741560709
+Epoch: 5
+Loss: 0.4068251142189616
+Epoch: 6
+Loss: 0.37070501950525103
+Epoch: 7
+Loss: 0.37396087532951716
+Epoch: 8
+Loss: 0.3265954422808829
+Epoch: 9
+Loss: 0.33961552949178786
+Epoch: 10
+Loss: 0.34909795224666595
+Epoch: 11
+Loss: 0.35137059326682774
+Epoch: 12
+Loss: 0.3327404686382839
+Epoch: 13
+Loss: 0.353950111638932
+Epoch: 14
+Loss: 0.32099172277819543
+Epoch: 15
+Loss: 0.34365096333481016
+Epoch: 16
+Loss: 0.32230864749068305
+Epoch: 17
+Loss: 0.3000245214927764
+Epoch: 18
+Loss: 0.2697877064347267
+Epoch: 19
+Loss: 0.2661058127525307
+train: {'score': 0}	val: {'score': 0.6672425249169435}	test: {'score': 0.810097620500305}
+
+Epoch: 20
+Loss: 0.22679467197685016
+Epoch: 21
+Loss: 0.2497127170541457
+Epoch: 22
+Loss: 0.2508470053130406
+Epoch: 23
+Loss: 0.2303874830138825
+Epoch: 24
+Loss: 0.2054607563075565
+Epoch: 25
+Loss: 0.20450326702779248
+Epoch: 26
+Loss: 0.18566155061125755
+Epoch: 27
+Loss: 0.21225258712435052
+Epoch: 28
+Loss: 0.1921750083565712
+Epoch: 29
+Loss: 0.1630409032195097
+Epoch: 30
+Loss: 0.19013513252139091
+Epoch: 31
+Loss: 0.15429224489655877
+Epoch: 32
+Loss: 0.14794068954264125
+Epoch: 33
+Loss: 0.1315922264697119
+Epoch: 34
+Loss: 0.17456732078322343
+Epoch: 35
+Loss: 0.1433842719443852
+Epoch: 36
+Loss: 0.1085278074523168
+Epoch: 37
+Loss: 0.20579441568060292
+Epoch: 38
+Loss: 0.21895342045241878
+Epoch: 39
+Loss: 0.20009488327473046
+train: {'score': 0}	val: {'score': 0.6228571428571428}	test: {'score': 0.7282641854789506}
+
+Epoch: 40
+Loss: 0.20453495219615953
+Epoch: 41
+Loss: 0.1339134183667955
+Epoch: 42
+Loss: 0.16227834964437143
+Epoch: 43
+Loss: 0.13258023258476032
+Epoch: 44
+Loss: 0.1471027232529152
+Epoch: 45
+Loss: 0.1273380107290688
+Epoch: 46
+Loss: 0.12018874468326214
+Epoch: 47
+Loss: 0.15985744880024522
+Epoch: 48
+Loss: 0.16209932585202513
+Epoch: 49
+Loss: 0.10133783612400293
+Epoch: 50
+Loss: 0.10613116200658537
+Epoch: 51
+Loss: 0.1141727404402835
+Epoch: 52
+Loss: 0.07581423841682929
+Epoch: 53
+Loss: 0.08971939513105012
+Epoch: 54
+Loss: 0.06939588987734169
+Epoch: 55
+Loss: 0.08697111417894207
+Epoch: 56
+Loss: 0.06746853852555865
+Epoch: 57
+Loss: 0.04821788280830896
+Epoch: 58
+Loss: 0.08063534923158364
+Epoch: 59
+Loss: 0.04881805516335936
+train: {'score': 0}	val: {'score': 0.6239202657807309}	test: {'score': 0.7403904820012203}
+
+Epoch: 60
+Loss: 0.05624958266465304
+best train: {'score': 0}	val: {'score': 0.6672425249169435}	test: {'score': 0.810097620500305}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  2
+Shared protocol: b90f86bb7b9fe6448e3e05202f6ba164e987fea18509cc5e0a8c0b454df279a8
+Aromatase is a cytochrome P450 monooxygenase that catalyzes the conversion of C19 androgens, androst-4-ene-3,17-dione (androstenedione) and testosterone to the C18 estrogens, estrone and estradiol, respectively (PMID: 27702664, PMID: 2848247). Catalyzes three successive oxidations of C19 androgens: two conventional oxidations at C19 yielding 19-hydroxy and 19-oxo/19-aldehyde derivatives, followed by a third oxidative aromatization step that involves C1-beta hydrogen abstraction combined with cleavage of the C10-C19 bond to yield a phenolic A ring and formic acid (PMID: 20385561). Alternatively, the third oxidative reaction yields a 19-norsteroid and formic acid. Is this molecule toxic to Aromatase?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.6601950256930044
+Epoch: 2
+Loss: 0.6571513237949047
+Epoch: 3
+Loss: 0.35546009408103096
+Epoch: 4
+Loss: 0.3511122191945712
+Epoch: 5
+Loss: 0.3001419028474225
+Epoch: 6
+Loss: 0.33752007968723774
+Epoch: 7
+Loss: 0.28133431304660106
+Epoch: 8
+Loss: 0.24595343321561813
+Epoch: 9
+Loss: nan
+Epoch: 10
+Loss: 0.2602858700686031
+Epoch: 11
+Loss: 0.21855439173264635
+Epoch: 12
+Loss: 0.23665586652027237
+Epoch: 13
+Loss: 0.23429168264071146
+Epoch: 14
+Loss: 0.17272309257855845
+Epoch: 15
+Loss: 0.20095499532504213
+Epoch: 16
+Loss: 0.17075787567430073
+Epoch: 17
+Loss: 0.18266721557463622
+Epoch: 18
+Loss: 0.1390769449256671
+Epoch: 19
+Loss: 0.12442565678308408
+train: {'score': 0}	val: {'score': 0.7858397342305169}	test: {'score': 0.7416363943566782}
+
+Epoch: 20
+Loss: 0.13758518679080428
+Epoch: 21
+Loss: 0.11373344929112743
+Epoch: 22
+Loss: 0.10232712892401549
+Epoch: 23
+Loss: 0.10700796235404494
+Epoch: 24
+Loss: 0.10425815718351966
+Epoch: 25
+Loss: 0.08114895917889145
+Epoch: 26
+Loss: 0.07284201779313865
+Epoch: 27
+Loss: 0.06094719483533279
+Epoch: 28
+Loss: 0.051520500356774496
+Epoch: 29
+Loss: 0.05052666006506317
+Epoch: 30
+Loss: 0.05783434813424214
+Epoch: 31
+Loss: 0.039999681795759696
+Epoch: 32
+Loss: 0.04052592153715927
+Epoch: 33
+Loss: 0.07663198462735939
+Epoch: 34
+Loss: 0.07704334874930889
+Epoch: 35
+Loss: 0.01984731615812052
+Epoch: 36
+Loss: 0.0411326126615879
+Epoch: 37
+Loss: 0.0201197407202724
+Epoch: 38
+Loss: 0.059282470667919064
+Epoch: 39
+Loss: 0.04792120525821196
+train: {'score': 0}	val: {'score': 0.7650606233733258}	test: {'score': 0.706640195995607}
+
+Epoch: 40
+Loss: 0.02822423151923835
+Epoch: 41
+Loss: 0.04350543427345757
+Epoch: 42
+Loss: 0.023163965515171487
+Epoch: 43
+Loss: 0.013418725954074439
+Epoch: 44
+Loss: 0.02038392545268329
+Epoch: 45
+Loss: 0.046570042655124176
+Epoch: 46
+Loss: 0.011958207440329716
+Epoch: 47
+Loss: 0.018335127300007217
+Epoch: 48
+Loss: 0.012882386079379811
+Epoch: 49
+Loss: 0.015298408637843548
+Epoch: 50
+Loss: 0.01229983401087035
+Epoch: 51
+Loss: 0.002314014610116525
+Epoch: 52
+Loss: 0.0038099502546376446
+Epoch: 53
+Loss: 0.003307277967527019
+Epoch: 54
+Loss: 0.004646686042077717
+Epoch: 55
+Loss: 0.016199655596766307
+Epoch: 56
+Loss: 0.02670573261174367
+Epoch: 57
+Loss: 0.013357776129143732
+Epoch: 58
+Loss: 0.01734497933608105
+Epoch: 59
+Loss: 0.0037903009870206006
+train: {'score': 0}	val: {'score': 0.7164561247593051}	test: {'score': 0.6997972459237982}
+
+Epoch: 60
+Loss: 0.02490091805783676
+best train: {'score': 0}	val: {'score': 0.7858397342305169}	test: {'score': 0.7416363943566782}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  3
+Shared protocol: 2d6a0346c5d1838e63512dc296c71c4f045a5c75705cf8c28eb81c6f3f96f89c
+Aryl hydrocarbon receptor is Ligand-activated transcription factor that enables cells to adapt to changing conditions by sensing compounds from the environment, diet, microbiome and cellular metabolism, and which plays important roles in development, immunity and cancer. Upon ligand binding, translocates into the nucleus, where it heterodimerizes with ARNT and induces transcription by binding to xenobiotic response elements (XRE). Regulates a variety of biological processes, including angiogenesis, hematopoiesis, drug and lipid metabolism, cell motility and immune modulation. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.32222846870621047
+Epoch: 2
+Loss: 0.21702440877755483
+Epoch: 3
+Loss: 0.20764827430248262
+Epoch: 4
+Loss: 0.2256222588320573
+Epoch: 5
+Loss: 0.24083726070821285
+Epoch: 6
+Loss: 0.20071845265726249
+Epoch: 7
+Loss: 0.18988185450434686
+Epoch: 8
+Loss: 0.18259107569853464
+Epoch: 9
+Loss: 0.2111690456668536
+Epoch: 10
+Loss: 0.18757642830411594
+Epoch: 11
+Loss: 0.16926405442257722
+Epoch: 12
+Loss: 0.16316175392518442
+Epoch: 13
+Loss: 0.1871244744087259
+Epoch: 14
+Loss: 0.15635597941776117
+Epoch: 15
+Loss: 0.17205462188770373
+Epoch: 16
+Loss: 0.16285569295287133
+Epoch: 17
+Loss: 0.15773913810650508
+Epoch: 18
+Loss: 0.14822410531342028
+Epoch: 19
+Loss: 0.16157817683803538
+train: {'score': 0}	val: {'score': 0.5263743394827107}	test: {'score': 0.533141911621569}
+
+Epoch: 20
+Loss: 0.13426317075888317
+Epoch: 21
+Loss: 0.12632889303689201
+Epoch: 22
+Loss: 0.11534855222368302
+Epoch: 23
+Loss: 0.11379103107998768
+Epoch: 24
+Loss: 0.1176437778165564
+Epoch: 25
+Loss: 0.12460587538468341
+Epoch: 26
+Loss: 0.1333896179756266
+Epoch: 27
+Loss: 0.09799388150374094
+Epoch: 28
+Loss: 0.10297659312636824
+Epoch: 29
+Loss: 0.0995527484609435
+Epoch: 30
+Loss: 0.0753367857580694
+Epoch: 31
+Loss: 0.09004918641561138
+Epoch: 32
+Loss: 0.10272800712215636
+Epoch: 33
+Loss: 0.09071079888332557
+Epoch: 34
+Loss: 0.09858555377383406
+Epoch: 35
+Loss: 0.06970264297330384
+Epoch: 36
+Loss: 0.07506257800547853
+Epoch: 37
+Loss: 0.07923138162726294
+Epoch: 38
+Loss: 0.08275662960307575
+Epoch: 39
+Loss: 0.06212712274488392
+train: {'score': 0}	val: {'score': 0.5038935756002596}	test: {'score': 0.532314580494452}
+
+Epoch: 40
+Loss: 0.10976230005641506
+Epoch: 41
+Loss: 0.09930521617770864
+Epoch: 42
+Loss: 0.08629453855276854
+Epoch: 43
+Loss: 0.09758515447708002
+Epoch: 44
+Loss: 0.07937371108905608
+Epoch: 45
+Loss: 0.06175259399915376
+Epoch: 46
+Loss: 0.07804997664250853
+Epoch: 47
+Loss: 0.07302232129110658
+Epoch: 48
+Loss: 0.058046048447189
+Epoch: 49
+Loss: 0.09058615604347627
+Epoch: 50
+Loss: 0.0652675603861629
+Epoch: 51
+Loss: 0.052294934874392615
+Epoch: 52
+Loss: 0.052248190868704115
+Epoch: 53
+Loss: 0.0761963543584443
+Epoch: 54
+Loss: 0.06501553273434789
+Epoch: 55
+Loss: 0.05844793551868861
+Epoch: 56
+Loss: 0.06181897020119322
+Epoch: 57
+Loss: 0.0563548899246598
+Epoch: 58
+Loss: 0.058948600739464986
+Epoch: 59
+Loss: 0.03620459062199188
+train: {'score': 0}	val: {'score': 0.5041716881431353}	test: {'score': 0.5415125559665175}
+
+Epoch: 60
+Loss: 0.04297719876171868
+best train: {'score': 0}	val: {'score': 0.5263743394827107}	test: {'score': 0.533141911621569}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  4
+Shared protocol: e73c315a95e3a3ec5f07d64eae32837032105e09fdbfe4c6e926a63d2cae912d
+Androgen receptor (AR), a nuclear hormone receptor, plays a critical role in AR-dependent prostate cancer and other androgen related diseases. Endocrine disrupting chemicals (EDCs) and their interactions with steroid hormone receptors like AR may cause disruption of normal endocrine function as well as interfere with metabolic homeostasis, reproduction, developmental and behavioral functions. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.7581621925036113
+Epoch: 2
+Loss: 0.6523004035154979
+Epoch: 3
+Loss: 0.605568919579188
+Epoch: 4
+Loss: 0.5605111420154572
+Epoch: 5
+Loss: 0.5487909893194834
+Epoch: 6
+Loss: 0.4911145091056824
+Epoch: 7
+Loss: 0.5496796051661174
+Epoch: 8
+Loss: 0.5095423897107442
+Epoch: 9
+Loss: 0.49231501619021095
+Epoch: 10
+Loss: 0.4800911466280619
+Epoch: 11
+Loss: 0.45189561744531
+Epoch: 12
+Loss: 0.49463664591312406
+Epoch: 13
+Loss: 0.4445723215738932
+Epoch: 14
+Loss: 0.43627835909525553
+Epoch: 15
+Loss: 0.43557269076506294
+Epoch: 16
+Loss: 0.4056715488433838
+Epoch: 17
+Loss: 0.42281748255093893
+Epoch: 18
+Loss: 0.3906980350613594
+Epoch: 19
+Loss: 0.38502369324366253
+train: {'score': 0}	val: {'score': 0.6215442698818658}	test: {'score': 0.6224568243595727}
+
+Epoch: 20
+Loss: 0.3946030149857203
+Epoch: 21
+Loss: 0.38262547651926676
+Epoch: 22
+Loss: 0.36978837052981056
+Epoch: 23
+Loss: 0.38675410648187003
+Epoch: 24
+Loss: 0.35875530739625294
+Epoch: 25
+Loss: 0.3619702190160751
+Epoch: 26
+Loss: 0.3808111220598221
+Epoch: 27
+Loss: 0.3501797949274381
+Epoch: 28
+Loss: 0.3364109625418981
+Epoch: 29
+Loss: 0.3277265213429928
+Epoch: 30
+Loss: 0.329638476173083
+Epoch: 31
+Loss: 0.32327938824892044
+Epoch: 32
+Loss: 0.321342408657074
+Epoch: 33
+Loss: 0.28077437927325566
+Epoch: 34
+Loss: 0.29652220085263253
+Epoch: 35
+Loss: 0.27412341982126237
+Epoch: 36
+Loss: 0.23812638347347578
+Epoch: 37
+Loss: 0.2425610733528932
+Epoch: 38
+Loss: 0.2586345724761486
+Epoch: 39
+Loss: 0.2778691356380781
+train: {'score': 0}	val: {'score': 0.6269638290098649}	test: {'score': 0.5514812882677576}
+
+Epoch: 40
+Loss: 0.23693198673427104
+Epoch: 41
+Loss: 0.21021322682499885
+Epoch: 42
+Loss: 0.19960608581701914
+Epoch: 43
+Loss: 0.20231163402398428
+Epoch: 44
+Loss: 0.210767845561107
+Epoch: 45
+Loss: 0.1807266374429067
+Epoch: 46
+Loss: 0.18987944473822913
+Epoch: 47
+Loss: 0.18776330078641573
+Epoch: 48
+Loss: 0.15138148892049988
+Epoch: 49
+Loss: 0.2143802271534999
+Epoch: 50
+Loss: 0.12781733342756826
+Epoch: 51
+Loss: 0.16840825080871583
+Epoch: 52
+Loss: 0.0984027807911237
+Epoch: 53
+Loss: 0.16687036206324896
+Epoch: 54
+Loss: 0.15323413079604506
+Epoch: 55
+Loss: 0.13510591896871726
+Epoch: 56
+Loss: 0.28601286796232067
+Epoch: 57
+Loss: 0.24856210487584274
+Epoch: 58
+Loss: 0.18059519082307815
+Epoch: 59
+Loss: 0.11748973801732063
+train: {'score': 0}	val: {'score': 0.6139020825721594}	test: {'score': 0.5702342055407594}
+
+Epoch: 60
+Loss: 0.13020219893660395
+best train: {'score': 0}	val: {'score': 0.6269638290098649}	test: {'score': 0.5514812882677576}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  5
+Shared protocol: 1f3675300fcbae4ff9526ef7964386780af87b9bcd78e4b10985b006b895974e
+Androgen receptor (AR), a nuclear hormone receptor, plays a critical role in AR-dependent prostate cancer and other androgen related diseases. Endocrine disrupting chemicals (EDCs) and their interactions with steroid hormone receptors like AR may cause disruption of normal endocrine function as well as interfere with metabolic homeostasis, reproduction, developmental and behavioral functions. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.5461066206296284
+Epoch: 2
+Loss: 0.4748441477616628
+Epoch: 3
+Loss: 0.43262766400973
+Epoch: 4
+Loss: 0.38824679255485534
+Epoch: 5
+Loss: 0.3414582242568334
+Epoch: 6
+Loss: 0.30039725949366886
+Epoch: 7
+Loss: 0.3227791239817937
+Epoch: 8
+Loss: 0.2820220423241456
+Epoch: 9
+Loss: 0.3526039237777392
+Epoch: 10
+Loss: 0.3185008662442366
+Epoch: 11
+Loss: 0.25689320856084424
+Epoch: 12
+Loss: 0.2989383754630884
+Epoch: 13
+Loss: 0.2849235415458679
+Epoch: 14
+Loss: 0.24219457556804022
+Epoch: 15
+Loss: 0.24946990509827932
+Epoch: 16
+Loss: 0.21368974794944126
+Epoch: 17
+Loss: 0.24817042748133342
+Epoch: 18
+Loss: 0.22279464130600293
+Epoch: 19
+Loss: 0.20991772984464963
+train: {'score': 0}	val: {'score': 0.7318565400843882}	test: {'score': 0.6372412835115988}
+
+Epoch: 20
+Loss: 0.19498907948533695
+Epoch: 21
+Loss: 0.18674304423232874
+Epoch: 22
+Loss: 0.17265757409234841
+Epoch: 23
+Loss: 0.18839299896111092
+Epoch: 24
+Loss: 0.19768231535951297
+Epoch: 25
+Loss: 0.1649338220556577
+Epoch: 26
+Loss: 0.14767527487128973
+Epoch: 27
+Loss: 0.14758771685883404
+Epoch: 28
+Loss: 0.15991769569615524
+Epoch: 29
+Loss: 0.14765858923395475
+Epoch: 30
+Loss: 0.13716113393505414
+Epoch: 31
+Loss: 0.15895718733469646
+Epoch: 32
+Loss: 0.12546093290050825
+Epoch: 33
+Loss: 0.11740703334410986
+Epoch: 34
+Loss: 0.14097069377700489
+Epoch: 35
+Loss: 0.14255131433407467
+Epoch: 36
+Loss: 0.11839959335823853
+Epoch: 37
+Loss: 0.10566175915300846
+Epoch: 38
+Loss: 0.13294659790893396
+Epoch: 39
+Loss: 0.10124626457691192
+train: {'score': 0}	val: {'score': 0.7641877637130802}	test: {'score': 0.6048756771773858}
+
+Epoch: 40
+Loss: 0.11919622626155615
+Epoch: 41
+Loss: 0.12092301988353332
+Epoch: 42
+Loss: 0.12711233203299344
+Epoch: 43
+Loss: 0.11713674757629633
+Epoch: 44
+Loss: 0.11786887424532325
+Epoch: 45
+Loss: 0.10609952524925272
+Epoch: 46
+Loss: 0.08011266802592824
+Epoch: 47
+Loss: 0.07667672929043572
+Epoch: 48
+Loss: 0.10161278313025832
+Epoch: 49
+Loss: 0.0691686239792034
+Epoch: 50
+Loss: 0.08860043176294614
+Epoch: 51
+Loss: 0.07441432804334909
+Epoch: 52
+Loss: 0.06414669416068743
+Epoch: 53
+Loss: 0.07821945388180514
+Epoch: 54
+Loss: 0.07728136459093851
+Epoch: 55
+Loss: 0.06275448720746984
+Epoch: 56
+Loss: 0.06915320080394546
+Epoch: 57
+Loss: 0.07338272735942156
+Epoch: 58
+Loss: 0.028251972963334992
+Epoch: 59
+Loss: 0.07383091393858195
+train: {'score': 0}	val: {'score': 0.8047995780590718}	test: {'score': 0.6461314071398805}
+
+Epoch: 60
+Loss: 0.06212738622756054
+best train: {'score': 0}	val: {'score': 0.8047995780590718}	test: {'score': 0.6461314071398805}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  6
+Shared protocol: efbff72488fbc8c321c46ec8684c66e2492045ac626a1ca1f23f7f1079f6ca66
+The peroxisome proliferator-activated receptors (PPARs) are lipid-activated transcription factors of the nuclear receptor superfamily with three distinct subtypes namely PPAR alpha, PPAR delta (also called PPAR beta) and PPAR gamma (PPARg). All these subtypes heterodimerize with Retinoid X receptor (RXR) and these heterodimers regulate transcription of various genes. PPAR-gamma receptor (glitazone receptor) is involved in the regulation of glucose and lipid metabolism. Is this molecule toxic to the peroxisome proliferator-activated receptor gamma (PPARg) signaling pathway?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.4718577595693724
+Epoch: 2
+Loss: 0.29709791152604986
+Epoch: 3
+Loss: 0.23631273755537613
+Epoch: 4
+Loss: 0.2313873435237578
+Epoch: 5
+Loss: 0.22997785319707223
+Epoch: 6
+Loss: 0.1720890804593052
+Epoch: 7
+Loss: 0.17969936265477113
+Epoch: 8
+Loss: 0.1894417413111244
+Epoch: 9
+Loss: 0.1848357737596546
+Epoch: 10
+Loss: 0.15879798028618097
+Epoch: 11
+Loss: 0.2007667836067932
+Epoch: 12
+Loss: 0.1701148660587413
+Epoch: 13
+Loss: 0.1414247187120574
+Epoch: 14
+Loss: 0.152094560675323
+Epoch: 15
+Loss: 0.14411968352007015
+Epoch: 16
+Loss: 0.12926573372845138
+Epoch: 17
+Loss: 0.13775945278549834
+Epoch: 18
+Loss: 0.1132938985247165
+Epoch: 19
+Loss: 0.0828898243572829
+train: {'score': 0}	val: {'score': 0.6088522588522588}	test: {'score': 0.6292613636363635}
+
+Epoch: 20
+Loss: 0.10636266394119177
+Epoch: 21
+Loss: 0.09055911923392809
+Epoch: 22
+Loss: 0.11794572453280645
+Epoch: 23
+Loss: 0.08557965611440263
+Epoch: 24
+Loss: 0.060149360581168106
+Epoch: 25
+Loss: 0.07442505509659116
+Epoch: 26
+Loss: 0.09658124531831293
+Epoch: 27
+Loss: 0.09303627757097795
+Epoch: 28
+Loss: 0.06136677680063128
+Epoch: 29
+Loss: 0.07825512846466154
+Epoch: 30
+Loss: 0.06274229343814243
+Epoch: 31
+Loss: 0.04715716971051214
+Epoch: 32
+Loss: 0.051831304345666594
+Epoch: 33
+Loss: 0.059145725720035056
+Epoch: 34
+Loss: 0.04459118820627087
+Epoch: 35
+Loss: 0.03886111877805628
+Epoch: 36
+Loss: 0.07436468530275826
+Epoch: 37
+Loss: 0.05632863666063973
+Epoch: 38
+Loss: 0.03784101270100239
+Epoch: 39
+Loss: 0.040936749311575635
+train: {'score': 0}	val: {'score': 0.5612942612942613}	test: {'score': 0.596841577540107}
+
+Epoch: 40
+Loss: 0.04127938572803812
+Epoch: 41
+Loss: 0.05746050616474869
+Epoch: 42
+Loss: 0.06577951620511158
+Epoch: 43
+Loss: 0.04762123258222216
+Epoch: 44
+Loss: 0.039732240882585756
+Epoch: 45
+Loss: 0.06947051627919011
+Epoch: 46
+Loss: 0.07655048128006976
+Epoch: 47
+Loss: 0.04408239879402182
+Epoch: 48
+Loss: 0.02806943338061631
+Epoch: 49
+Loss: 0.031281532555892354
+Epoch: 50
+Loss: 0.030153878545076753
+Epoch: 51
+Loss: 0.04450434832166853
+Epoch: 52
+Loss: 0.029618319496356498
+Epoch: 53
+Loss: 0.07580418034792404
+Epoch: 54
+Loss: 0.03784928683951096
+Epoch: 55
+Loss: 0.05304678515199157
+Epoch: 56
+Loss: 0.017949574963690144
+Epoch: 57
+Loss: 0.04694151497281496
+Epoch: 58
+Loss: 0.03604228984132923
+Epoch: 59
+Loss: 0.0182142356123742
+train: {'score': 0}	val: {'score': 0.5866910866910867}	test: {'score': 0.6126336898395722}
+
+Epoch: 60
+Loss: 0.0585583913634764
+best train: {'score': 0}	val: {'score': 0.6088522588522588}	test: {'score': 0.6292613636363635}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  7
+Shared protocol: b687224293d69ed4c7646d31e6fc8e41bd5285be6384ea483274e6bdcbd67bf5
+Oxidative stress has been implicated in the pathogenesis of a variety of diseases ranging from cancer to neurodegeneration. The antioxidant response element (ARE) signaling pathway plays an important role in the amelioration of oxidative stress. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.601403255547796
+Epoch: 2
+Loss: 0.589704189981733
+Epoch: 3
+Loss: 0.5585770500557763
+Epoch: 4
+Loss: 0.5222500967127937
+Epoch: 5
+Loss: 0.5368682337658746
+Epoch: 6
+Loss: 0.5524070050035205
+Epoch: 7
+Loss: 0.5237487746136529
+Epoch: 8
+Loss: 0.509507064308439
+Epoch: 9
+Loss: 0.4839498815791948
+Epoch: 10
+Loss: 0.533782667347363
+Epoch: 11
+Loss: 0.49523273961884634
+Epoch: 12
+Loss: 0.48512598659311024
+Epoch: 13
+Loss: 0.48085507111889975
+Epoch: 14
+Loss: 0.49155758214848383
+Epoch: 15
+Loss: 0.46397255999701364
+Epoch: 16
+Loss: 0.48509251858506885
+Epoch: 17
+Loss: 0.45527178049087524
+Epoch: 18
+Loss: 0.46500958715166363
+Epoch: 19
+Loss: 0.48015651000397547
+train: {'score': 0}	val: {'score': 0.5004932502596053}	test: {'score': 0.5047774523455131}
+
+Epoch: 20
+Loss: 0.4775824695825577
+Epoch: 21
+Loss: 0.443647532590798
+Epoch: 22
+Loss: 0.4550487899354526
+Epoch: 23
+Loss: 0.43941567838191986
+Epoch: 24
+Loss: 0.4362827496869223
+Epoch: 25
+Loss: 0.446230622274535
+Epoch: 26
+Loss: 0.40496125497988295
+Epoch: 27
+Loss: 0.41873599695307867
+Epoch: 28
+Loss: 0.3636754538331713
+Epoch: 29
+Loss: 0.3877456390431949
+Epoch: 30
+Loss: 0.36279362067580223
+Epoch: 31
+Loss: 0.35742767634136335
+Epoch: 32
+Loss: 0.3522342768098627
+Epoch: 33
+Loss: 0.3536055561687265
+Epoch: 34
+Loss: 0.3541513298239027
+Epoch: 35
+Loss: 0.3262689539364406
+Epoch: 36
+Loss: 0.35455875524452757
+Epoch: 37
+Loss: 0.3257561262164797
+Epoch: 38
+Loss: 0.32292299824101584
+Epoch: 39
+Loss: 0.32955854705401827
+train: {'score': 0}	val: {'score': 0.5071910695742472}	test: {'score': 0.5487828299803139}
+
+Epoch: 40
+Loss: 0.32939038053154945
+Epoch: 41
+Loss: 0.2998419984110764
+Epoch: 42
+Loss: 0.29960219083087786
+Epoch: 43
+Loss: 0.28211570783085854
+Epoch: 44
+Loss: 0.2501315964119775
+Epoch: 45
+Loss: 0.28658712602087427
+Epoch: 46
+Loss: 0.2630083497081484
+Epoch: 47
+Loss: 0.24804734225784028
+Epoch: 48
+Loss: 0.1929389126598835
+Epoch: 49
+Loss: 0.17999582684465817
+Epoch: 50
+Loss: 0.2331513078617198
+Epoch: 51
+Loss: 0.21568699393953597
+Epoch: 52
+Loss: 0.18741691458438123
+Epoch: 53
+Loss: 0.19514926988631487
+Epoch: 54
+Loss: 0.18899522588721343
+Epoch: 55
+Loss: 0.173754575861884
+Epoch: 56
+Loss: 0.15857014751860074
+Epoch: 57
+Loss: 0.141349548141339
+Epoch: 58
+Loss: 0.2592593545892409
+Epoch: 59
+Loss: 0.20210629688309772
+train: {'score': 0}	val: {'score': 0.5374870197300105}	test: {'score': 0.5547846545349786}
+
+Epoch: 60
+Loss: 0.1939441998090063
+best train: {'score': 0}	val: {'score': 0.5374870197300105}	test: {'score': 0.5547846545349786}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  8
+Shared protocol: e9f49cdc075625e14fa6e8ead62f9c750d8b3f56ec3a17326d24d85c4d26ab08
+There are three heat shock transcription factors (HSFs) (HSF-1, -2, and -4) mediating transcriptional regulation of the human heat shock response/ unfolded protein response (HSR/UPR). Is this molecule activators of the heat shock response signaling pathway?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.847689042870815
+Epoch: 2
+Loss: 0.33419467594761115
+Epoch: 3
+Loss: 0.27873886247666985
+Epoch: 4
+Loss: 0.3705629730740419
+Epoch: 5
+Loss: 0.3019750275864051
+Epoch: 6
+Loss: 0.3311213868168684
+Epoch: 7
+Loss: 0.28320300349822414
+Epoch: 8
+Loss: 0.2995242614012498
+Epoch: 9
+Loss: 0.2867469684435771
+Epoch: 10
+Loss: 0.2821418247543849
+Epoch: 11
+Loss: 0.2995730351943236
+Epoch: 12
+Loss: 0.28664038645533413
+Epoch: 13
+Loss: 0.26170261146930546
+Epoch: 14
+Loss: 0.25457443124972856
+Epoch: 15
+Loss: 0.2913079657233678
+Epoch: 16
+Loss: 0.2564605033168426
+Epoch: 17
+Loss: 0.21813648251386789
+Epoch: 18
+Loss: 0.2275217748605288
+Epoch: 19
+Loss: 0.2101446298452524
+train: {'score': 0}	val: {'score': 0.5898575661982602}	test: {'score': 0.6304061181434598}
+
+Epoch: 20
+Loss: 0.2280502706193007
+Epoch: 21
+Loss: 0.21826427888411742
+Epoch: 22
+Loss: 0.20472033923635116
+Epoch: 23
+Loss: 0.21149214851455048
+Epoch: 24
+Loss: 0.1954417053896647
+Epoch: 25
+Loss: 0.22306691912504342
+Epoch: 26
+Loss: 0.1918811977196198
+Epoch: 27
+Loss: 0.19688953144045976
+Epoch: 28
+Loss: 0.1912970051455956
+Epoch: 29
+Loss: 0.20421200360243136
+Epoch: 30
+Loss: 0.17196529702498362
+Epoch: 31
+Loss: 0.1993321730540349
+Epoch: 32
+Loss: 0.18391866179612967
+Epoch: 33
+Loss: 0.1846155309333251
+Epoch: 34
+Loss: 0.1584952616920838
+Epoch: 35
+Loss: 0.15358594059944153
+Epoch: 36
+Loss: 0.15655326728637403
+Epoch: 37
+Loss: 0.1388320796764814
+Epoch: 38
+Loss: 0.1185328744065303
+Epoch: 39
+Loss: 0.15413318918301508
+train: {'score': 0}	val: {'score': 0.556734537807093}	test: {'score': 0.6083860759493671}
+
+Epoch: 40
+Loss: 0.1353051754144522
+Epoch: 41
+Loss: 0.14531430639684773
+Epoch: 42
+Loss: 0.14778776022677237
+Epoch: 43
+Loss: 0.1233018916995766
+Epoch: 44
+Loss: 0.15942923867931733
+Epoch: 45
+Loss: 0.13416757785643524
+Epoch: 46
+Loss: 0.12826559148155725
+Epoch: 47
+Loss: 0.10817165548304239
+Epoch: 48
+Loss: 0.10130488650443462
+Epoch: 49
+Loss: 0.11366220183957082
+Epoch: 50
+Loss: 0.11182724666566803
+Epoch: 51
+Loss: 0.11378991545643657
+Epoch: 52
+Loss: 0.09857761136327799
+Epoch: 53
+Loss: 0.08859382098755585
+Epoch: 54
+Loss: 0.07317235958404265
+Epoch: 55
+Loss: 0.049117506141416155
+Epoch: 56
+Loss: 0.09156727172935811
+Epoch: 57
+Loss: 0.07377392838959797
+Epoch: 58
+Loss: 0.05912813697852051
+Epoch: 59
+Loss: 0.056503260239528924
+train: {'score': 0}	val: {'score': 0.5266704903928878}	test: {'score': 0.607682841068917}
+
+Epoch: 60
+Loss: 0.02708348874316121
+best train: {'score': 0}	val: {'score': 0.5898575661982602}	test: {'score': 0.6304061181434598}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  9
+Shared protocol: ca1ef398203ab82033f4ba02e21e52ab0666876be65f7e961679bb6a8d9b0297
+Enhanced Level of Genome Instability Gene 1 (ELG1; human ATAD5) protein levels increase in response to various types of DNA damage. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.28723085383799946
+Epoch: 2
+Loss: 0.34553052146326413
+Epoch: 3
+Loss: 0.25166129591790115
+Epoch: 4
+Loss: 0.26683829589323566
+Epoch: 5
+Loss: 0.2382650419392369
+Epoch: 6
+Loss: 0.24059592390602286
+Epoch: 7
+Loss: 0.26472999003123154
+Epoch: 8
+Loss: 0.21079316125674682
+Epoch: 9
+Loss: 0.2402657592161135
+Epoch: 10
+Loss: 0.20129002901640805
+Epoch: 11
+Loss: 0.18679659745909952
+Epoch: 12
+Loss: 0.18968907845291225
+Epoch: 13
+Loss: 0.16533325595611875
+Epoch: 14
+Loss: 0.2025451550090855
+Epoch: 15
+Loss: 0.16455515677278693
+Epoch: 16
+Loss: 0.1592189764434641
+Epoch: 17
+Loss: 0.13548088920387355
+Epoch: 18
+Loss: 0.13678822526708245
+Epoch: 19
+Loss: 0.13120999635959213
+train: {'score': 0}	val: {'score': 0.5584790209790209}	test: {'score': 0.6129099557706752}
+
+Epoch: 20
+Loss: 0.12996253269639882
+Epoch: 21
+Loss: 0.12084550681439313
+Epoch: 22
+Loss: 0.10927623620426113
+Epoch: 23
+Loss: 0.09413315876471726
+Epoch: 24
+Loss: 0.10443321852521463
+Epoch: 25
+Loss: 0.09568623766641725
+Epoch: 26
+Loss: 0.06405758709562095
+Epoch: 27
+Loss: 0.08078094663373618
+Epoch: 28
+Loss: 0.06018675252033228
+Epoch: 29
+Loss: 0.045905343891883436
+Epoch: 30
+Loss: 0.051496081138876354
+Epoch: 31
+Loss: 0.03962910723335385
+Epoch: 32
+Loss: 0.06200085944014559
+Epoch: 33
+Loss: 0.03149348015854643
+Epoch: 34
+Loss: 0.026088396447118033
+Epoch: 35
+Loss: 0.01856056669335389
+Epoch: 36
+Loss: 0.04575996160168539
+Epoch: 37
+Loss: 0.15959948070601307
+Epoch: 38
+Loss: 0.0946123651017181
+Epoch: 39
+Loss: 0.0874487835264352
+train: {'score': 0}	val: {'score': 0.5578234265734267}	test: {'score': 0.6072769757155971}
+
+Epoch: 40
+Loss: 0.11001649229067632
+Epoch: 41
+Loss: 0.030624291943571403
+Epoch: 42
+Loss: 0.030491074406944044
+Epoch: 43
+Loss: 0.034758675674145874
+Epoch: 44
+Loss: 0.03522439538077875
+Epoch: 45
+Loss: 0.03529969124462117
+Epoch: 46
+Loss: 0.03172124244950034
+Epoch: 47
+Loss: 0.027527155613907697
+Epoch: 48
+Loss: 0.03236195411723615
+Epoch: 49
+Loss: 0.040488760169947374
+Epoch: 50
+Loss: 0.025096840249964524
+Epoch: 51
+Loss: 0.03755664272995835
+Epoch: 52
+Loss: 0.02973955674943599
+Epoch: 53
+Loss: 0.03560732468031347
+Epoch: 54
+Loss: 0.028139064123686032
+Epoch: 55
+Loss: 0.014371800053843552
+Epoch: 56
+Loss: 0.018248917302943566
+Epoch: 57
+Loss: 0.023307049391694982
+Epoch: 58
+Loss: 0.01740806468222383
+Epoch: 59
+Loss: 0.016917792323511094
+train: {'score': 0}	val: {'score': 0.5842657342657342}	test: {'score': 0.6110322957523158}
+
+Epoch: 60
+Loss: 0.013862741749934767
+best train: {'score': 0}	val: {'score': 0.5842657342657342}	test: {'score': 0.6110322957523158}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  10
+Shared protocol: 09d9430061399f60b9199899bf9ced9c0ba7505e1ecaaeeee4cda7fe3aa0b74a
+Mitochondrial membrane potential (MMP), one of the parameters for mitochondrial function, is generated by mitochondrial electron transport chain that creates an electrochemical gradient by a series of redox reactions. This gradient drives the synthesis of ATP, a crucial molecule for various cellular processes. Measuring MMP in living cells is commonly used to assess the effect of chemicals on mitochondrial function; decreases in MMP can be detected using lipophilic cationic fluorescent dyes. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.7081187150695107
+Epoch: 2
+Loss: 0.3928573639555411
+Epoch: 3
+Loss: 0.4150255471467972
+Epoch: 4
+Loss: 0.4021299142729152
+Epoch: 5
+Loss: 0.40355899930000305
+Epoch: 6
+Loss: 0.4148635908283971
+Epoch: 7
+Loss: 0.3875149339437485
+Epoch: 8
+Loss: 0.35199387642470276
+Epoch: 9
+Loss: 0.34286217256025836
+Epoch: 10
+Loss: 0.3255687694657933
+Epoch: 11
+Loss: 0.3782916583798148
+Epoch: 12
+Loss: 0.331567567857829
+Epoch: 13
+Loss: 0.3668441582809795
+Epoch: 14
+Loss: 0.32156057384881104
+Epoch: 15
+Loss: 0.3223710933869535
+Epoch: 16
+Loss: 0.3067675639282573
+Epoch: 17
+Loss: 0.28441212834282353
+Epoch: 18
+Loss: 0.31162374127994885
+Epoch: 19
+Loss: 0.24207299202680588
+train: {'score': 0}	val: {'score': 0.71147176231922}	test: {'score': 0.7591984884645984}
+
+Epoch: 20
+Loss: 0.295999367128719
+Epoch: 21
+Loss: 0.25369094786318863
+Epoch: 22
+Loss: 0.22969062694094397
+Epoch: 23
+Loss: 0.21800437569618225
+Epoch: 24
+Loss: 0.18421185490759936
+Epoch: 25
+Loss: 0.1882973179559816
+Epoch: 26
+Loss: 0.21380684643306516
+Epoch: 27
+Loss: 0.20707459324462849
+Epoch: 28
+Loss: 0.16693312183699824
+Epoch: 29
+Loss: 0.17764277874746107
+Epoch: 30
+Loss: 0.11432219779288227
+Epoch: 31
+Loss: 0.15265923865478148
+Epoch: 32
+Loss: 0.1235237398438833
+Epoch: 33
+Loss: 0.15340105232528664
+Epoch: 34
+Loss: 0.12332596540959044
+Epoch: 35
+Loss: 0.1475583422950215
+Epoch: 36
+Loss: 0.10407670312137766
+Epoch: 37
+Loss: 0.17107707662084562
+Epoch: 38
+Loss: 0.19097051312300292
+Epoch: 39
+Loss: 0.19715907560153442
+train: {'score': 0}	val: {'score': 0.6913814540933185}	test: {'score': 0.730409705648369}
+
+Epoch: 40
+Loss: 0.21162086488171059
+Epoch: 41
+Loss: 0.17512673410502347
+Epoch: 42
+Loss: 0.10445821742442521
+Epoch: 43
+Loss: 0.14863968847996809
+Epoch: 44
+Loss: 0.16329644078558142
+Epoch: 45
+Loss: 0.15098818865689365
+Epoch: 46
+Loss: 0.12237010845406489
+Epoch: 47
+Loss: 0.12300328487022356
+Epoch: 48
+Loss: 0.13424918563528496
+Epoch: 49
+Loss: 0.1268787201340522
+Epoch: 50
+Loss: 0.12312042058064518
+Epoch: 51
+Loss: 0.15495124603198332
+Epoch: 52
+Loss: 0.14038230580362407
+Epoch: 53
+Loss: 0.12134090870280158
+Epoch: 54
+Loss: 0.08616292673501778
+Epoch: 55
+Loss: 0.11410462131309694
+Epoch: 56
+Loss: 0.12836908718401735
+Epoch: 57
+Loss: 0.11597228609025478
+Epoch: 58
+Loss: 0.08821138667620042
+Epoch: 59
+Loss: 0.08469835358978757
+train: {'score': 0}	val: {'score': 0.6469035621577993}	test: {'score': 0.6910302307080348}
+
+Epoch: 60
+Loss: 0.0740669345991178
+best train: {'score': 0}	val: {'score': 0.71147176231922}	test: {'score': 0.7591984884645984}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv
+label split:  11
+Shared protocol: 7d4ec339ce1e9be472c610b8748b3ffe1d8d5126de97428ffd5db37bacc9516a
+p53, a tumor suppressor protein, is activated following cellular insult, including DNA damage and other cellular stresses. The activation of p53 regulates cell fate by inducing DNA repair, cell cycle arrest, apoptosis, or cellular senescence. The activation of p53, therefore, is a good indicator of DNA damage and other cellular stresses. Is this molecule effective to this assay?
+Some weights of GraphT5TransformerForConditionalGeneration were not initialized from the model checkpoint at haitengzhao/gimlet and are newly initialized: ['encoder.adapters.3.norm.weight', 'encoder.adapters.3.up.weight', 'encoder.adapters.2.down.weight', 'encoder.adapters.2.down.bias', 'encoder.adapters.2.up.weight', 'encoder.adapters.0.up.weight', 'encoder.adapters.4.up.weight', 'encoder.adapters.5.norm.weight', 'encoder.adapters.3.up.bias', 'encoder.adapters.1.up.bias', 'encoder.adapters.5.norm.bias', 'encoder.adapters.3.norm.bias', 'encoder.adapters.5.up.weight', 'encoder.adapters.4.up.bias', 'encoder.adapters.3.down.weight', 'encoder.adapters.1.down.weight', 'encoder.adapters.0.down.bias', 'encoder.adapters.3.down.bias', 'encoder.adapters.4.norm.bias', 'encoder.adapters.1.down.bias', 'encoder.adapters.0.down.weight', 'encoder.adapters.1.up.weight', 'encoder.adapters.2.norm.bias', 'encoder.adapters.4.norm.weight', 'encoder.adapters.1.norm.weight', 'encoder.adapters.4.down.weight', 'encoder.adapters.5.up.bias', 'encoder.adapters.0.up.bias', 'encoder.adapters.5.down.bias', 'encoder.adapters.2.up.bias', 'encoder.adapters.0.norm.weight', 'encoder.adapters.1.norm.bias', 'encoder.adapters.5.down.weight', 'encoder.adapters.4.down.bias', 'encoder.adapters.2.norm.weight', 'encoder.adapters.0.norm.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Adapter tuning: bottleneck=64, adapter parameters=402816, total trainable=16838016
+Training adapters and lm_head; tied input embeddings share the head updates.
+Epoch: 1
+Loss: 0.4894539171999151
+Epoch: 2
+Loss: 0.4471314217556607
+Epoch: 3
+Loss: 0.3607872738079591
+Epoch: 4
+Loss: 0.34325097365812823
+Epoch: 5
+Loss: 0.3126273344863545
+Epoch: 6
+Loss: 0.31484273516319017
+Epoch: 7
+Loss: 0.310036683624441
+Epoch: 8
+Loss: 0.3076262988827445
+Epoch: 9
+Loss: 0.28497127985412424
+Epoch: 10
+Loss: 0.2676983790641481
+Epoch: 11
+Loss: 0.3121668652377345
+Epoch: 12
+Loss: 0.2996845990419388
+Epoch: 13
+Loss: 0.2568656209517609
+Epoch: 14
+Loss: 0.24431633983146062
+Epoch: 15
+Loss: 0.2796141146258874
+Epoch: 16
+Loss: 0.24804896929047324
+Epoch: 17
+Loss: 0.24556676738641478
+Epoch: 18
+Loss: 0.23397840153087268
+Epoch: 19
+Loss: 0.26552812924439256
+train: {'score': 0}	val: {'score': 0.5403948896631823}	test: {'score': 0.5971634863331614}
+
+Epoch: 20
+Loss: 0.2545709603212096
+Epoch: 21
+Loss: 0.195409454066645
+Epoch: 22
+Loss: 0.1826423228803006
+Epoch: 23
+Loss: 0.19873695752837442
+Epoch: 24
+Loss: 0.19637735052542252
+Epoch: 25
+Loss: 0.16313104958019473
+Epoch: 26
+Loss: 0.15682123982432214
+Epoch: 27
+Loss: 0.2615116492591121
+Epoch: 28
+Loss: 0.15303593721579423
+Epoch: 29
+Loss: 0.1449293318119916
+Epoch: 30
+Loss: 0.1601795174858787
+Epoch: 31
+Loss: 0.15088395266370339
+Epoch: 32
+Loss: 0.14720980692601932
+Epoch: 33
+Loss: 0.16783546736802568
+Epoch: 34
+Loss: 0.10386483997783878
+Epoch: 35
+Loss: 0.09933851566165686
+Epoch: 36
+Loss: 0.11991723051125353
+Epoch: 37
+Loss: 0.12248663858256557
+Epoch: 38
+Loss: 0.11898876980624416
+Epoch: 39
+Loss: 0.11239702732894909
+train: {'score': 0}	val: {'score': 0.5594192799070847}	test: {'score': 0.5982465188241362}
+
+Epoch: 40
+Loss: 0.06958935968577862
+Epoch: 41
+Loss: 0.05808175668988207
+Epoch: 42
+Loss: 0.06780830182304437
+Epoch: 43
+Loss: 0.07562080347402529
+Epoch: 44
+Loss: 0.08920669794844632
+Epoch: 45
+Loss: 0.08258013892918825
+Epoch: 46
+Loss: 0.06733963776390407
+Epoch: 47
+Loss: 0.11086477898061275
+Epoch: 48
+Loss: 0.07307732460851019
+Epoch: 49
+Loss: 0.07637310887432912
+Epoch: 50
+Loss: 0.07489810397700322
+Epoch: 51
+Loss: 0.05354635923868045
+Epoch: 52
+Loss: 0.06828648099987979
+Epoch: 53
+Loss: 0.07339789375493472
+Epoch: 54
+Loss: 0.04603653371503407
+Epoch: 55
+Loss: 0.060493616863492534
+Epoch: 56
+Loss: 0.05691489797291896
+Epoch: 57
+Loss: 0.03958317551190372
+Epoch: 58
+Loss: 0.052490125327577436
+Epoch: 59
+Loss: 0.054457056137008214
+train: {'score': 0}	val: {'score': 0.47296167247386756}	test: {'score': 0.5791387313047962}
+
+Epoch: 60
+Loss: 0.04040078022676012
+best train: {'score': 0}	val: {'score': 0.5594192799070847}	test: {'score': 0.5982465188241362}
+Outputing result to file /root/.cache/gimlet-placement-study/raw/enc6/tox21/seed6/results.csv

@@ -1,0 +1,1613 @@
+Total Trainable Model size: 39681176
+Tox21(7831)
+Data(edge_attr=[34, 2], edge_index=[2, 34], x=[16, 2], y=[1, 12])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 12])
+label split:  0
+Shared protocol: 0ea1bafdc3fc80df60b3b0501553e8a4704d3aa4302695e84d7107c2d414bf93
+Estrogen receptor alpha (ER aplha) is Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.7821616219977537
+Epoch: 2
+Loss: 0.7616860506435236
+Epoch: 3
+Loss: 0.613409706701835
+Epoch: 4
+Loss: 0.6172438686092695
+Epoch: 5
+Loss: 0.5784416422247887
+Epoch: 6
+Loss: 0.5874911112089952
+Epoch: 7
+Loss: 0.5886588046948115
+Epoch: 8
+Loss: 0.5696178923050562
+Epoch: 9
+Loss: 0.5877766186992327
+Epoch: 10
+Loss: 0.534428309649229
+Epoch: 11
+Loss: 0.527345284819603
+Epoch: 12
+Loss: 0.5304669166604677
+Epoch: 13
+Loss: 0.5233388679722945
+Epoch: 14
+Loss: 0.483975858738025
+Epoch: 15
+Loss: 0.5081933581580719
+Epoch: 16
+Loss: 0.48491578983763856
+Epoch: 17
+Loss: 0.48875417932868004
+Epoch: 18
+Loss: 0.49999227933585644
+Epoch: 19
+Loss: 0.4695184553662936
+train: {'score': 0}	val: {'score': 0.7330944917151814}	test: {'score': 0.7968980797636632}
+
+Epoch: 20
+Loss: 0.49031428309778374
+Epoch: 21
+Loss: 0.47739887299637
+Epoch: 22
+Loss: 0.4674445365866025
+Epoch: 23
+Loss: 0.45661196919778985
+Epoch: 24
+Loss: 0.4619175062204401
+Epoch: 25
+Loss: 0.4724401409427325
+Epoch: 26
+Loss: 0.47440494038164616
+Epoch: 27
+Loss: 0.45935175257424515
+Epoch: 28
+Loss: 0.4663987699896097
+Epoch: 29
+Loss: 0.440187344327569
+Epoch: 30
+Loss: 0.4305947454025348
+Epoch: 31
+Loss: 0.44107948429882526
+Epoch: 32
+Loss: 0.43400758629043895
+Epoch: 33
+Loss: 0.4291323783497016
+Epoch: 34
+Loss: 0.4158465185513099
+Epoch: 35
+Loss: 0.44547429991265136
+Epoch: 36
+Loss: 0.44310958683490753
+Epoch: 37
+Loss: 0.4346593419710795
+Epoch: 38
+Loss: 0.4420177023857832
+Epoch: 39
+Loss: 0.41450366874535877
+train: {'score': 0}	val: {'score': 0.7568293775190328}	test: {'score': 0.8077917282127032}
+
+Epoch: 40
+Loss: 0.4131527716914813
+Epoch: 41
+Loss: 0.412599110044539
+Epoch: 42
+Loss: 0.4164275142053763
+Epoch: 43
+Loss: 0.40123041967550915
+Epoch: 44
+Loss: 0.4198356370131175
+Epoch: 45
+Loss: 0.41423541121184826
+Epoch: 46
+Loss: 0.4012438415860136
+Epoch: 47
+Loss: 0.42829773761332035
+Epoch: 48
+Loss: 0.422955143575867
+Epoch: 49
+Loss: 0.40262565699716407
+Epoch: 50
+Loss: 0.4160937114308278
+Epoch: 51
+Loss: 0.3835075305153926
+Epoch: 52
+Loss: 0.38089407545824844
+Epoch: 53
+Loss: 0.408918896690011
+Epoch: 54
+Loss: 0.39829272497445345
+Epoch: 55
+Loss: 0.40229275077581406
+Epoch: 56
+Loss: 0.39024571391443413
+Epoch: 57
+Loss: 0.3820810339724024
+Epoch: 58
+Loss: 0.37421723268926144
+Epoch: 59
+Loss: 0.36659343416492146
+train: {'score': 0}	val: {'score': 0.7532467532467533}	test: {'score': 0.7840195716395864}
+
+Epoch: 60
+Loss: 0.3804672866438826
+best train: {'score': 0}	val: {'score': 0.7568293775190328}	test: {'score': 0.8077917282127032}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  1
+Shared protocol: ab5181d3cc909dfc275519240104d87b122757d6edfb04d1a1f29c1e722a6964
+Estrogen receptor alpha (ER aplha) is Nuclear hormone receptor. The steroid hormones and their receptors are involved in the regulation of eukaryotic gene expression and affect cellular proliferation and differentiation in target tissues. Ligand-dependent nuclear transactivation involves either direct homodimer binding to a palindromic estrogen response element (ERE) sequence or association with other DNA-binding transcription factors, such as AP-1/c-Jun, c-Fos, ATF-2, Sp1 and Sp3, to mediate ERE-independent signaling. Testing on the BG1 cell line, is this molecule toxic to the estrogen receptor alpha (ER-alpha) signaling pathway?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.6673966319788069
+Epoch: 2
+Loss: 0.5824592042536962
+Epoch: 3
+Loss: 0.5711712695303417
+Epoch: 4
+Loss: 0.6036276391574315
+Epoch: 5
+Loss: 0.5659707316330501
+Epoch: 6
+Loss: 0.5855487187703451
+Epoch: 7
+Loss: 0.5553401453154427
+Epoch: 8
+Loss: 0.5461831901754651
+Epoch: 9
+Loss: 0.5495813112883341
+Epoch: 10
+Loss: 0.5177802259013766
+Epoch: 11
+Loss: 0.49499228596687317
+Epoch: 12
+Loss: 0.4792560629901432
+Epoch: 13
+Loss: 0.4233844556978771
+Epoch: 14
+Loss: 0.5246779457444236
+Epoch: 15
+Loss: 0.4802412227505729
+Epoch: 16
+Loss: 0.45274226065902484
+Epoch: 17
+Loss: 0.566288177101385
+Epoch: 18
+Loss: 0.4481782072356769
+Epoch: 19
+Loss: 0.41987056462537675
+train: {'score': 0}	val: {'score': 0.6885049833887044}	test: {'score': 0.8092586943258085}
+
+Epoch: 20
+Loss: 0.40609938899676007
+Epoch: 21
+Loss: 0.4108496457338333
+Epoch: 22
+Loss: 0.41973989208539325
+Epoch: 23
+Loss: 0.3934701539221264
+Epoch: 24
+Loss: 0.410825130485353
+Epoch: 25
+Loss: 0.41087847522326876
+Epoch: 26
+Loss: 0.43418761449200766
+Epoch: 27
+Loss: 0.3809223405662037
+Epoch: 28
+Loss: 0.3823343611189297
+Epoch: 29
+Loss: 0.4018326277534167
+Epoch: 30
+Loss: 0.39840935667355853
+Epoch: 31
+Loss: 0.4107423069931212
+Epoch: 32
+Loss: 0.37572727707170306
+Epoch: 33
+Loss: 0.41074974267255693
+Epoch: 34
+Loss: 0.3478372150233814
+Epoch: 35
+Loss: 0.4000324716880208
+Epoch: 36
+Loss: 0.424806810205891
+Epoch: 37
+Loss: 0.4105322729973566
+Epoch: 38
+Loss: 0.38467864514816374
+Epoch: 39
+Loss: nan
+train: {'score': 0}	val: {'score': 0.6974086378737542}	test: {'score': 0.8008694325808421}
+
+Epoch: 40
+Loss: 0.4099397190979549
+Epoch: 41
+Loss: 0.39936097001745585
+Epoch: 42
+Loss: 0.36906149415742784
+Epoch: 43
+Loss: 0.433612727693149
+Epoch: 44
+Loss: 0.36686725949957255
+Epoch: 45
+Loss: 0.40673288490091053
+Epoch: 46
+Loss: 0.42895966129643576
+Epoch: 47
+Loss: 0.3946496436283702
+Epoch: 48
+Loss: 0.37870168614955174
+Epoch: 49
+Loss: 0.37377817432085675
+Epoch: 50
+Loss: 0.3709027557855561
+Epoch: 51
+Loss: 0.3686174902887571
+Epoch: 52
+Loss: 0.37569827550933477
+Epoch: 53
+Loss: 0.38523666099423454
+Epoch: 54
+Loss: 0.37160296205963406
+Epoch: 55
+Loss: 0.36529581532591865
+Epoch: 56
+Loss: 0.41044521473702933
+Epoch: 57
+Loss: 0.3586103848758198
+Epoch: 58
+Loss: 0.3714794349812326
+Epoch: 59
+Loss: 0.3960566439089321
+train: {'score': 0}	val: {'score': 0.6970764119601329}	test: {'score': 0.8057504575960951}
+
+Epoch: 60
+Loss: 0.36369813623882474
+best train: {'score': 0}	val: {'score': 0.6974086378737542}	test: {'score': 0.8008694325808421}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  2
+Shared protocol: b90f86bb7b9fe6448e3e05202f6ba164e987fea18509cc5e0a8c0b454df279a8
+Aromatase is a cytochrome P450 monooxygenase that catalyzes the conversion of C19 androgens, androst-4-ene-3,17-dione (androstenedione) and testosterone to the C18 estrogens, estrone and estradiol, respectively (PMID: 27702664, PMID: 2848247). Catalyzes three successive oxidations of C19 androgens: two conventional oxidations at C19 yielding 19-hydroxy and 19-oxo/19-aldehyde derivatives, followed by a third oxidative aromatization step that involves C1-beta hydrogen abstraction combined with cleavage of the C10-C19 bond to yield a phenolic A ring and formic acid (PMID: 20385561). Alternatively, the third oxidative reaction yields a 19-norsteroid and formic acid. Is this molecule toxic to Aromatase?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 1.0040605909501512
+Epoch: 2
+Loss: 0.674703643967708
+Epoch: 3
+Loss: 0.4717090411318673
+Epoch: 4
+Loss: 0.45699334724081886
+Epoch: 5
+Loss: 0.4740417268541124
+Epoch: 6
+Loss: 0.44325533674822915
+Epoch: 7
+Loss: 0.43783263034290737
+Epoch: 8
+Loss: 0.4517543882959419
+Epoch: 9
+Loss: 0.45210746427377063
+Epoch: 10
+Loss: 0.44370703481965595
+Epoch: 11
+Loss: 0.4395732432603836
+Epoch: 12
+Loss: 0.426791239115927
+Epoch: 13
+Loss: 0.437765508890152
+Epoch: 14
+Loss: 0.4354141660862499
+Epoch: 15
+Loss: 0.42777251866128707
+Epoch: 16
+Loss: 0.41567394882440567
+Epoch: 17
+Loss: 0.42276109423902297
+Epoch: 18
+Loss: 0.4521463451286157
+Epoch: 19
+Loss: 0.4406710945897632
+train: {'score': 0}	val: {'score': 0.6853720984362767}	test: {'score': 0.6206597955563065}
+
+Epoch: 20
+Loss: 0.4146183803677559
+Epoch: 21
+Loss: 0.42656586981481975
+Epoch: 22
+Loss: 0.3948438490430514
+Epoch: 23
+Loss: 0.432493163479699
+Epoch: 24
+Loss: 0.39426090609696174
+Epoch: 25
+Loss: 0.38287000854810077
+Epoch: 26
+Loss: 0.3689516981442769
+Epoch: 27
+Loss: 0.38488960017760593
+Epoch: 28
+Loss: 0.32183409358064335
+Epoch: 29
+Loss: 0.33359530402554405
+Epoch: 30
+Loss: 0.2935169061852826
+Epoch: 31
+Loss: 0.3338027960724301
+Epoch: 32
+Loss: 0.2616675207908783
+Epoch: 33
+Loss: 0.3054878022521734
+Epoch: 34
+Loss: 0.29805949495898354
+Epoch: 35
+Loss: 0.2883180251551999
+Epoch: 36
+Loss: 0.30427341618471676
+Epoch: 37
+Loss: 0.29013652975360554
+Epoch: 38
+Loss: 0.28237318868438405
+Epoch: 39
+Loss: 0.2673931128034989
+train: {'score': 0}	val: {'score': 0.763071584248503}	test: {'score': 0.7048449776125707}
+
+Epoch: 40
+Loss: 0.2816606803228044
+Epoch: 41
+Loss: 0.29353032302525306
+Epoch: 42
+Loss: 0.2773596054046518
+Epoch: 43
+Loss: 0.2626329537274109
+Epoch: 44
+Loss: 0.2569548413157463
+Epoch: 45
+Loss: 0.2711186065442032
+Epoch: 46
+Loss: 0.25737352435114896
+Epoch: 47
+Loss: 0.2535421581317981
+Epoch: 48
+Loss: 0.26836371736135334
+Epoch: 49
+Loss: 0.22901679099433953
+Epoch: 50
+Loss: 0.23876491613272163
+Epoch: 51
+Loss: 0.21828083342148197
+Epoch: 52
+Loss: 0.24321502607522738
+Epoch: 53
+Loss: 0.27713213306075585
+Epoch: 54
+Loss: 0.24216747490896118
+Epoch: 55
+Loss: 0.27162497283683884
+Epoch: 56
+Loss: 0.2137129306793213
+Epoch: 57
+Loss: 0.25691043740759295
+Epoch: 58
+Loss: 0.24444636019567648
+Epoch: 59
+Loss: 0.20492740834338796
+train: {'score': 0}	val: {'score': 0.7680653420512494}	test: {'score': 0.7181295936470389}
+
+Epoch: 60
+Loss: 0.2353256712667644
+best train: {'score': 0}	val: {'score': 0.7680653420512494}	test: {'score': 0.7181295936470389}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  3
+Shared protocol: 2d6a0346c5d1838e63512dc296c71c4f045a5c75705cf8c28eb81c6f3f96f89c
+Aryl hydrocarbon receptor is Ligand-activated transcription factor that enables cells to adapt to changing conditions by sensing compounds from the environment, diet, microbiome and cellular metabolism, and which plays important roles in development, immunity and cancer. Upon ligand binding, translocates into the nucleus, where it heterodimerizes with ARNT and induces transcription by binding to xenobiotic response elements (XRE). Regulates a variety of biological processes, including angiogenesis, hematopoiesis, drug and lipid metabolism, cell motility and immune modulation. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.3023590953399738
+Epoch: 2
+Loss: 0.2552820853268107
+Epoch: 3
+Loss: 0.24025521352887153
+Epoch: 4
+Loss: 0.21374736453096072
+Epoch: 5
+Loss: 0.22450195675094922
+Epoch: 6
+Loss: 0.22003267308076221
+Epoch: 7
+Loss: 0.23283692474166554
+Epoch: 8
+Loss: 0.2348717321952184
+Epoch: 9
+Loss: 0.19058929557601612
+Epoch: 10
+Loss: nan
+Epoch: 11
+Loss: 0.19924585248033205
+Epoch: 12
+Loss: 0.23828590388099352
+Epoch: 13
+Loss: 0.19790301620960235
+Epoch: 14
+Loss: 0.25375246902306875
+Epoch: 15
+Loss: 0.22517596011360486
+Epoch: 16
+Loss: 0.22112760717670124
+Epoch: 17
+Loss: 0.2031079630057017
+Epoch: 18
+Loss: 0.23058806955814362
+Epoch: 19
+Loss: 0.22169190620382626
+train: {'score': 0}	val: {'score': 0.5914063224251415}	test: {'score': 0.5423398870936345}
+
+Epoch: 20
+Loss: 0.23049735203385352
+Epoch: 21
+Loss: 0.22886201192935307
+Epoch: 22
+Loss: 0.2000622513393561
+Epoch: 23
+Loss: 0.2211658904949824
+Epoch: 24
+Loss: 0.21331589420636496
+Epoch: 25
+Loss: 0.2091689832508564
+Epoch: 26
+Loss: 0.2228542077044646
+Epoch: 27
+Loss: 0.18877527664105098
+Epoch: 28
+Loss: 0.21124544677635035
+Epoch: 29
+Loss: 0.21890645623207092
+Epoch: 30
+Loss: 0.22883318836490313
+Epoch: 31
+Loss: 0.21769484728574753
+Epoch: 32
+Loss: 0.22073396444320678
+Epoch: 33
+Loss: 0.19481105531255405
+Epoch: 34
+Loss: 0.2053579439719518
+Epoch: 35
+Loss: 0.2246608850856622
+Epoch: 36
+Loss: 0.1803919124106566
+Epoch: 37
+Loss: 0.19478818997740746
+Epoch: 38
+Loss: 0.19663857618967692
+Epoch: 39
+Loss: 0.21355266210933527
+train: {'score': 0}	val: {'score': 0.6667748215444517}	test: {'score': 0.6015670624878334}
+
+Epoch: 40
+Loss: 0.19903558616836867
+Epoch: 41
+Loss: 0.19529512921969097
+Epoch: 42
+Loss: 0.21205288767814637
+Epoch: 43
+Loss: 0.2142253448565801
+Epoch: 44
+Loss: 0.20100613608956336
+Epoch: 45
+Loss: 0.18400713006655375
+Epoch: 46
+Loss: 0.20593781794110935
+Epoch: 47
+Loss: 0.18545303692420323
+Epoch: 48
+Loss: 0.23277786696950595
+Epoch: 49
+Loss: 0.19866317361593247
+Epoch: 50
+Loss: 0.17780580098430315
+Epoch: 51
+Loss: 0.19469315571089585
+Epoch: 52
+Loss: 0.21488039133449396
+Epoch: 53
+Loss: 0.18595397000511488
+Epoch: 54
+Loss: 0.22923639367024104
+Epoch: 55
+Loss: 0.21626056022942067
+Epoch: 56
+Loss: 0.21099384998281798
+Epoch: 57
+Loss: 0.1911548800766468
+Epoch: 58
+Loss: 0.19761211350560187
+Epoch: 59
+Loss: 0.1964829829831918
+train: {'score': 0}	val: {'score': 0.5383331788263651}	test: {'score': 0.49150768931282846}
+
+Epoch: 60
+Loss: 0.17423044772197802
+best train: {'score': 0}	val: {'score': 0.6667748215444517}	test: {'score': 0.6015670624878334}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  4
+Shared protocol: e73c315a95e3a3ec5f07d64eae32837032105e09fdbfe4c6e926a63d2cae912d
+Androgen receptor (AR), a nuclear hormone receptor, plays a critical role in AR-dependent prostate cancer and other androgen related diseases. Endocrine disrupting chemicals (EDCs) and their interactions with steroid hormone receptors like AR may cause disruption of normal endocrine function as well as interfere with metabolic homeostasis, reproduction, developmental and behavioral functions. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.7076419293880463
+Epoch: 2
+Loss: 0.6331391553084056
+Epoch: 3
+Loss: 0.8511097192764282
+Epoch: 4
+Loss: 0.7876163919766744
+Epoch: 5
+Loss: 0.673255455493927
+Epoch: 6
+Loss: 0.6640195290247599
+Epoch: 7
+Loss: 0.6897146701812744
+Epoch: 8
+Loss: 0.6859854261080424
+Epoch: 9
+Loss: 0.6440730174382527
+Epoch: 10
+Loss: 0.5702658156553905
+Epoch: 11
+Loss: 0.6092904448509217
+Epoch: 12
+Loss: 0.589881432056427
+Epoch: 13
+Loss: 0.5918374458948771
+Epoch: 14
+Loss: 0.5844337026278178
+Epoch: 15
+Loss: 0.5985730449358623
+Epoch: 16
+Loss: 0.5984049697717031
+Epoch: 17
+Loss: 0.5980429728825887
+Epoch: 18
+Loss: 0.6132117946942647
+Epoch: 19
+Loss: 0.5621384064356486
+train: {'score': 0}	val: {'score': 0.540098648154914}	test: {'score': 0.5356662365119025}
+
+Epoch: 20
+Loss: 0.5649770855903625
+Epoch: 21
+Loss: 0.5690229018529256
+Epoch: 22
+Loss: 0.5400383671124777
+Epoch: 23
+Loss: 0.5551421880722046
+Epoch: 24
+Loss: 0.5273319562276204
+Epoch: 25
+Loss: 0.5521566967169443
+Epoch: 26
+Loss: 0.5799078027407328
+Epoch: 27
+Loss: 0.5751685619354248
+Epoch: 28
+Loss: 0.5747184733549754
+Epoch: 29
+Loss: 0.5461796184380849
+Epoch: 30
+Loss: 0.5416962087154389
+Epoch: 31
+Loss: 0.5436578293641409
+Epoch: 32
+Loss: 0.5323700586954753
+Epoch: 33
+Loss: 0.5597057431936264
+Epoch: 34
+Loss: 0.5174898703893026
+Epoch: 35
+Loss: 0.5480357487996419
+Epoch: 36
+Loss: 0.5067131598790486
+Epoch: 37
+Loss: 0.5111532072226207
+Epoch: 38
+Loss: 0.5044523199399312
+Epoch: 39
+Loss: 0.5232201457023621
+train: {'score': 0}	val: {'score': 0.5933503836317136}	test: {'score': 0.6389308366052553}
+
+Epoch: 40
+Loss: 0.5350185672442118
+Epoch: 41
+Loss: 0.5075133224328359
+Epoch: 42
+Loss: 0.5544654240210851
+Epoch: 43
+Loss: 0.4759925703207652
+Epoch: 44
+Loss: 0.5161958475907643
+Epoch: 45
+Loss: 0.522563362121582
+Epoch: 46
+Loss: 0.5064708610375722
+Epoch: 47
+Loss: 0.5155823628107706
+Epoch: 48
+Loss: 0.4750957389672597
+Epoch: 49
+Loss: 0.5156854490439097
+Epoch: 50
+Loss: 0.49971413910388945
+Epoch: 51
+Loss: 0.5133744776248932
+Epoch: 52
+Loss: 0.47051409383614856
+Epoch: 53
+Loss: 0.4767729183038076
+Epoch: 54
+Loss: 0.4848134020964305
+Epoch: 55
+Loss: 0.4641820361216863
+Epoch: 56
+Loss: 0.47772336602210996
+Epoch: 57
+Loss: 0.4689479748408
+Epoch: 58
+Loss: 0.46222871939341226
+Epoch: 59
+Loss: 0.47220254838466647
+train: {'score': 0}	val: {'score': 0.5857081963220071}	test: {'score': 0.6366793882650119}
+
+Epoch: 60
+Loss: 0.4630803445974986
+best train: {'score': 0}	val: {'score': 0.5933503836317136}	test: {'score': 0.6389308366052553}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  5
+Shared protocol: 1f3675300fcbae4ff9526ef7964386780af87b9bcd78e4b10985b006b895974e
+Androgen receptor (AR), a nuclear hormone receptor, plays a critical role in AR-dependent prostate cancer and other androgen related diseases. Endocrine disrupting chemicals (EDCs) and their interactions with steroid hormone receptors like AR may cause disruption of normal endocrine function as well as interfere with metabolic homeostasis, reproduction, developmental and behavioral functions. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.48106316924095155
+Epoch: 2
+Loss: 0.4588604301214218
+Epoch: 3
+Loss: 0.49759824573993683
+Epoch: 4
+Loss: 0.49777941182255747
+Epoch: 5
+Loss: 0.46770841677983604
+Epoch: 6
+Loss: 0.4447059780359268
+Epoch: 7
+Loss: 0.45738809804121655
+Epoch: 8
+Loss: 0.40671813835700354
+Epoch: 9
+Loss: 0.4046390528480212
+Epoch: 10
+Loss: 0.3860636159777641
+Epoch: 11
+Loss: 0.4034316380818685
+Epoch: 12
+Loss: 0.393634037176768
+Epoch: 13
+Loss: 0.3700184484322866
+Epoch: 14
+Loss: 0.3667222872376442
+Epoch: 15
+Loss: 0.3787490954001745
+Epoch: 16
+Loss: 0.3846057504415512
+Epoch: 17
+Loss: 0.39154559274514517
+Epoch: 18
+Loss: 0.3529808719952901
+Epoch: 19
+Loss: 0.3576794803142548
+train: {'score': 0}	val: {'score': 0.5782172995780591}	test: {'score': 0.5342408667870537}
+
+Epoch: 20
+Loss: 0.34804915885130566
+Epoch: 21
+Loss: 0.34520421077807745
+Epoch: 22
+Loss: 0.3244664539893468
+Epoch: 23
+Loss: 0.3703826089700063
+Epoch: 24
+Loss: 0.3430711477994919
+Epoch: 25
+Loss: 0.33245562613010404
+Epoch: 26
+Loss: 0.31260626688599585
+Epoch: 27
+Loss: 0.32335317383209866
+Epoch: 28
+Loss: 0.2872798427939415
+Epoch: 29
+Loss: 0.2780479148030281
+Epoch: 30
+Loss: 0.2911919248600801
+Epoch: 31
+Loss: 0.26782071044047673
+Epoch: 32
+Loss: 0.2825732370217641
+Epoch: 33
+Loss: 0.281714536746343
+Epoch: 34
+Loss: 0.3002100793023904
+Epoch: 35
+Loss: 0.26002162968118986
+Epoch: 36
+Loss: 0.23817406644423803
+Epoch: 37
+Loss: 0.2712796558936437
+Epoch: 38
+Loss: 0.23616303205490113
+Epoch: 39
+Loss: 0.24533762348194918
+train: {'score': 0}	val: {'score': 0.6157700421940928}	test: {'score': 0.5382692040561189}
+
+Epoch: 40
+Loss: 0.21494519921640556
+Epoch: 41
+Loss: 0.27688454687595365
+Epoch: 42
+Loss: 0.33855289916197456
+Epoch: 43
+Loss: 0.30810964554548265
+Epoch: 44
+Loss: 0.3035225329299768
+Epoch: 45
+Loss: 0.3139403499662876
+Epoch: 46
+Loss: 0.24150867958863576
+Epoch: 47
+Loss: 0.24369622990489007
+Epoch: 48
+Loss: 0.32375451425711316
+Epoch: 49
+Loss: 0.2819844295581182
+Epoch: 50
+Loss: 0.22472566862901053
+Epoch: 51
+Loss: 0.28164053757985436
+Epoch: 52
+Loss: 0.25019346326589587
+Epoch: 53
+Loss: 0.2442320709427198
+Epoch: 54
+Loss: 0.24128702307740849
+Epoch: 55
+Loss: 0.24046557645003
+Epoch: 56
+Loss: 0.24939371049404144
+Epoch: 57
+Loss: 0.23350652183095613
+Epoch: 58
+Loss: 0.20967601959904034
+Epoch: 59
+Loss: 0.2298047756155332
+train: {'score': 0}	val: {'score': 0.6017932489451475}	test: {'score': 0.5341019586053619}
+
+Epoch: 60
+Loss: 0.2091534912586212
+best train: {'score': 0}	val: {'score': 0.6157700421940928}	test: {'score': 0.5382692040561189}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  6
+Shared protocol: efbff72488fbc8c321c46ec8684c66e2492045ac626a1ca1f23f7f1079f6ca66
+The peroxisome proliferator-activated receptors (PPARs) are lipid-activated transcription factors of the nuclear receptor superfamily with three distinct subtypes namely PPAR alpha, PPAR delta (also called PPAR beta) and PPAR gamma (PPARg). All these subtypes heterodimerize with Retinoid X receptor (RXR) and these heterodimers regulate transcription of various genes. PPAR-gamma receptor (glitazone receptor) is involved in the regulation of glucose and lipid metabolism. Is this molecule toxic to the peroxisome proliferator-activated receptor gamma (PPARg) signaling pathway?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.4456906169652939
+Epoch: 2
+Loss: 0.25731267700237886
+Epoch: 3
+Loss: 0.23150415232937252
+Epoch: 4
+Loss: 0.2109826431343598
+Epoch: 5
+Loss: 0.19610306088413512
+Epoch: 6
+Loss: 0.25121801792244824
+Epoch: 7
+Loss: 0.21619420212560467
+Epoch: 8
+Loss: 0.2291384038648435
+Epoch: 9
+Loss: 0.22819835107241357
+Epoch: 10
+Loss: 0.216086406526821
+Epoch: 11
+Loss: 0.24936814725931203
+Epoch: 12
+Loss: 0.2502782841080001
+Epoch: 13
+Loss: 0.22167892195284367
+Epoch: 14
+Loss: 0.2231877494071211
+Epoch: 15
+Loss: 0.1937393925285765
+Epoch: 16
+Loss: 0.21199986790972097
+Epoch: 17
+Loss: 0.21698560006916523
+Epoch: 18
+Loss: 0.2205638119152614
+Epoch: 19
+Loss: 0.18162558334214346
+train: {'score': 0}	val: {'score': 0.38949938949938945}	test: {'score': 0.4802807486631016}
+
+Epoch: 20
+Loss: 0.19121542147227696
+Epoch: 21
+Loss: 0.18841526231595448
+Epoch: 22
+Loss: 0.21576980421585695
+Epoch: 23
+Loss: 0.19592482836118766
+Epoch: 24
+Loss: 0.2049555786486183
+Epoch: 25
+Loss: 0.2187254780105182
+Epoch: 26
+Loss: 0.21778818552515336
+Epoch: 27
+Loss: 0.21752356258886202
+Epoch: 28
+Loss: 0.186623196250626
+Epoch: 29
+Loss: 0.22287562489509583
+Epoch: 30
+Loss: 0.21432387456297874
+Epoch: 31
+Loss: 0.21415901609829494
+Epoch: 32
+Loss: 0.1983148753643036
+Epoch: 33
+Loss: 0.22794077864715032
+Epoch: 34
+Loss: 0.23908934822039946
+Epoch: 35
+Loss: 0.2230820112994739
+Epoch: 36
+Loss: 0.2168403251894883
+Epoch: 37
+Loss: 0.21221511039350713
+Epoch: 38
+Loss: 0.2365006740604128
+Epoch: 39
+Loss: 0.18791952090603964
+train: {'score': 0}	val: {'score': 0.3971306471306471}	test: {'score': 0.5037600267379679}
+
+Epoch: 40
+Loss: 0.2149331851729325
+Epoch: 41
+Loss: 0.20493627738739764
+Epoch: 42
+Loss: 0.215289083974702
+Epoch: 43
+Loss: 0.19953368471137115
+Epoch: 44
+Loss: 0.2167901282331773
+Epoch: 45
+Loss: 0.22076596718813693
+Epoch: 46
+Loss: 0.2128700353205204
+Epoch: 47
+Loss: 0.22275621869734355
+Epoch: 48
+Loss: 0.20900354640824453
+Epoch: 49
+Loss: 0.19228261443121092
+Epoch: 50
+Loss: 0.21329130498426302
+Epoch: 51
+Loss: 0.22848079965582915
+Epoch: 52
+Loss: 0.20638016983866692
+Epoch: 53
+Loss: 0.20548059525234358
+Epoch: 54
+Loss: 0.21278899828238146
+Epoch: 55
+Loss: 0.18527109787932464
+Epoch: 56
+Loss: 0.18766166349606855
+Epoch: 57
+Loss: 0.20364053414336272
+Epoch: 58
+Loss: 0.21071017959288188
+Epoch: 59
+Loss: 0.21423208128128732
+train: {'score': 0}	val: {'score': 0.3944444444444445}	test: {'score': 0.49590574866310166}
+
+Epoch: 60
+Loss: 0.18971357867121696
+best train: {'score': 0}	val: {'score': 0.3971306471306471}	test: {'score': 0.5037600267379679}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  7
+Shared protocol: b687224293d69ed4c7646d31e6fc8e41bd5285be6384ea483274e6bdcbd67bf5
+Oxidative stress has been implicated in the pathogenesis of a variety of diseases ranging from cancer to neurodegeneration. The antioxidant response element (ARE) signaling pathway plays an important role in the amelioration of oxidative stress. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.6465844466750111
+Epoch: 2
+Loss: 0.6346945869071143
+Epoch: 3
+Loss: 0.5827240284000125
+Epoch: 4
+Loss: 0.5692485017435891
+Epoch: 5
+Loss: 0.5669623123747962
+Epoch: 6
+Loss: 0.559415944984981
+Epoch: 7
+Loss: 0.5226259061268398
+Epoch: 8
+Loss: 0.5236085376569203
+Epoch: 9
+Loss: 0.5647433613027845
+Epoch: 10
+Loss: 0.5525140336581639
+Epoch: 11
+Loss: 0.570217279451234
+Epoch: 12
+Loss: 0.5687300711870193
+Epoch: 13
+Loss: 0.5447127914854458
+Epoch: 14
+Loss: 0.5470679998397827
+Epoch: 15
+Loss: 0.5218199470213482
+Epoch: 16
+Loss: 0.5261830006326947
+Epoch: 17
+Loss: 0.5270790393863406
+Epoch: 18
+Loss: 0.5448121300765446
+Epoch: 19
+Loss: 0.48902061581611633
+train: {'score': 0}	val: {'score': 0.6386292834890965}	test: {'score': 0.5697892159216401}
+
+Epoch: 20
+Loss: 0.5240051214184079
+Epoch: 21
+Loss: 0.5171494122062411
+Epoch: 22
+Loss: 0.5205524776663099
+Epoch: 23
+Loss: 0.5362915471196175
+Epoch: 24
+Loss: 0.5359268507787159
+Epoch: 25
+Loss: 0.5315949874264854
+Epoch: 26
+Loss: 0.5353445602314812
+Epoch: 27
+Loss: 0.5257960430213383
+Epoch: 28
+Loss: 0.5351559370756149
+Epoch: 29
+Loss: 0.5370484313794545
+Epoch: 30
+Loss: 0.5196156480482647
+Epoch: 31
+Loss: 0.5196617713996342
+Epoch: 32
+Loss: 0.552937602358205
+Epoch: 33
+Loss: 0.566476645214217
+Epoch: 34
+Loss: 0.5133377271039146
+Epoch: 35
+Loss: 0.516104736498424
+Epoch: 36
+Loss: 0.542778662272862
+Epoch: 37
+Loss: 0.5410131365060806
+Epoch: 38
+Loss: 0.5485726105315345
+Epoch: 39
+Loss: 0.5330530745642525
+train: {'score': 0}	val: {'score': 0.6577881619937694}	test: {'score': 0.5619868440005762}
+
+Epoch: 40
+Loss: 0.5317245594092778
+Epoch: 41
+Loss: 0.5093549968940871
+Epoch: 42
+Loss: 0.5146152696439198
+Epoch: 43
+Loss: 0.5213246239083154
+Epoch: 44
+Loss: 0.507845516715731
+Epoch: 45
+Loss: 0.5398878423230988
+Epoch: 46
+Loss: 0.5254041031002998
+Epoch: 47
+Loss: 0.5188887970788139
+Epoch: 48
+Loss: 0.5070539680974824
+Epoch: 49
+Loss: 0.5177006551197597
+Epoch: 50
+Loss: 0.4883965530565807
+Epoch: 51
+Loss: 0.518432325550488
+Epoch: 52
+Loss: 0.5051248265164239
+Epoch: 53
+Loss: 0.5278440841606685
+Epoch: 54
+Loss: 0.5209820547274181
+Epoch: 55
+Loss: 0.5494286247662136
+Epoch: 56
+Loss: 0.5036021577460426
+Epoch: 57
+Loss: 0.5023483442408698
+Epoch: 58
+Loss: 0.5177952892013958
+Epoch: 59
+Loss: 0.5415322216493743
+train: {'score': 0}	val: {'score': 0.6528037383177571}	test: {'score': 0.5504393335574014}
+
+Epoch: 60
+Loss: 0.5040220490523747
+best train: {'score': 0}	val: {'score': 0.6577881619937694}	test: {'score': 0.5619868440005762}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  8
+Shared protocol: e9f49cdc075625e14fa6e8ead62f9c750d8b3f56ec3a17326d24d85c4d26ab08
+There are three heat shock transcription factors (HSFs) (HSF-1, -2, and -4) mediating transcriptional regulation of the human heat shock response/ unfolded protein response (HSR/UPR). Is this molecule activators of the heat shock response signaling pathway?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.8778390712462939
+Epoch: 2
+Loss: 0.3520425887635121
+Epoch: 3
+Loss: 0.3417767355075249
+Epoch: 4
+Loss: 0.3509124970206848
+Epoch: 5
+Loss: 0.3347900418134836
+Epoch: 6
+Loss: 0.33612528844521594
+Epoch: 7
+Loss: 0.3162349537014961
+Epoch: 8
+Loss: 0.31146144695006883
+Epoch: 9
+Loss: 0.337446157175761
+Epoch: 10
+Loss: 0.3083950261083933
+Epoch: 11
+Loss: 0.327242200764326
+Epoch: 12
+Loss: 0.351904958486557
+Epoch: 13
+Loss: 0.34238086411586177
+Epoch: 14
+Loss: 0.3198914287182001
+Epoch: 15
+Loss: 0.3073116271541669
+Epoch: 16
+Loss: 0.296539490039532
+Epoch: 17
+Loss: 0.32204898962607753
+Epoch: 18
+Loss: 0.33018024323078304
+Epoch: 19
+Loss: 0.30092258063646465
+train: {'score': 0}	val: {'score': 0.5517636937195296}	test: {'score': 0.5401722925457102}
+
+Epoch: 20
+Loss: 0.34264228263726604
+Epoch: 21
+Loss: 0.32037723981417143
+Epoch: 22
+Loss: 0.3057585736879936
+Epoch: 23
+Loss: 0.29788226175766724
+Epoch: 24
+Loss: 0.3241776113326733
+Epoch: 25
+Loss: 0.33389649712122405
+Epoch: 26
+Loss: 0.31340001351558244
+Epoch: 27
+Loss: 0.3206569202817403
+Epoch: 28
+Loss: 0.32573464111639905
+Epoch: 29
+Loss: 0.30944204101195705
+Epoch: 30
+Loss: 0.31447133823082996
+Epoch: 31
+Loss: 0.3051059509699161
+Epoch: 32
+Loss: 0.33211615280463147
+Epoch: 33
+Loss: 0.3142378404736519
+Epoch: 34
+Loss: 0.3154214167824158
+Epoch: 35
+Loss: 0.32144031215172547
+Epoch: 36
+Loss: 0.3121387671965819
+Epoch: 37
+Loss: 0.3094301286798257
+Epoch: 38
+Loss: 0.31607624945732266
+Epoch: 39
+Loss: 0.32806584812127626
+train: {'score': 0}	val: {'score': 0.6032884045502342}	test: {'score': 0.604254571026723}
+
+Epoch: 40
+Loss: 0.33097516802641064
+Epoch: 41
+Loss: 0.3220542852695172
+Epoch: 42
+Loss: 0.323713885476956
+Epoch: 43
+Loss: 0.3342239736364438
+Epoch: 44
+Loss: 0.3123667429272945
+Epoch: 45
+Loss: 0.3409232428440681
+Epoch: 46
+Loss: 0.300223664022409
+Epoch: 47
+Loss: 0.3299825598414128
+Epoch: 48
+Loss: 0.30490787613850373
+Epoch: 49
+Loss: 0.29821179463313174
+Epoch: 50
+Loss: 0.29823669218100035
+Epoch: 51
+Loss: 0.2700014590070798
+Epoch: 52
+Loss: 0.28073502561220753
+Epoch: 53
+Loss: 0.2902789219067647
+Epoch: 54
+Loss: 0.267448019522887
+Epoch: 55
+Loss: 0.27614011615514755
+Epoch: 56
+Loss: 0.24940446477669936
+Epoch: 57
+Loss: 0.2575575692149309
+Epoch: 58
+Loss: 0.23860541788431314
+Epoch: 59
+Loss: 0.2463495977796041
+train: {'score': 0}	val: {'score': 0.6084026383710927}	test: {'score': 0.6486902250351618}
+
+Epoch: 60
+Loss: 0.2527833500733742
+best train: {'score': 0}	val: {'score': 0.6084026383710927}	test: {'score': 0.6486902250351618}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  9
+Shared protocol: ca1ef398203ab82033f4ba02e21e52ab0666876be65f7e961679bb6a8d9b0297
+Enhanced Level of Genome Instability Gene 1 (ELG1; human ATAD5) protein levels increase in response to various types of DNA damage. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.4302613694559444
+Epoch: 2
+Loss: 0.3315383503213525
+Epoch: 3
+Loss: 0.25933418422937393
+Epoch: 4
+Loss: 0.2911482189189304
+Epoch: 5
+Loss: 0.2589682665738193
+Epoch: 6
+Loss: 0.2560265443541787
+Epoch: 7
+Loss: 0.2916502613912929
+Epoch: 8
+Loss: 0.29787291518666525
+Epoch: 9
+Loss: 0.25698974389921536
+Epoch: 10
+Loss: 0.2698309614577077
+Epoch: 11
+Loss: 0.2809560231187127
+Epoch: 12
+Loss: 0.24082962559028107
+Epoch: 13
+Loss: 0.28148947419090703
+Epoch: 14
+Loss: 0.30678909678350796
+Epoch: 15
+Loss: 0.2643366374752738
+Epoch: 16
+Loss: 0.26002810590646486
+Epoch: 17
+Loss: 0.2635735730555924
+Epoch: 18
+Loss: 0.27344016053459863
+Epoch: 19
+Loss: 0.25130490958690643
+train: {'score': 0}	val: {'score': 0.4976835664335665}	test: {'score': 0.5537845280814487}
+
+Epoch: 20
+Loss: 0.24063948541879654
+Epoch: 21
+Loss: 0.25675315680828964
+Epoch: 22
+Loss: 0.25828107581897214
+Epoch: 23
+Loss: 0.2644557146863504
+Epoch: 24
+Loss: 0.28606250272555783
+Epoch: 25
+Loss: 0.2718527005477385
+Epoch: 26
+Loss: 0.23972490971738641
+Epoch: 27
+Loss: 0.24597194248979742
+Epoch: 28
+Loss: 0.2698454199866815
+Epoch: 29
+Loss: 0.28711550479585474
+Epoch: 30
+Loss: 0.24805409359661015
+Epoch: 31
+Loss: 0.24193641170859337
+Epoch: 32
+Loss: 0.2746599377556281
+Epoch: 33
+Loss: 0.2387217256155881
+Epoch: 34
+Loss: 0.2636625251986764
+Epoch: 35
+Loss: 0.25610036335208197
+Epoch: 36
+Loss: 0.24123406173153358
+Epoch: 37
+Loss: 0.2645567845214497
+Epoch: 38
+Loss: 0.263100689785047
+Epoch: 39
+Loss: 0.29066338085315446
+train: {'score': 0}	val: {'score': 0.4720716783216783}	test: {'score': 0.5742718851706584}
+
+Epoch: 40
+Loss: 0.25004548545588146
+Epoch: 41
+Loss: 0.25927227261391556
+Epoch: 42
+Loss: 0.25159343806180084
+Epoch: 43
+Loss: 0.26291549476710235
+Epoch: 44
+Loss: 0.26878187466751446
+Epoch: 45
+Loss: 0.24271110716191205
+Epoch: 46
+Loss: 0.23031712458892303
+Epoch: 47
+Loss: 0.22983887723901056
+Epoch: 48
+Loss: 0.27567214044657623
+Epoch: 49
+Loss: 0.272345206276937
+Epoch: 50
+Loss: 0.2637811905958436
+Epoch: 51
+Loss: 0.25923838771202345
+Epoch: 52
+Loss: 0.24646597660400651
+Epoch: 53
+Loss: 0.2673876427791335
+Epoch: 54
+Loss: 0.24560282040726056
+Epoch: 55
+Loss: 0.21708153255961157
+Epoch: 56
+Loss: 0.22674919597127222
+Epoch: 57
+Loss: 0.19727454334497452
+Epoch: 58
+Loss: 0.20638333735140887
+Epoch: 59
+Loss: 0.20400040833787483
+train: {'score': 0}	val: {'score': 0.5367132867132867}	test: {'score': 0.630726863055996}
+
+Epoch: 60
+Loss: 0.21141203594478694
+best train: {'score': 0}	val: {'score': 0.5367132867132867}	test: {'score': 0.630726863055996}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  10
+Shared protocol: 09d9430061399f60b9199899bf9ced9c0ba7505e1ecaaeeee4cda7fe3aa0b74a
+Mitochondrial membrane potential (MMP), one of the parameters for mitochondrial function, is generated by mitochondrial electron transport chain that creates an electrochemical gradient by a series of redox reactions. This gradient drives the synthesis of ATP, a crucial molecule for various cellular processes. Measuring MMP in living cells is commonly used to assess the effect of chemicals on mitochondrial function; decreases in MMP can be detected using lipophilic cationic fluorescent dyes. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.5732043629342859
+Epoch: 2
+Loss: 0.6574470197612589
+Epoch: 3
+Loss: 0.46633814681660046
+Epoch: 4
+Loss: 0.4755040447820317
+Epoch: 5
+Loss: 0.48886502195488324
+Epoch: 6
+Loss: 0.46558463167060504
+Epoch: 7
+Loss: 0.4605181779373776
+Epoch: 8
+Loss: 0.43888455493883655
+Epoch: 9
+Loss: 0.48115646703676745
+Epoch: 10
+Loss: 0.41911597549915314
+Epoch: 11
+Loss: 0.5132160417058251
+Epoch: 12
+Loss: 0.44668650898066437
+Epoch: 13
+Loss: 0.44585239616307343
+Epoch: 14
+Loss: 0.4290907247499986
+Epoch: 15
+Loss: 0.5075812854550101
+Epoch: 16
+Loss: 0.4178417975252325
+Epoch: 17
+Loss: 0.4398094415664673
+Epoch: 18
+Loss: 0.4069663489406759
+Epoch: 19
+Loss: 0.4024330878799612
+train: {'score': 0}	val: {'score': 0.6217961302707065}	test: {'score': 0.591711416070008}
+
+Epoch: 20
+Loss: 0.39687833054499194
+Epoch: 21
+Loss: 0.453880484808575
+Epoch: 22
+Loss: 0.4241642579436302
+Epoch: 23
+Loss: 0.42720957506786694
+Epoch: 24
+Loss: 0.45308368585326453
+Epoch: 25
+Loss: 0.42622446336529474
+Epoch: 26
+Loss: 0.3945794633843682
+Epoch: 27
+Loss: 0.40797214887358924
+Epoch: 28
+Loss: 0.3960730352184989
+Epoch: 29
+Loss: 0.42950794100761414
+Epoch: 30
+Loss: 0.42483794689178467
+Epoch: 31
+Loss: 0.4672621258280494
+Epoch: 32
+Loss: 0.41809134862639685
+Epoch: 33
+Loss: 0.38440459966659546
+Epoch: 34
+Loss: 0.3991182202642614
+Epoch: 35
+Loss: 0.4080920558084141
+Epoch: 36
+Loss: 0.4155215742913159
+Epoch: 37
+Loss: 0.4104952324520458
+Epoch: 38
+Loss: 0.4036437875845216
+Epoch: 39
+Loss: 0.4221872321584008
+train: {'score': 0}	val: {'score': 0.6387234692319439}	test: {'score': 0.6487171837708832}
+
+Epoch: 40
+Loss: 0.3778556084091013
+Epoch: 41
+Loss: 0.36406786333430896
+Epoch: 42
+Loss: 0.4120842841538516
+Epoch: 43
+Loss: 0.40555623038248584
+Epoch: 44
+Loss: 0.3890156000852585
+Epoch: 45
+Loss: 0.4263431294397874
+Epoch: 46
+Loss: 0.4032630663026463
+Epoch: 47
+Loss: 0.4329314556988803
+Epoch: 48
+Loss: 0.4181379811330275
+Epoch: 49
+Loss: 0.38659257238561456
+Epoch: 50
+Loss: 0.3910373408686031
+Epoch: 51
+Loss: 0.3586897622285919
+Epoch: 52
+Loss: 0.398381001570008
+Epoch: 53
+Loss: 0.3967085365544666
+Epoch: 54
+Loss: 0.3967605456709862
+Epoch: 55
+Loss: 0.40145571665330365
+Epoch: 56
+Loss: 0.3763496659018777
+Epoch: 57
+Loss: 0.3905333077365702
+Epoch: 58
+Loss: 0.3728510480035435
+Epoch: 59
+Loss: 0.3569340407848358
+train: {'score': 0}	val: {'score': 0.651244464803787}	test: {'score': 0.6939638027048528}
+
+Epoch: 60
+Loss: 0.4179500402374701
+best train: {'score': 0}	val: {'score': 0.651244464803787}	test: {'score': 0.6939638027048528}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv
+label split:  11
+Shared protocol: 7d4ec339ce1e9be472c610b8748b3ffe1d8d5126de97428ffd5db37bacc9516a
+p53, a tumor suppressor protein, is activated following cellular insult, including DNA damage and other cellular stresses. The activation of p53 regulates cell fate by inducing DNA repair, cell cycle arrest, apoptosis, or cellular senescence. The activation of p53, therefore, is a good indicator of DNA damage and other cellular stresses. Is this molecule effective to this assay?
+Encoder adapters: layers=6, width=64, parameters=402816
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=0, graph_expert_lr=0.0001
+Trainable parameters: 17890688
+Epoch: 1
+Loss: 0.4364007582718676
+Epoch: 2
+Loss: 0.354738556525924
+Epoch: 3
+Loss: 0.35495160249146546
+Epoch: 4
+Loss: 0.41738804565234616
+Epoch: 5
+Loss: 0.36765514788302506
+Epoch: 6
+Loss: 0.357825866477056
+Epoch: 7
+Loss: 0.34106809578158637
+Epoch: 8
+Loss: 0.356935631822456
+Epoch: 9
+Loss: 0.34699142453345383
+Epoch: 10
+Loss: 0.3468204858628186
+Epoch: 11
+Loss: 0.3756060952490026
+Epoch: 12
+Loss: 0.335734061896801
+Epoch: 13
+Loss: 0.34916758605025033
+Epoch: 14
+Loss: 0.34645331650972366
+Epoch: 15
+Loss: 0.31799327582120895
+Epoch: 16
+Loss: 0.3624971129677512
+Epoch: 17
+Loss: 0.3310734663497318
+Epoch: 18
+Loss: 0.39220100234855304
+Epoch: 19
+Loss: 0.36192626506090164
+train: {'score': 0}	val: {'score': 0.5877584204413473}	test: {'score': 0.5694172253739042}
+
+Epoch: 20
+Loss: 0.3397976187142459
+Epoch: 21
+Loss: 0.34546695920554077
+Epoch: 22
+Loss: 0.35109576650641183
+Epoch: 23
+Loss: 0.32876232943751593
+Epoch: 24
+Loss: 0.3197587803006172
+Epoch: 25
+Loss: 0.3450877998362888
+Epoch: 26
+Loss: 0.32520259713584726
+Epoch: 27
+Loss: 0.36140370301224967
+Epoch: 28
+Loss: 0.3392523007298058
+Epoch: 29
+Loss: 0.32350522008809174
+Epoch: 30
+Loss: 0.3558153361082077
+Epoch: 31
+Loss: 0.35012598606673156
+Epoch: 32
+Loss: 0.3668914315375415
+Epoch: 33
+Loss: 0.3235979554328052
+Epoch: 34
+Loss: 0.33695703744888306
+Epoch: 35
+Loss: 0.39624950154261157
+Epoch: 36
+Loss: 0.3122565251859752
+Epoch: 37
+Loss: 0.3680530061775988
+Epoch: 38
+Loss: 0.36923295056278055
+Epoch: 39
+Loss: 0.3529298657720739
+train: {'score': 0}	val: {'score': 0.5951219512195122}	test: {'score': 0.5727178958225889}
+
+Epoch: 40
+Loss: 0.34937606955116446
+Epoch: 41
+Loss: 0.3393673991615122
+Epoch: 42
+Loss: 0.3609405593438582
+Epoch: 43
+Loss: 0.32879759709943424
+Epoch: 44
+Loss: 0.32046285813505
+Epoch: 45
+Loss: 0.3571632450277155
+Epoch: 46
+Loss: 0.31362384557724
+Epoch: 47
+Loss: 0.32238775153051724
+Epoch: 48
+Loss: 0.3614888516339389
+Epoch: 49
+Loss: 0.33776516196402634
+Epoch: 50
+Loss: 0.31112815033305774
+Epoch: 51
+Loss: 0.3558374914256009
+Epoch: 52
+Loss: 0.33220217580145056
+Epoch: 53
+Loss: 0.3459287279031493
+Epoch: 54
+Loss: 0.31822942061857745
+Epoch: 55
+Loss: 0.3322664336724715
+Epoch: 56
+Loss: 0.3599294261498885
+Epoch: 57
+Loss: 0.33437053994698956
+Epoch: 58
+Loss: 0.3161932053891095
+Epoch: 59
+Loss: 0.3260010833090002
+train: {'score': 0}	val: {'score': 0.5589082462253194}	test: {'score': 0.5759154203197524}
+
+Epoch: 60
+Loss: 0.3453358601440083
+best train: {'score': 0}	val: {'score': 0.5951219512195122}	test: {'score': 0.5727178958225889}
+Outputing result to file /root/.cache/gift-sequential-ablation/raw/no_ot_gem_relax/tox21/seed6/result.csv

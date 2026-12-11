@@ -1,0 +1,2 @@
+Verified tox21 runseed 5 scaffold / original evaluation / 60 epochs
+{"use_ot_alignment": true, "alignment_mode": "sinkhorn", "epsilon": 0.1, "n_iters": 100, "use_graph_expert": true, "expert_layers": 6, "graph_expert_lr": 0.0001, "use_progressive_mask": true, "maskt2g": true, "masked_layers_1_based": [1, 2, 3, 4], "mask_ratio_first_epoch": 1.0, "mask_ratio_last_epoch": 1.0, "use_projector": true, "projector_blocks": 2, "projector_act": "relu", "projector_dropout": 0.5, "alignment_mix_logits_present": false}
