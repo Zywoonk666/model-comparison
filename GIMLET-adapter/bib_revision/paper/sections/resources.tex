@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{Model size and computational cost at the main budget.}\label{tab:resources}
+\begin{tabular}{lrrrrrrr}\toprule
+Arm & Total (M) & Trainable (M) & Active tensors (M) & Nonzero (M) & Fit (s) & Peak (GiB) & Forward (ms) \\
+\midrule
+A & 63.40 & 16.44 & 16.44 & 16.44 & 16.595 & 1.656 & 8.251 \\
+B & 63.80 & 16.84 & 16.63 & 16.63 & 16.244 & 1.739 & 8.986 \\
+C & 63.80 & 16.84 & 16.63 & 16.63 & 16.163 & 1.739 & 8.895 \\
+D & 81.11 & 34.14 & 31.58 & 23.84 & 18.981 & 2.336 & 10.112 \\
+E & 81.11 & 34.14 & 31.58 & 23.90 & 18.940 & 2.336 & 10.229 \\
+F & 63.80 & 34.14 & 33.94 & 27.59 & 17.930 & 2.203 & 8.847 \\
+G & 63.50 & 16.53 & 16.48 & 16.48 & 17.654 & 1.702 & 8.894 \\
+H & -- & -- & -- & -- & 0.263 & -- & 24.580 \\
+\bottomrule\end{tabular}\par
+\tabnotes{First-backward measurements use the same audit batch. Active tensors count all elements in a tensor with any nonzero gradient; Nonzero counts individual elements. Fit is median training plus validation time for neural models and training time for the forest. Peak is maximum allocated CUDA memory across main-budget fits. Forward uses 16 preprocessed BBBP validation graphs, 10 warmups and 50 repetitions. Neural timings use one idle RTX 4090. H uses two CPU jobs.}
+\end{table*}

@@ -1,0 +1,16 @@
+a,b,molecules,scaffolds
+freesolv,esol,340,44
+freesolv,bbbp,38,26
+freesolv,bace,0,5
+freesolv,hiv,6,57
+freesolv,tox21,357,58
+esol,bbbp,93,80
+esol,bace,0,7
+esol,hiv,42,159
+esol,tox21,602,205
+bbbp,bace,0,7
+bbbp,hiv,141,320
+bbbp,tox21,653,523
+bace,hiv,0,14
+bace,tox21,0,12
+hiv,tox21,393,800

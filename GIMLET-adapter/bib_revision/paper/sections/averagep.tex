@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\small
+\caption{Average precision by assay and positive prevalence.}\label{tab:averagep}
+\begin{tabular}{lrrrr}\toprule
+Task & Positive (\%) & Adapter & GIFT & Random forest \\
+\midrule
+HIV & 3.5 & 0.101 $\pm$ 0.025 & 0.092 $\pm$ 0.025 & 0.210 $\pm$ 0.040 \\
+NR-AR & 6.1 & 0.348 $\pm$ 0.203 & 0.334 $\pm$ 0.205 & 0.450 $\pm$ 0.228 \\
+NR-AR-LBD & 4.8 & 0.338 $\pm$ 0.235 & 0.349 $\pm$ 0.254 & 0.503 $\pm$ 0.244 \\
+NR-AhR & 15.4 & 0.381 $\pm$ 0.083 & 0.370 $\pm$ 0.081 & 0.407 $\pm$ 0.056 \\
+NR-Aromatase & 8.9 & 0.211 $\pm$ 0.096 & 0.218 $\pm$ 0.078 & 0.272 $\pm$ 0.091 \\
+NR-ER & 16.2 & 0.307 $\pm$ 0.066 & 0.324 $\pm$ 0.057 & 0.349 $\pm$ 0.087 \\
+NR-ER-LBD & 6.2 & 0.227 $\pm$ 0.088 & 0.221 $\pm$ 0.094 & 0.395 $\pm$ 0.095 \\
+NR-PPAR-gamma & 3.8 & 0.146 $\pm$ 0.050 & 0.161 $\pm$ 0.061 & 0.168 $\pm$ 0.059 \\
+SR-ARE & 22.0 & 0.328 $\pm$ 0.030 & 0.339 $\pm$ 0.037 & 0.310 $\pm$ 0.034 \\
+SR-ATAD5 & 5.1 & 0.121 $\pm$ 0.029 & 0.125 $\pm$ 0.035 & 0.148 $\pm$ 0.033 \\
+SR-HSE & 6.9 & 0.167 $\pm$ 0.038 & 0.167 $\pm$ 0.035 & 0.144 $\pm$ 0.058 \\
+SR-MMP & 20.7 & 0.482 $\pm$ 0.074 & 0.482 $\pm$ 0.074 & 0.445 $\pm$ 0.043 \\
+SR-p53 & 8.8 & 0.175 $\pm$ 0.053 & 0.176 $\pm$ 0.051 & 0.183 $\pm$ 0.047 \\
+Tox21 & 10.4 & 0.269 $\pm$ 0.036 & 0.272 $\pm$ 0.039 & 0.315 $\pm$ 0.037 \\
+\bottomrule\end{tabular}\par
+\tabnotes{Values give mean and sample SD across 15 fits. Tox21 gives equal weight to each of its 12 assays. The unbalanced test partitions are shared by paired methods.}
+\end{table*}

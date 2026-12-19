@@ -1,0 +1,19 @@
+variant,dataset,metric,mean,sample_sd,seeds
+Adapter,BACE,ROC-AUC,0.759,0.059,5
+Adapter,HIV,ROC-AUC,0.699,0.026,5
+Adapter,BBBP,ROC-AUC,0.700,0.012,5
+Adapter,Tox21,ROC-AUC,0.657,0.017,5
+Adapter,ESOL,Residual SD,1.039,0.096,5
+Adapter,FreeSolv,Residual SD,2.445,0.097,5
+Adapter + Mask,BACE,ROC-AUC,0.747,0.063,5
+Adapter + Mask,HIV,ROC-AUC,0.700,0.030,5
+Adapter + Mask,BBBP,ROC-AUC,0.696,0.007,5
+Adapter + Mask,Tox21,ROC-AUC,0.655,0.014,5
+Adapter + Mask,ESOL,Residual SD,1.008,0.094,5
+Adapter + Mask,FreeSolv,Residual SD,2.427,0.127,5
+GIFT,BACE,ROC-AUC,0.752,0.078,5
+GIFT,HIV,ROC-AUC,0.694,0.030,5
+GIFT,BBBP,ROC-AUC,0.704,0.021,5
+GIFT,Tox21,ROC-AUC,0.665,0.012,5
+GIFT,ESOL,Residual SD,1.013,0.052,5
+GIFT,FreeSolv,Residual SD,2.230,0.083,5

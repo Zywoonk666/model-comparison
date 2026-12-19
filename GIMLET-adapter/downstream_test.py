@@ -1,3 +1,11 @@
+# Opt in to the revision protocol; the original CLI remains usable for archival replay.
+import sys
+if __name__ == '__main__' and '--bib-study' in sys.argv:
+    from bib_revision.run import main as run_revision
+    sys.argv.remove('--bib-study')
+    run_revision()
+    raise SystemExit(0)
+
 from os.path import join
 import numpy as np
 import pandas as pd
@@ -9,7 +17,6 @@ from sklearn.metrics import (r2_score,
 from dataloaders.splitters import random_scaffold_split, random_split, scaffold_split
 from torch.utils.data import DataLoader
 
-import plotly.graph_objects as go
 import argparse
 
 import commentjson
@@ -27,7 +34,6 @@ from transformers import (
 from tqdm import tqdm
 import os
 import re
-from datasets import load_dataset
 
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
 
@@ -91,6 +97,10 @@ parser.add_argument('--few_shot_fashion',type=str,default='finetune',choices=['f
 parser.add_argument('--few_shot_prompt_fashion',type=str,default='traversal',choices=['traversal', 'max','max_abs'])
 parser.add_argument('--adapter_dim', type=int, default=64,
                     help='Bottleneck width for few_shot_fashion=adapter')
+
+parser.add_argument('--use_ot_alignment', action='store_true')
+parser.add_argument('--use_graph_expert', action='store_true')
+parser.add_argument('--use_progressive_mask', action='store_true')
 
 #about saving strategies
 parser.add_argument('--output_model_dir', type=str, default='')
@@ -208,8 +218,27 @@ def downstream_task_by_transform(model,train_loader,val_loader,test_loader,promp
     elif args.few_shot_fashion == 'adapter':
         trainable_params = configure_adapter_training(model)
         model_param_group = [{'params': trainable_params}]
+        if model.encoder.use_graph_expert:
+            graph_params = [p for block in model.encoder.block
+                            for module in (block.attention.q_graph, block.attention.k_graph,
+                                           block.attention.v_graph, block.ffn.graph_ffn)
+                            for p in module.parameters()]
+            for p in graph_params:
+                p.requires_grad_(True)
+            model_param_group.append({'params': graph_params, 'lr': args.lr * 0.01})
+        if args.comparison_protocol_dir:
+            import hashlib
+            initial = hashlib.sha256()
+            named_initial = hashlib.sha256()  # Same digest as the archived native controls.
+            for name, p in model.encoder.adapters.named_parameters():
+                value = p.detach().cpu().numpy().tobytes()
+                initial.update(value)
+                named_initial.update(name.encode())
+                named_initial.update(value)
+            print('Initial adapter SHA256:', initial.hexdigest())
+            print('Named adapter SHA256:', named_initial.hexdigest())
         adapter_count = sum(param.numel() for param in model.encoder.adapters.parameters())
-        trainable_count = sum(param.numel() for param in trainable_params)
+        trainable_count = sum(p.numel() for group in model_param_group for p in group['params'])
         print('Adapter tuning: bottleneck={}, adapter parameters={}, total trainable={}'.format(
             args.adapter_dim, adapter_count, trainable_count))
         print('Training adapters and lm_head; tied input embeddings share the head updates.')
@@ -516,6 +545,7 @@ if __name__ == '__main__':
 
     else:
         # Loading Huggingface Dataset
+        from datasets import load_dataset
         dataset = load_dataset("haitengzhao/molecule_property_instruction",
                                # download_mode = "force_redownload"
                                )[args.dataset]

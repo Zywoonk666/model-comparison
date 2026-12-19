@@ -1,0 +1,29 @@
+\subsection{Historical evidence}
+The supplied archive contains 255 endpoint fits and three candidate validation--test score pairs per fit. Reapplying the original validation criterion yielded all 90 dataset-level scores. Across a fixed scaffold partition, the four-dataset mean ROC-AUC was 0.703693 for the simple adapter, 0.699745 with late opening alone and 0.703554 for the late-opening graph expert. Fifteen of the 60 displayed paired differences differ by 0.0001 from subtraction of the rounded scores. The full-precision differences agree. Under the late mask, the graph expert reduced the sample SD of FreeSolv residuals by 0.197192 on average. The archive lacks the corresponding prediction-level biases. Its published dispersion therefore does not determine the RMSE. The historical Tox21 logs also contain 378 nonfinite values in 10,800 epoch-loss records. Supplementary Tables~\ref{tab:seeds} and~\ref{tab:assays} preserve the historical results with their original mapping.
+
+\subsection{Path, parameter and decoding checks}
+On a real FreeSolv batch, the final text representations and vocabulary logits were identical when comparing an opening at layer 6 with no opening. They were also identical when comparing an opening at layer 5 alone with an opening at both layers 5 and 6. The test covered all seven neural model variants with fixed weights and dropout disabled. The last-layer graph query projection and graph feed-forward weights received zero task gradient in the expert blocks. The graph key and value weights received nonzero gradients. A graph-specific matrix can thus be nominally trainable yet lack a path to the loss for this decoder.
+
+Both E and F had 34,139,520 nominally trainable parameters, compared with 16,838,016 for B and C. On the audited first backward pass, parameter tensors containing at least one nonzero gradient comprised 31,577,088 elements for E and 33,936,384 for F. These counts describe a particular batch and initialization. For both FreeSolv and ESOL, removing the target or substituting a much longer target tensor gave the same generated strings under the revised interface. A constructed uniform overprediction of five units yielded RMSE and MAE of five and a residual SD of zero.
+
+\input{sections/pretraining}
+
+
+\subsection{Matched-budget test predictions}
+The 16 full-length pilot fits yielded 960 finite epoch losses. All candidate validation predictions were independently rescored before the main comparison. Tables~\ref{tab:classification} and~\ref{tab:regression} report all eight configurations on the same 128 support labels per task. In the primary E versus B comparison the four-dataset classification ROC-AUC changed by +0.0007 [-0.0074, +0.0081]. The changes in negative RMSE were +0.0659 [-0.0947, +0.2610] on FreeSolv and +0.5439 [-0.0265, +2.1163] on ESOL. The respective raw RMSE differences are -0.0659 kcal/mol and -0.5439 log solubility units. The sign convention in Table~\ref{tab:ablation} makes an improvement positive for all endpoints.
+\input{sections/classification}
+\input{sections/regression}
+\input{sections/ablation}
+
+\subsection{Depth and label budget}
+Figure~\ref{fig:layers} compares each first opening with the corresponding closed encoder before any selection. Selection by mean validation score across the five seeds within each split chose the following depths (number of task, split and expert conditions) 1 (20), 2 (19), 3 (11), 4 (15), 5 (12), 7 (25). Each of these 102 choices has its own held-out test evaluation. The individual selections and their independent test scores appear in the supplementary data. Figure~\ref{fig:budgets} uses the same nested molecular supports at every point of a curve.
+\begin{figure*}[t]\centering\includegraphics[width=.9\textwidth]{figures/layers.pdf}
+\caption{Held-out test differences from the always-closed schedule within each expert condition. Cell labels are ROC-AUC or negative RMSE differences in native units. Blue indicates an improvement and red a deterioration; color intensity is scaled within a row for legibility. The layer-6 cell marks the checked forward equivalence with layer 7.}\label{fig:layers}\end{figure*}
+\begin{figure*}[t]\centering\includegraphics[width=.94\textwidth]{figures/budgets.pdf}
+\caption{Held-out test predictions on nested label budgets. The horizontal axis counts total labeled training molecules per task. Lines are means over three splits and five seeds; bands are hierarchical 95\% bootstrap intervals. Tox21 gives equal weight to its assays.}\label{fig:budgets}\end{figure*}
+
+\subsection{Instruction semantics}
+Replacing the instruction by a neutral question at fixed GIFT weights changed Tox21 macro ROC-AUC by -0.0138. Training and evaluating from the neutral question changed it by -0.0069. Both comparisons retain identical label polarity and assay supervision. Table~\ref{tab:instructions} separates these two interventions. The accompanying tables also report paraphrases, individual assays, response panels and exploratory budget contrasts at paired seed 5.
+\input{sections/instructions}
+
+We verified all 589,500 epoch-loss records from the formal neural fits. Each was finite, including all 432,000 records from the revised Tox21 runs. Each epoch used the recorded number of support molecules.

@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{Classification on held-out scaffold groups at 128 support labels.}\label{tab:classification}
+\begin{tabular}{lrrrrr}\toprule
+Arm & BACE & HIV & BBBP & Tox21 & Classification mean \\
+\midrule
+A & \ourscore{0.571}{0.035} & \ourscore{0.545}{0.018} & \ourscore{0.764}{0.039} & \ourscore{0.583}{0.007} & \ourscore{0.616}{0.009} \\
+B & \ourscore{0.726}{0.045} & \ourscore{0.654}{0.031} & \ourscore{0.884}{0.047} & \ourscore{0.730}{0.020} & \ourscore{0.748}{0.019} \\
+C & \ourscore{0.722}{0.049} & \ourscore{0.644}{0.036} & \ourscore{0.889}{0.045} & \ourscore{0.728}{0.020} & \ourscore{0.746}{0.019} \\
+D & \ourscore{0.729}{0.047} & \ourscore{0.648}{0.030} & \ourscore{0.890}{0.044} & \ourscore{0.732}{0.019} & \ourscore{0.750}{0.019} \\
+E & \ourscore{0.733}{0.045} & \ourscore{0.642}{0.036} & \ourscore{0.888}{0.044} & \ourscore{0.732}{0.020} & \ourscore{0.749}{0.018} \\
+F & \ourscore{0.731}{0.043} & \ourscore{0.652}{0.036} & \ourscore{0.885}{0.045} & \ourscore{0.728}{0.019} & \ourscore{0.749}{0.020} \\
+G & \ourscore{0.614}{0.044} & \ourscore{0.589}{0.015} & \ourscore{0.840}{0.022} & \ourscore{0.652}{0.013} & \ourscore{0.674}{0.011} \\
+H & \ourscore{0.778}{0.037} & \ourscore{0.684}{0.039} & \ourscore{0.891}{0.065} & \ourscore{0.700}{0.017} & \ourscore{0.763}{0.018} \\
+\bottomrule\end{tabular}\par
+\tabnotes{Mean and sample SD of the 15 run scores. Each split has five paired training seeds. Tox21 gives equal weight to all 12 assays within a run. The final column averages four datasets. SD describes variability across runs, including runs that share a test set.}
+\end{table*}

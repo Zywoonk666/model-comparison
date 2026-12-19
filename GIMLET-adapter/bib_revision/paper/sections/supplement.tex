@@ -1,0 +1,54 @@
+\onecolumn
+\titlemark{Supplementary material}
+\authormark{Graph--instruction fusion for molecular property prediction}
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\theHtable}{S\arabic{table}}
+\section{Supplementary material}
+\begingroup
+\captionsetup{type=table}
+\caption{Historical single-scaffold-partition results under the original sampling rule.}\label{tab:seeds}
+\centering
+\fontsize{8.5}{10.8}\selectfont
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+\multirow{2}{*}{\textbf{Variant}} & \multirow{2}{*}{\textbf{Seed}} & \multicolumn{4}{c}{\textbf{Classification\quad ROC-AUC $\uparrow$}} & \multicolumn{2}{c}{\textbf{Regression\quad Residual SD $\downarrow$}}\\
+\cmidrule(lr){3-6}\cmidrule(l){7-8}
+& & \textbf{BACE} & \textbf{HIV} & \textbf{BBBP} & \textbf{Tox21} & \textbf{ESOL} & \textbf{FreeSolv}\\
+\midrule
+\tablerows{scores}
+\bottomrule
+\end{tabular*}\par
+\tabnotes{Within each dataset, variants with the same seed use matched training samples. Tox21 gives equal weight to the 12 assay ROC-AUCs. Residual SD is the sample standard deviation of the test errors. The file \texttt{per-seed.csv} includes the paired differences, which were rounded independently of the scores.}
+\endgroup
+
+\medskip
+\begingroup
+\captionsetup{type=table}
+\caption{Historical Tox21 test ROC-AUC under the original instruction mapping.}\label{tab:assays}
+\centering
+\fontsize{8.5}{10.9}\selectfont
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+\textbf{Assay} & \textbf{Instruction topic} & \textbf{Adapter} & \textbf{Adapter + Mask} & \textbf{GIFT}\\
+\midrule
+\tablerows{assays}
+\bottomrule
+\end{tabular*}\par
+\tabnotes{Values are means $\pm$ sample standard deviations over five seeds, calculated from the four-decimal scores in \texttt{tox21-properties.csv}. Bold marks the highest displayed mean in each row, including ties. The file also gives the validation-selected epoch for every fit.\par
+\tnmark{a}~The instruction topic differs from the assay label. All three variants use the same mapping.}
+\endgroup
+
+\medskip
+\noindent\textbf{Sensitivity analysis.}\quad We omitted each seed in turn and averaged the four remaining paired differences. The file \texttt{sensitivity.csv} reports these means for both comparisons on all six datasets. These values describe the influence of individual runs on the historical scaffold partition.
+
+\smallskip
+\noindent\textbf{Training and validation.}\quad The best validation score occurred at epoch 19 in 12 of 15 BBBP runs and 14 of 15 ESOL runs. All FreeSolv runs selected epoch 39 or 59. The Tox21 logs contain 378 non-finite epoch losses among 10\,800 records at the same 126 seed, assay and epoch combinations for each variant. Replaying the baseline sampler identified a final mini-batch with all labels ignored at each of those positions. Validation and test ROC-AUCs remained finite for all 12 assays.
+
+\smallskip
+\noindent\textbf{Reproducibility.}\quad We used the \texttt{t5-small} tokenizer and a GIMLET checkpoint with SHA-256 prefix \texttt{d7e081be25379599}.
+
+
+\input{sections/external}
+
+\input{sections/formal-supplement}

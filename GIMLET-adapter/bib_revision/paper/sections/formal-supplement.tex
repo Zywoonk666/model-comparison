@@ -1,0 +1,22 @@
+
+\par\smallskip
+\begingroup\raggedbottom
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theHfigure}{S\arabic{figure}}
+\renewenvironment{table*}[1][]{\par\smallskip\noindent\begin{minipage}{\linewidth}\captionsetup{type=table}}{\end{minipage}\par\smallskip}
+\renewenvironment{figure*}[1][]{\par\smallskip\noindent\begin{minipage}{\linewidth}\captionsetup{type=figure}}{\end{minipage}\par\smallskip}
+\subsection*{Revised scaffold-held-out comparisons}
+\input{sections/labelcounts}
+\input{sections/averagep}
+\input{sections/regdetails}
+\input{sections/resources}
+\clearpage
+\begin{figure*}[t]\centering
+\includegraphics[width=.91\textwidth]{figures/property_errors.pdf}
+\caption{Held-out signed errors across prespecified molecular-property groups. Each dot averages per-run group means and segments give hierarchical 95\% intervals. The accompanying data report the number of molecules contributed by each group and fit.}\end{figure*}
+\begin{figure*}[t]\centering
+\includegraphics[width=.60\textwidth]{figures/representation.pdf}
+\caption{Changes in graph-node representations when the correct assay question is replaced by the fixed permutation. Points average molecular cosine distances within each assay and then give the assays equal weight on the development validation partition at seed 5.}\end{figure*}
+
+\endgroup

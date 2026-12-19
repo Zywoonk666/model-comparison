@@ -4,11 +4,15 @@ from model.GIMLET.GIMLETTransformerForConditionalGeneration import GraphT5Transf
 from .graphormer.models.graphormer import base_architecture,graphormer_base_architecture,graphormer_slim_architecture,graphormer_large_architecture
 from .graphormer.models.graphormer_multitask import GraphormerModelMultiTask
 from .KVPLM.kvplm_model import prepare_kvplm_model
-from .MoMu.MoMu_Model import get_MoMu_model
 from .llm import LLM
 from transformers import OPTForCausalLM
 import torch.optim as optim
 from model.GIMLET.gnn_model import GNN, GNN_graphpred
+
+def get_MoMu_model(args):
+    from .MoMu.MoMu_Model import get_MoMu_model as load_momu
+    return load_momu(args)
+
 
 GraphTransformer_dict={'gimlet':GraphT5TransformerForConditionalGeneration,'gint5':GraphT5TransformerForConditionalGeneration,'kvplm':prepare_kvplm_model,'momu':get_MoMu_model, 'galactica':OPTForCausalLM}
 
@@ -47,10 +51,14 @@ def get_model(args,graph_args,tokenizer):
                 "revision": 'main',
                 "use_auth_token":  None,
             }
-            config = AutoConfig.from_pretrained(args.tokenizer_name, **config_kwargs)
+            from pathlib import Path
+            saved_config = Path(args.model_name_or_path) / 'config.json'
+            config = AutoConfig.from_pretrained(
+                args.model_name_or_path if saved_config.is_file() else args.tokenizer_name, **config_kwargs)
             config.vocab_size=len(tokenizer)
             graph_args.transformer_backbone = args.transformer_backbone
-            config.graph_args = vars(graph_args)  #use the user-provided graph args
+            if not hasattr(config, "graph_args"):
+                config.graph_args = vars(graph_args)  #use the user-provided graph args
             if adapter_tuning:
                 config.adapter_dim = adapter_dim
 
@@ -66,6 +74,15 @@ def get_model(args,graph_args,tokenizer):
             )
             model.resize_token_embeddings(len(tokenizer))
 
+
+        if args.transformer_backbone == 'gimlet':
+            for switch in ('use_ot_alignment', 'use_progressive_mask'):
+                if getattr(args, switch, False):
+                    setattr(model.encoder, switch, True)
+                    setattr(model.config, switch, True)
+            if getattr(args, 'use_graph_expert', False) and not model.encoder.use_graph_expert:
+                model.encoder.enable_graph_experts()
+                model.config.use_graph_expert = True
 
     elif args.transformer_backbone == 'kvplm':
         model = GraphTransformer_dict[args.transformer_backbone](graph_args)

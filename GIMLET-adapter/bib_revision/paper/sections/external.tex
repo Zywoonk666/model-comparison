@@ -1,0 +1,21 @@
+\medskip
+\noindent\begin{minipage}{\textwidth}
+\begin{center}
+\captionsetup{type=table}
+\caption{Published full-data references reproduced from the historical manuscript.}\label{tab:external}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & BACE & HIV & BBBP & Tox21 & ESOL & FreeSolv \\
+\midrule
+GCN & $0.716\pm0.020$ & $0.740\pm0.030$ & $0.718\pm0.009$ & $0.709\pm0.026$ & $1.43\pm0.05$ & $2.87\pm0.14$ \\
+GIN & $0.701\pm0.054$ & $0.753\pm0.019$ & $0.658\pm0.045$ & $0.740\pm0.008$ & $1.45\pm0.02$ & $2.76\pm0.18$ \\
+Hu et al. & $0.859\pm0.008$ & $0.802\pm0.009$ & $0.708\pm0.015$ & $0.787\pm0.004$ & $1.22\pm0.02$ & $2.83\pm0.12$ \\
+MolCLR-GCN & $0.788\pm0.005$ & $0.778\pm0.005$ & $0.738\pm0.002$ & $0.747\pm0.008$ & $1.16\pm0.00$ & $2.39\pm0.14$ \\
+MolCLR-GIN & $0.890\pm0.003$ & $0.806\pm0.011$ & $0.736\pm0.005$ & $0.798\pm0.007$ & $1.11\pm0.01$ & $2.20\pm0.20$ \\
+MolCA (1D + 2D) & $0.798\pm0.005$ & -- & $0.700\pm0.005$ & $0.772\pm0.005$ & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{center}
+GCN and GIN were trained from scratch. The remaining methods were pretrained then fine-tuned. The first four columns give classification ROC-AUC and the last two give RMSE in their respective units. Error summaries and training-set sizes follow the cited studies \citep{wang2022,liu2023b}. The source table numbers and links accompany each published score in \texttt{full-data-references.csv}. These scores provide historical context for different amounts of supervision.
+\end{minipage}

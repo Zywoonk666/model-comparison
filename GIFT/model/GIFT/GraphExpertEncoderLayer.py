@@ -5,8 +5,9 @@ from transformers.models.t5.modeling_t5 import T5LayerNorm
 
 
 class GraphExpertAttention(nn.Module):
-    def __init__(self, d_model, num_heads):
+    def __init__(self, d_model, num_heads, dropout_rate=0.1):
         super().__init__()
+        self.probability_dropout = nn.Dropout(dropout_rate)
         self.d_model = d_model
         self.num_heads = num_heads
         self.head_dim = d_model // num_heads
@@ -66,7 +67,7 @@ class GraphExpertAttention(nn.Module):
 
         # 归一化并执行 Softmax
         attn_weights = nn.functional.softmax(scores.float(), dim=-1).type_as(scores)
-        attn_output = torch.matmul(attn_weights, v)
+        attn_output = torch.matmul(self.probability_dropout(attn_weights), v)
 
         # 4. 形状复原与输出投影
         attn_output = attn_output.transpose(1, 2).contiguous().view(batch_size, seq_length, self.inner_dim)
@@ -107,9 +108,46 @@ class GraphExpertFFN(nn.Module):
 
 
 class GraphExpertEncoderLayer(nn.Module):
+    @classmethod
+    def from_t5(cls, source_block, config):
+        source_attention = source_block.layer[0].SelfAttention
+        source_ffn = source_block.layer[1].DenseReluDense
+        expert_block = cls(
+            d_model=config.d_model,
+            num_heads=config.num_heads,
+            d_ff=config.d_ff,
+            dropout_rate=config.dropout_rate,
+        ).to(
+            device=source_attention.q.weight.device,
+            dtype=source_attention.q.weight.dtype,
+        )
+
+        with torch.no_grad():
+            for target in (expert_block.attention.q_text, expert_block.attention.q_graph):
+                target.weight.copy_(source_attention.q.weight)
+            for target in (expert_block.attention.k_text, expert_block.attention.k_graph):
+                target.weight.copy_(source_attention.k.weight)
+            for target in (expert_block.attention.v_text, expert_block.attention.v_graph):
+                target.weight.copy_(source_attention.v.weight)
+            expert_block.attention.o_proj.weight.copy_(source_attention.o.weight)
+            expert_block.layer_norm_1.weight.copy_(source_block.layer[0].layer_norm.weight)
+
+            if hasattr(source_ffn, "wi"):
+                source_wi = source_ffn.wi
+            elif hasattr(source_ffn, "wi_0"):
+                source_wi = source_ffn.wi_0
+            else:
+                raise AttributeError("Unsupported T5 FFN: missing wi/wi_0 weight")
+            for target in (expert_block.ffn.text_ffn[0], expert_block.ffn.graph_ffn[0]):
+                target.weight.copy_(source_wi.weight)
+            for target in (expert_block.ffn.text_ffn[3], expert_block.ffn.graph_ffn[3]):
+                target.weight.copy_(source_ffn.wo.weight)
+            expert_block.layer_norm_2.weight.copy_(source_block.layer[1].layer_norm.weight)
+        return expert_block
+
     def __init__(self, d_model, num_heads, d_ff, dropout_rate=0.1):
         super().__init__()
-        self.attention = GraphExpertAttention(d_model, num_heads)
+        self.attention = GraphExpertAttention(d_model, num_heads, dropout_rate)
         self.layer_norm_1 = T5LayerNorm(d_model)
         self.dropout_1 = nn.Dropout(dropout_rate)
 

@@ -1,0 +1,7 @@
+dataset,unique_molecules,distinct_test_molecules,unique_scaffolds,distinct_test_scaffolds,empty_scaffold_molecules,ever_tested_empty_scaffold,largest_scaffold_molecules
+freesolv,642,133,63,39,320,0,320
+esol,1117,267,269,132,316,0,316
+bbbp,1975,555,1025,266,95,95,130
+bace,1513,422,671,195,5,0,55
+hiv,41127,11070,19089,5783,1582,0,2090
+tox21,7831,2003,2326,1066,1781,0,1781

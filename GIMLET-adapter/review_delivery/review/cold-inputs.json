@@ -1,0 +1,1410 @@
+{
+  "GIFT/comparison_protocol.py": {
+    "sha256": "d0b4e2f31c4c1f1090b0dd7809f2a0381e7c5e2dded11f96fa0ed7961ed58977",
+    "link": ""
+  },
+  "GIFT/model/GIFT/GraphExpertEncoderLayer.py": {
+    "sha256": "f196cd314dd72f53b3725f78d11d09e33b8a448b8681e55c548c94fbb1d9a1f4",
+    "link": ""
+  },
+  "GIFT/model/GIFT/optimal_transport.py": {
+    "sha256": "d608e752dfa3b7ce642bde3df179547b16dd86f564385b02e86eb39590730289",
+    "link": ""
+  },
+  "GIMLET-adapter/GIFT-BiB-Standard-LaTeX.zip": {
+    "sha256": "dc7007f30b22378ab9a5cd6367d648ad603c36419e48644f624de54f91834a61",
+    "link": ""
+  },
+  "GIMLET-adapter/GIFT-BiB-Standard.pdf": {
+    "sha256": "29cf8189bbebef15fa6a8e1a5154e5778fe8b509fed382cc824ee4ab9b4cdb24",
+    "link": ""
+  },
+  "GIMLET-adapter/LICENSE": {
+    "sha256": "333218558a356d6f7f452276096bab71a1131e9e6e8fa09211952edd5e861161",
+    "link": ""
+  },
+  "GIMLET-adapter/PROGRESS.md": {
+    "sha256": "1218ab8fa4499b0beaf258fa852c49c7eeec314081a2826077e664f39ecd34aa",
+    "link": ""
+  },
+  "GIMLET-adapter/README.md": {
+    "sha256": "82b5215c82ab7a364eb8bf7c4f282efccebc8a3e3d382c7609885993f40df6b6",
+    "link": ""
+  },
+  "GIMLET-adapter/README_ADAPTER.md": {
+    "sha256": "b48967533a54d578e4330636f8dcd06bdbb13d9eaf46e603227da63bfc7d561f",
+    "link": ""
+  },
+  "GIMLET-adapter/basic_pipeline.py": {
+    "sha256": "5541ce48e4029b5e94a38b2a239ffcadb0a76d6abe74154038f67bfdcf0198a8",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/architecture_figure.py": {
+    "sha256": "19601b57cfdbf2644029e12a2472059995fc69f41445a3509aa4537f88e91984",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/benchmark.py": {
+    "sha256": "c4742efb769206c93175ab591b09825fd4d8694dab6e06fdcd451c2cfbb2a9e1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/check_saved.py": {
+    "sha256": "8d4a9c22340288e30ef315343285fcdf64be3676c24200b04b6c4845fd66d77f",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/check_stats.py": {
+    "sha256": "4334a5212f2777614cd92ee32a14a8ae8dd48dd4add7cfe5933d986929113221",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/costs.py": {
+    "sha256": "d740921be09537bca516c506bf841537e469458005fc1acadd22613a1d6aa56c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/delivery.py": {
+    "sha256": "3805303df89f68eb2981b3d2232ef4f5e06ae1127369b707c8f0f84e41eb1241",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/dropout_audit.py": {
+    "sha256": "c913739eed09a9f7c08b915d1718aa9ee4649750d9fc4155cf44081a6a86c21c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/external_validation.py": {
+    "sha256": "2173e721544349792851174c8d17760c7995a6893df57b5ea8d4dc8675c76d9b",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/finalize.sh": {
+    "sha256": "e78794a11415249864cdbfd9324a4c046356d5e964949f07e0161992364cc5ef",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/graph_cache_audit.py": {
+    "sha256": "0196a209921195c131e9f057266403692c5d2e9322e90cc287f138d2ed5fe273",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/history.py": {
+    "sha256": "ddca9c8d148308e41205290958fde7816579684ec5a736f538e1c0bd1c23847d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/overlap_counts.py": {
+    "sha256": "be69bd3fa2b106ff08ca7abfc5754dbcd6597724d9c83ff559cc734be9800901",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/overlap_sensitivity.py": {
+    "sha256": "09f4b03dca4fb13f6735e0a7d8623bc42ac440febfecd60843be4f96db32fb0d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/paper_check.py": {
+    "sha256": "7dd2620de768d95d3c12b49fe994495bfad8ea9389b124804bc684839aa7e1ff",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/plots.py": {
+    "sha256": "0c2d35dab4be143d71a996600bccba945a871ed2728a3cf1b606f810f7a8284b",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/pretraining_tasks.py": {
+    "sha256": "d073b9514a4a20480f27e24f2762d7625b045dcc759b5610de2aca746c5b007a",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/property_errors.py": {
+    "sha256": "5dd93c408de83d8205eeb16e074a7048ca958d93086d52ecb18588d3f73d5763",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/publish.py": {
+    "sha256": "9a206bf9548157825b2c3301901be35fa61c9243f76ba2c5617fec17646a6159",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/records.py": {
+    "sha256": "64c6fd4a7de99189acab81ea5fd61365cf6346cea976c6b961c36ae8dc11a2a9",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/representations.py": {
+    "sha256": "5aa1539042c36d71c90ee89f839cdd450456c0dccc9babf26011caf49caa7cef",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/reproduce_one.py": {
+    "sha256": "0177d51fcf3d90dccd009d6ac078069fd30e2819471400a30ca10780e1682224",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/scalar.py": {
+    "sha256": "979a1600d416668bc05aa7e92639d1750e76886cc50c9ae7ebaeeb0bdeb2cf6d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/semantics.py": {
+    "sha256": "f5ddf1ae8a8333439065d3a9f0a8a530ef34d71bf5b222f82ec4c0267ee08f38",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/split_coverage.py": {
+    "sha256": "ac230b551aca1ded0563e9eafb0e150953d4035679b8a412b07760671aef70cc",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/stage.py": {
+    "sha256": "bfd50049171aa9b38daba6274ba12271ba936662edf50c49c1faf13c76e42583",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/standard_tables.py": {
+    "sha256": "609e55cd9072a720799282c84fe0a360f25d9a833eca5d33031668ab27f6b12a",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/status.py": {
+    "sha256": "df72a2d2cb1b5387fd694767970ddcec57e62a3b50e540e805aff7b616563554",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/supplement.py": {
+    "sha256": "11f49dfeba9c9552d7cec6d8825e57497b83c4af5b5f6912c53da65fd297a5d3",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/tables.py": {
+    "sha256": "9f0cc2dea051e0db728d95138d9bdaba14ff2cbf283f98bc82c94f6e78c40011",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/texcheck.sh": {
+    "sha256": "66758e5210d9a379299e2e4d1929154479ef0a203c0a52afd16a5443755dc15c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/upstream.py": {
+    "sha256": "1f1853e40ad4140ae497dbd9166bde207ec8fc6ab21950e6ffc0f662a3fbd6f5",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/analysis/walltime.py": {
+    "sha256": "4d340c06880d3cf47409638af465f3083a163e0a47469659a0ab0f6a2ed9e908",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/check_paths.py": {
+    "sha256": "459b3900c2ab2586610911e5f2913e570fffdb7806e2eef3cd9273e603897137",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/check_pilots.py": {
+    "sha256": "119e0bb0a5a9629af154c3906839a682bb91ef11fb51cbbd4457d838ec37c930",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/check_regression.py": {
+    "sha256": "e3b3db1c3c3a0ca0550d2304db8681bbe9c6383a75da84d123a9d9549fe5db7c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/check_training.py": {
+    "sha256": "a5ddd5078b6a338b609ddd971013a35c37b24ebdb6742bab0caa72949a13b28c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/forest.py": {
+    "sha256": "06ab67fe8e153f983f50201561f9c39bb12c7f3f353e029e0034efc62a8d60a1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-AR-LBD_labels.json": {
+    "sha256": "1b0e40e1d1aeb82c23dfe0b93bf0f8db388d758c3a9e669218556fca2d2ed01c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-AR-LBD_support.json": {
+    "sha256": "fa8437def6df3264c498bdc10562a00692270cb0d2a89d8ebcfce98c0614d653",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-AR_labels.json": {
+    "sha256": "322fe7567498d82762a3d3fc475a78644467d3857f061a5b14d9db29869be11e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-AR_support.json": {
+    "sha256": "38a766733a4b34727b6ff954a1b7ab2451430bd95d9b147f521d675cabee63ee",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-AhR_labels.json": {
+    "sha256": "03562953854cee929ec812cab0d5f9cd2210fe1f6e0bb4903479c21159a521d6",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-AhR_support.json": {
+    "sha256": "220eacc7e9aba8004fa0b74d7bb548ec329435934102d9ab2ffe981f8345702d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-Aromatase_labels.json": {
+    "sha256": "593e5ad652234f4fa7f7deac36e5eada62d539f5602bd33062a52c8e0793d60c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-Aromatase_support.json": {
+    "sha256": "7d8255cc137c7c169f934ed3662c84b45c10bf8f621a4333389b6f494140f1d1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-ER-LBD_labels.json": {
+    "sha256": "4d310b90dc4406ad8fef107630893d3df215fb5ccc14d5c7eb4e1f303bd46285",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-ER-LBD_support.json": {
+    "sha256": "4f86d64862fa6c07054c0eab955824494efe95c682966884ff0d869ad74340a5",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-ER_labels.json": {
+    "sha256": "16e7e8feea2775a89776754c1ee81ace01891b1b6cfd010f75a7ed0db0d2f6ef",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-ER_support.json": {
+    "sha256": "7d08bda2b34e1deff41796d4584f423b9ed973b9c9ee6327c953792e812974b3",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-PPAR-gamma_labels.json": {
+    "sha256": "e1f43d5d02f59b4967c5992854f6e13cf9077ee039b61031a91b3cd9f58b8045",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/NR-PPAR-gamma_support.json": {
+    "sha256": "bc433f59b5cded5c42ff4000d2f39c1512f240130009c6f6ed10de3cb97cb2be",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-ARE_labels.json": {
+    "sha256": "525f47c4ce53d0aa7077470bf04823a32b6b0facf2f98f54da4f331f8b66162d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-ARE_support.json": {
+    "sha256": "a8c3158baf4b41dbfc26c3bb42be85247087681275592f0b347a772b9c5064cd",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-ATAD5_labels.json": {
+    "sha256": "5f6c1ee9453ba54a17edadfc6bb8ac0c46b438c1ded50890bbaebc964300801e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-ATAD5_support.json": {
+    "sha256": "aa9580e6313ccec21eb0f9472572462c93c89c82a486aafb37d7570b5d178220",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-HSE_labels.json": {
+    "sha256": "475b2aaefb26c882943af6ac4e2521819d6bf0137b158f29ac481c99123dc236",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-HSE_support.json": {
+    "sha256": "e7943fe6939d74b6d52d758e37579f02ae616ff10c45b13b0c5e049b1a626024",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-MMP_labels.json": {
+    "sha256": "a163ae7a5413b38f865866e57e5750fa7619a0b3551bbf40b98d0aef6c4d425b",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-MMP_support.json": {
+    "sha256": "ccd3cb481f7adc3717e4d31aaa15cb884609a79fd7827bc0ebe61483c23f26d4",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-p53_labels.json": {
+    "sha256": "7c5e53752d2915c32c1993e56ad60ca24ea6779f602754ad189b42c7b415c2a8",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/SR-p53_support.json": {
+    "sha256": "5905e550565d0e4da6dccce138e5d5c5ee532913c3aaa546c56800bd76f4f92f",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/assets.json": {
+    "sha256": "670ba1d808e2a62892d2405032a90b058f4d52d922ee646556f6478f0cac9568",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bace_labels.json": {
+    "sha256": "8959c14889a77f2f8aaaacf2fda1496c8707dab892bc2b4daae341bce65b5db3",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bace_molecules.csv": {
+    "sha256": "2f0641ff323ca1066ca27f5fd73bb778458ea19e8b183e4ae3e92380c5e7f748",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bace_pretraining.csv": {
+    "sha256": "18bd801d9d49b78c03cf036b283657a4e6b2b9d2834259eb6c417371d1c6e1e9",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bace_splits.json": {
+    "sha256": "940bd184ba31ab3e7d4396d1ff876521dce182e5ba274596340c0c3f0d957d02",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bace_support.json": {
+    "sha256": "c701619fb98630c8ea2557a56ece1374b68b1030e73a336daad1047cc0bdccd0",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bbbp_labels.json": {
+    "sha256": "f83005a0262ef8c3b7d9440071d5af7b64cec2e570130abf0e323a808585bf4a",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bbbp_molecules.csv": {
+    "sha256": "d2181bcf5dacbc58cd424cfc453a2ef194ebafc50c82be8a527eaaf212e8722f",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bbbp_pretraining.csv": {
+    "sha256": "0a37ccdba663d5627b734e29bb3161061c8a6ff9ccf11f653fb0b95ac43d4658",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bbbp_splits.json": {
+    "sha256": "5f236271251ad5aeb167f9442500bfc21307289149eeba721448980bc2cab6ee",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/bbbp_support.json": {
+    "sha256": "5a005c7c77d1733de669378956bee3220b3eaa9aab403f767469324cb2ebb9e4",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/between_split_test_overlap.csv": {
+    "sha256": "c1a33e242d627980fa8ab0864b6c57fbde91230c26c288f8fbe17c03d80b9823",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/conditional_extensions.md": {
+    "sha256": "454db71b2627e4ad0d59dbcb7b3323a4fd84eed4b62ece5453fd82e7297cd6ac",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/conflicting_duplicates.json": {
+    "sha256": "cbd339c3c67a62f7c9f6b0c811551c356a13994f1421169329ad40eca47d1b59",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/counts.csv": {
+    "sha256": "43b9fafbb3eb60e3b2776024f908e21efb9c35994aae7531bd7d8f9ed362b075",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/data_versions.json": {
+    "sha256": "b32c2fbf64cb584b23c850cd709255a100cb68aab2c33fe91bf740cd7ac5bda1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/dataset_overlap.csv": {
+    "sha256": "48c4f5b208a442b7d9896320ebeff3b0030cc251083997a981fb77b1406cc330",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/environment.txt": {
+    "sha256": "92b9bda74dd06d530d3d93c4c1d1c592b4fc4867fccd3e08dcc4cc531ebef380",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/esol_labels.json": {
+    "sha256": "73dcdfc1282eb56bd052ffee2d77453ab84c01c1b21f88cd8f6bccfd0bb96152",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/esol_molecules.csv": {
+    "sha256": "de3424336c9130691f68887eefaa1fb0de9ca4604166959c59d91db39e0d339e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/esol_pretraining.csv": {
+    "sha256": "93e3a67fa5a2e743b7c6356be27ac48458c3421ac9d13a06e01687191a55690e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/esol_splits.json": {
+    "sha256": "48bb0c39c625726b36961a5b479c735a37c187af8f0a94911976549af2f2aa64",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/esol_support.json": {
+    "sha256": "1f66e28217d8d21e5d8f2611d0ee6acc3f9efa27f7b7cc74c4a51e9e0d6caddb",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/freesolv_labels.json": {
+    "sha256": "2de1bb0dcc50ea99e0602681a522eb05a9f324b6f1a8630e65395b18c20e783c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/freesolv_molecules.csv": {
+    "sha256": "3b4a791bd76540a513747abf13b4a00994e4833a7cbe86d19e922cc542e61eb0",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/freesolv_pretraining.csv": {
+    "sha256": "4d1c6674dbbef587efb34e74d9c267c69acf05d34902fedadc31edf0ec192888",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/freesolv_splits.json": {
+    "sha256": "e57e445254363c501f515a336712bd4cb141148df68dccfc3999ada5e4a37708",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/freesolv_support.json": {
+    "sha256": "ff95eed020442a647496c37ca5903c58f9997e88d9ee348e5b69c45176b985ad",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/hiv_labels.json": {
+    "sha256": "5e9a887c9ddee293d16f8d9b4d25c481ba646efa08cbd42b9c378b2fdfe2ffdf",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/hiv_molecules.csv": {
+    "sha256": "a6d9eaba7004a1957fe086b1bcabcdca6430f6bf49455baacd685a7093ddf6eb",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/hiv_pretraining.csv": {
+    "sha256": "849a8e1835a4a46475aace69c39c3d6332b36984285e2915b92d299868b94016",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/hiv_splits.json": {
+    "sha256": "827f14bacc0c041258c194f52d31b6c736399d2e5ca03e04a8a752f0e8c7af4e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/hiv_support.json": {
+    "sha256": "21b83c28ebe0e6ad4711932e5558aeb1fe716c1f94728336d1e1c40f1c438185",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/property_groups.md": {
+    "sha256": "07a234ad942b0ab63b75540b1a427b1b5f120717fbc2a86ddbf61645b5eedbae",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/protocol.md": {
+    "sha256": "dbc6eeb82cf842b01fdad79029c44ab192a2faa527ad6b7d00b03f818d42b635",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/runtime.json": {
+    "sha256": "95e9c298792fba737180ceaaca9e1b1782de9c97a879362799db78c0a6ea36b5",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/semantic_budget_extension.md": {
+    "sha256": "f30bd55fc45fa3a40f1a274c92b4f975700e9c7b8080a81db4fbc6bed46fc183",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/test_coverage.csv": {
+    "sha256": "e4c6e23adcf4ff332a0ccbfc83dd7c7294a8903472050c7752e994a20fd5bfe1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/tox21_mapping.csv": {
+    "sha256": "f7833e2edd46efd8cd972441a6f9b56977936181e07d0867187ee5dcbbf13289",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/tox21_molecules.csv": {
+    "sha256": "2fcc779644fc8f9c99144dbd42d978409e10d4a66cedb84ae8c2717f4322ba9b",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/tox21_pretraining.csv": {
+    "sha256": "24c976f4caa7e85631869c95d4ef9393ea5596fea9f81418e1f1c0d8760e4842",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/tox21_reviewed_mapping.csv": {
+    "sha256": "d587f256f956da4f126770d8d4508966164d813289365928d548c26ca062ffec",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/tox21_splits.json": {
+    "sha256": "967fdd04b4c93e4cd4f91a6921c58478dbf2585b2aa44008daef8aeb2dba7b0d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/training-source-fastpaths.json": {
+    "sha256": "3aeae54edb4a2e057e4c4ee9dacebaf3271e9d87aaf94bb5782f66a2901b3cc7",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/training-source.json": {
+    "sha256": "0f7311e1d36d5d6efe608db1280999dfee015c3eb3c947cc6501016b37e7edd7",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/upstream.json": {
+    "sha256": "e61666a557dfbc555ccc91c8da3bbafff8df114533a39bc15dedf815bcdb97f7",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/upstream_descriptor_prompts.csv": {
+    "sha256": "3737ca72100f98ecbaec7869fed9dbd63af7bcd5da6448fc7ac509353d0cf891",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/upstream_heldout_counts.csv": {
+    "sha256": "41ed48633501a27ce9499496f6627c7d5ca2bcb1366c93295bca011427693a72",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/upstream_task_audit.json": {
+    "sha256": "0fab4923ca270874fe5d8d9f2a4c4dd0042cf5fe816bc3e3f031fe1869883db9",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/manifests/upstream_topic_candidates.csv": {
+    "sha256": "0b1668071325ce4b1a8a699f59f9757384510da3f9c5ba76010a3184d584e83d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/matrix.py": {
+    "sha256": "ac29ed7d1d925138bdf08ed4f5b0cf61a9741cd57c883e66b6876f0ea819033e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/metrics.py": {
+    "sha256": "0764e7cd8986962c15cbbc57f56de028867d76f23b1824ffe807cb3db87aa04e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/JOURNAL.md": {
+    "sha256": "cec27d6979de0bef12861cab237c1a018b9475bcfd27db529a624b7e7efea908",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/README.md": {
+    "sha256": "2698819ce06cd55ca83b49c97e4db396365aac7774954d3368097e29b9110823",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/ablation.csv": {
+    "sha256": "09a5eb363c739051930a47af539d1869fa04477cc1f000359daea763824aa2f5",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/check_scores.py": {
+    "sha256": "ed0ca1f30886654609f5c702445518c12e8d72d47edb1f129770b375cc269581",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/few-shot.csv": {
+    "sha256": "3d3635db42bddcab81f4ccb8a48007064d996d369520de49c14781444c43246c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/full-data-references.csv": {
+    "sha256": "3a2569e43d13fdaf05eec1a14ea3165826846caee5b7eb715ee50875ff500c7a",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/per-seed.csv": {
+    "sha256": "1a952fc84736bec5868854bf37e36283b406b413576074282d5a4b1f1db675e1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/sensitivity.csv": {
+    "sha256": "4eeb96b604f4f54561456e412c54a97c05d334481f0624af0117b375a085fccc",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/tox21-properties.csv": {
+    "sha256": "fe2dc305a9bc1d3569bf391d8003bf9e350f8ea0b737050a698bbff97f745de9",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/data/historical/tox21-summary.csv": {
+    "sha256": "4be924786b54eeb4e1eaac4026a0676f7e2a9eccc43404c38e319106f8f6cf24",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/main.tex": {
+    "sha256": "5eb554887c3e8c9c20c3f29b248a3f744e6e9502de4c34c76bd0898a2fa27b09",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/oup-authoring-template.cls": {
+    "sha256": "a885845a023eab954941585defa75cac774c1ff10310fb4683a0d6da159434dd",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/references.bib": {
+    "sha256": "abc00a81032056fca38c48b59ec45ad37d38110a8b76c498b63a04ad727c77ef",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/ablation.tex": {
+    "sha256": "0f8558315f9914e1385121928c4e5f877ca97f78e730b13c58da2566dc8d7175",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/abstract.tex": {
+    "sha256": "ec195efb3835e81ec19e1d42a2b54116af74a6672033ac084877cf6107132108",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/architecture.tex": {
+    "sha256": "f26826ef7b434f1df18fa516cc9dd3475a8181f4acc9824dae1ef940c2f932a0",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/assays.tex": {
+    "sha256": "4b232d4828d9b88c0fa7795f1e223369d7e8e7fc81247627f55e99f001fd08f1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/averagep.tex": {
+    "sha256": "726bca9bfc8f27f93b2e620fa9aef8e4cad610632508246de318b702c5a4f808",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/classification.tex": {
+    "sha256": "6c41c123a26ec6a1f9f219a05181aaf670c5794afb807dcf49757abd652f90c1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/conclusion.tex": {
+    "sha256": "992ed385b566cf18d8beb9524f89692f3327763cd80ce2a36c2350bd466d9a25",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/discussion.tex": {
+    "sha256": "dc996fb9b61fd1935d72d27e72c8af06f41a2e05ea1c1642243856e2a90db359",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/external.tex": {
+    "sha256": "c4ed19952234b7a2fcfdcc9430436a31dce9007a47f2a560e9b582aa3258ad44",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/findings.tex": {
+    "sha256": "58245a0075dee0b4034695c6beeead2b6590f5d300c45f33544f784ae7df82e3",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/formal-supplement.tex": {
+    "sha256": "de91624d17ba6b82543fd93ae856509e39be4d8ce16d80325acfd0557d8d4d01",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/instructions.tex": {
+    "sha256": "78a037f3304cd89339470851c253904ceb4d67bfeae28240c271325c1900a39b",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/interpretation.tex": {
+    "sha256": "8620957c706a14598383f128d73281de0cd661bcf409a4e7c7b7ed792a4141ac",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/introduction.tex": {
+    "sha256": "124859c6919bd18092b978b51d4839a1868503e72bf4907b5cbf3a9109cb072e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/keypoints.tex": {
+    "sha256": "7535625387903d90f47524181e215506c3f1af2c045ad2f718911a649a586397",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/labelcounts.tex": {
+    "sha256": "f7855f91e6b62878e3fd561c877a1ccc28d9576d80cc6c1ad81fe481c1db7f2e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/pretraining.tex": {
+    "sha256": "7bfdb19873c090bd969841c2ff1ff6bdeb0a398b32ec2976f48d071e90606ccc",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/protocol.tex": {
+    "sha256": "ba390caee8ff614c6a66ac2951d408b6fb10255b254e66488e91306fb46cb56c",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/regdetails.tex": {
+    "sha256": "a3f748f54876fc1f6f723b692ec6bd5a321b03f5bedd8e8d9b1e839dbecb98d1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/regression.tex": {
+    "sha256": "60b4633316fee524b16b4988c80788857e6ac5fb63192616b5d8720f8a4cbe3d",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/resources.tex": {
+    "sha256": "a73ccf5d06f47b2ebc6b8e3f7037861b10fa436d9bea14e49f614b5c6716a4fc",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/scores.tex": {
+    "sha256": "efc5709882aa7a722c2f0e946627bd6c05e6c770fe46f5ab29701fa559818a1e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/paper/sections/supplement.tex": {
+    "sha256": "7c1289f4689ea81286b1e2dfe4644a5c9ac4b4545e8b9f56b605947c63322fd9",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/pilot.py": {
+    "sha256": "62924db84fee7d7731601982688ea6388dd90150d140f6503798038c334dcea6",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/preflight.py": {
+    "sha256": "096642f5746756bed3fe2245a7b237f56563f840b0162b1f45a8ce9f282c72ec",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/prepare.py": {
+    "sha256": "c187ec4f13d57aff4529ee9a1cd8a3d48bac97910113da1d95a5c82b66285ee2",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/forest.py": {
+    "sha256": "06ab67fe8e153f983f50201561f9c39bb12c7f3f353e029e0034efc62a8d60a1",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/graphormer_transform_v1.py": {
+    "sha256": "9db9c741d6a341fa1f528be83e71536bc80eebb37dba2a6d36065aa1ff15b10b",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/metrics.py": {
+    "sha256": "0764e7cd8986962c15cbbc57f56de028867d76f23b1824ffe807cb3db87aa04e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/run.py": {
+    "sha256": "3aadeb127360c63786e3f759a38893c1293e61a57e95942b804c1aab6b059465",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/tasks.py": {
+    "sha256": "177a74880573f8e77271896842cdc89747554546a1419bc0dc3a93f4cb0e6bee",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/training.py": {
+    "sha256": "1703f610262b380da1e2df052f8f1b945379e52d3204509f89543b28490f7898",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/results/pilot/source/variants.py": {
+    "sha256": "00b387fe3a4a76759f83e3f19ca2ba76b51e66ad0add88ea793742718ee02691",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/run.py": {
+    "sha256": "d9a9c89647624f34cdfb7997e4ad99489ca69695ebde9f2e2594746e5f7cad0e",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/run_batches.sh": {
+    "sha256": "591b32408cf39739d7fcbbc2be858d9642cfd269e137b8cc287d9f74461b2e95",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/tasks.py": {
+    "sha256": "177a74880573f8e77271896842cdc89747554546a1419bc0dc3a93f4cb0e6bee",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/training.py": {
+    "sha256": "1703f610262b380da1e2df052f8f1b945379e52d3204509f89543b28490f7898",
+    "link": ""
+  },
+  "GIMLET-adapter/bib_revision/variants.py": {
+    "sha256": "00b387fe3a4a76759f83e3f19ca2ba76b51e66ad0add88ea793742718ee02691",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/__init__.py": {
+    "sha256": "da403bf0ebada0986b5c36a4a7a337455af8089e2821803a2525142554b10c0c",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/algos.pyx": {
+    "sha256": "d6b1bb9850eec8edb2f267f9f88093b48ca7f8631516ee7e273323fc13e3d272",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/algos_limited.pyx": {
+    "sha256": "d32fe1860be5a5dd25c6625206a2fdc296c7eb9a993442f624004ff5363376cd",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/basic_collate.py": {
+    "sha256": "2fd6ba02ee17daa8cb68bbce30e8c658ea1080353e1db4b6aa8d317c4a0b8f70",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/datasets_GPT.py": {
+    "sha256": "344f4ea737bae5b824e91393d249c87aa14c88aa9b3d538f022d366a4afb7caf",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/galatica_smiles_collator.py": {
+    "sha256": "57c1d17f5d1a853ad2b14d08598199a16e127c34617ff04901ac3acf1cdc6b6e",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/gimlet_collator.py": {
+    "sha256": "688c80d57a772dab0d5475b584427deee7e8d6abd192837a5dfa7c4a777e5cb5",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/gin_text_collator.py": {
+    "sha256": "5b5a065996677c20d9212289cf88d764d28b6213f14521d1ca16e58493d00e51",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/gpt3_smiles_collator.py": {
+    "sha256": "507a6ca33e1c535464cf19c6800ef6a2facfd90d6d8c166b47292f873f090157",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/graph_text_transform.py": {
+    "sha256": "a650d68306762bda0019cc1f576bcfb49efd09c7ce275fc7e9dcc7729da89775",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/graphormer_collator.py": {
+    "sha256": "3e524a009e3886554a8f9cc94e6fa767d21d12e756fc7fe12a0d87bffe82f99a",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/graphormer_transform.py": {
+    "sha256": "1ada2f5f889e6238c873097176b829c3ffe57107752c6ac8898451a2720e31f3",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/kvplm_smiles_collator.py": {
+    "sha256": "50ddf966d9a59205bb7af4c5e90fb5804cfb956ebc8c21a1b5cd2ff65920d886",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/molecule_datasets.py": {
+    "sha256": "d6bc2341fabc6368385dac25d8d2832659c96fe73ba68735cdadff2bb8af4927",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/momu_collator.py": {
+    "sha256": "0c5d42142caca985969523b00d17227bc31f078e1b624b0f84fecf9bd37cfb88",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/splitters.py": {
+    "sha256": "0816d2de05f47561480ded7bfa7f0f9e00fae3938219b8b5763e0f8ae860d160",
+    "link": ""
+  },
+  "GIMLET-adapter/dataloaders/wrap_dataset.py": {
+    "sha256": "1a580b891a09dcf748e7559b90d6ef4a673bf0dcc240a735b6f139cd2d601269",
+    "link": ""
+  },
+  "GIMLET-adapter/downstream_test.py": {
+    "sha256": "01ea95420108b4d53e65c7db739427334578b383d76df6a34e2e18d8f4de5a89",
+    "link": ""
+  },
+  "GIMLET-adapter/downstream_test.sh": {
+    "sha256": "f45be07ed8399b36d6b933ebca227b949abb67b711a3318f06db226709553cfc",
+    "link": ""
+  },
+  "GIMLET-adapter/finetune_property_prediction_graph_only.py": {
+    "sha256": "36a87dadf168775aae178322114e71f63cc9b0d4bd21683f56bdc2fb356cb469",
+    "link": ""
+  },
+  "GIMLET-adapter/finetune_property_prediction_graph_only.sh": {
+    "sha256": "58e93b005d27a266b00b4abed95820004f1a5d686a12c3333e28127a319f989d",
+    "link": ""
+  },
+  "GIMLET-adapter/model/Arguments.py": {
+    "sha256": "7cf6fcf0b2b1db0333ad9c6523b927256f076861407198574d0ce250c4eefc5e",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/GIMLETEncoderStack.py": {
+    "sha256": "3fa77ed0b4c8896cd683128fa607f82bd1c08d1f8a3b8dad0e32d80fc9d6d4b0",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/GIMLETTransformerForConditionalGeneration.py": {
+    "sha256": "ab098964ce14cf52181564846eb82d0caeb9efebcd902443eea92a627c40c2ad",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/GIMLETTransformerForGraphOnly.py": {
+    "sha256": "1e54f1b4caada255c57dfb20593e5891a05818408d68293519182fee46f11ac9",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/GraphExpertEncoderLayer.py": {
+    "sha256": "f196cd314dd72f53b3725f78d11d09e33b8a448b8681e55c548c94fbb1d9a1f4",
+    "link": "../../../GIFT/model/GIFT/GraphExpertEncoderLayer.py"
+  },
+  "GIMLET-adapter/model/GIMLET/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/adapter.py": {
+    "sha256": "271aa6fc9b38bb91d5005a0d56a728ac626c5cfa245c065820962bda3edfd843",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/gnn_model.py": {
+    "sha256": "e6cc421397fd4985c0db98983f765082114df156ca19e34fc8ad237e2a63aa3e",
+    "link": ""
+  },
+  "GIMLET-adapter/model/GIMLET/optimal_transport.py": {
+    "sha256": "d608e752dfa3b7ce642bde3df179547b16dd86f564385b02e86eb39590730289",
+    "link": "../../../GIFT/model/GIFT/optimal_transport.py"
+  },
+  "GIMLET-adapter/model/KVPLM/file_utils.py": {
+    "sha256": "5e7e8b04cc8f86dbfe375492d399352d78962826474c4ccabdd85b6a489c03a8",
+    "link": ""
+  },
+  "GIMLET-adapter/model/KVPLM/kvplm_model.py": {
+    "sha256": "2aa2baa7368d3284b729b9feb0f14ac76316423b8a35901060156a74524d50e4",
+    "link": ""
+  },
+  "GIMLET-adapter/model/KVPLM/modeling.py": {
+    "sha256": "c99831c0672d5b06501f5638b117fe6e9336c52fd1f9d1c89d36281122590209",
+    "link": ""
+  },
+  "GIMLET-adapter/model/KVPLM/optimization.py": {
+    "sha256": "de8ca3049d0f1332b61074f24684ef38b15e5b20297a048b12622af4a940e1d4",
+    "link": ""
+  },
+  "GIMLET-adapter/model/KVPLM/smtokenization.py": {
+    "sha256": "3a44ada2d1ca8fed44574794fdca77da0b547d6c8cbb2fa57343ddbda32bc79a",
+    "link": ""
+  },
+  "GIMLET-adapter/model/KVPLM/tokenization.py": {
+    "sha256": "d72a98b98fb24eba11311ae4dc10bd9e9202528d1a62272c3963f9e8816b62a7",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/.gitignore": {
+    "sha256": "ecffc3fe9a768f3ad406ffec7d3ea7188b3fd158e38784e7e397cd72793777e0",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/KVPLMutils.py": {
+    "sha256": "864e2db96154bc56688bac6328a7428f29fd47de98ec072f123d5f0495d6fafc",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/MoMu_Model.py": {
+    "sha256": "cc125e37fedb356903794f0ae3b64acf82285eb2b72c6b8c54dbb376fa94dd58",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/README.md": {
+    "sha256": "67010ca07540d24d64d9ca732779f214caa9c818b952f7127929cf58964bbb27",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/data_provider/match_dataset.py": {
+    "sha256": "c155c99a2f358b0b65d47bc9c83934a709c7baa6c7b44e3b9b7cbc9abb06bf0e",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/data_provider/sent_dataset.py": {
+    "sha256": "2c141a7a3bc1d70085d4d520e503f5f86c11793f016c42ebc7a59c452f57fb45",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/drug_discover.py": {
+    "sha256": "2a686ca3a04d32269571974a902c22281a84328ac722777bf0a7d9b3885a6597",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/main.py": {
+    "sha256": "d3b58219a15860b4bd150ccc9f417d2bd0e212e34a320c8ed5af2fb960f75216",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/model/__init__.py": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/model/bert.py": {
+    "sha256": "2228f22b7c17fa140b3dd48b2a0b10987f277f653c446433fce5429398b1fc03",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/model/contrastive_gin.py": {
+    "sha256": "1e6b54c845cfd76e26a2b0156b020eed83f69f6183d6195ee426718dad5bcbfa",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/model/gin_model.py": {
+    "sha256": "a7ea468be92e3460eedfbd1fe0ed41007b1a308867b16caab34098b8c723e80c",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/optimization.py": {
+    "sha256": "01a38f2c56701d08a892cec3803275cac1ad0ab7d4b00aa97330d5cb051ebf8f",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/utils/GraphAug.py": {
+    "sha256": "80a9fb2101044026b89c0a7fa56ce3f73ee255ccdaa8306c4468301dcf9fd076",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/utils/lr.py": {
+    "sha256": "10466e9c9b5aa76a1054482d868709817c666a25e29b775de7687aa643ee0b4c",
+    "link": ""
+  },
+  "GIMLET-adapter/model/MoMu/utils/text_translation_metrics.py": {
+    "sha256": "d4f29996fbf8e76c3ff69ef2f27ef82af215c6253fcdae37b1a5abf36682c29a",
+    "link": ""
+  },
+  "GIMLET-adapter/model/__init__.py": {
+    "sha256": "af957ab1b5d8fa39cf7e33d4d5f2d496e32680d606e84bb6c0c1fc52e7a4528c",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/models/__init__.py": {
+    "sha256": "44da2fe848aa8db917b43c9de39e416888911e3115119acfdef98bd426a26b1f",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/models/graphormer.py": {
+    "sha256": "f2d3063554734cb775b0932b503c36c19b2945df824c1ba9c0299ef981a1cea4",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/models/graphormer_3d.py": {
+    "sha256": "8349bfa63d8f525ee9b356c42097090c4a7525b8b1514b3bcbd2042b0e3ab548",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/models/graphormer_multitask.py": {
+    "sha256": "8496220d69eba46106a8d6dbfea200bf7f99f5bad37c7124b3e8f7f2d5bd7f55",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/__init__.py": {
+    "sha256": "1a4252921da30dc76c19467141e5b51799cb18f0c57013fc665be3f224c25743",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/fairseq_dropout.py": {
+    "sha256": "08812efabd9091e7e8bcb3819195510dd02cbfd0d3d9fb28902060335e54b256",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/graphormer_graph_encoder.py": {
+    "sha256": "cc507a47bcf40374fad589558cc3a6bc557050a022fd27456716e58bdf97817f",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/graphormer_graph_encoder_layer.py": {
+    "sha256": "73fe45d2eb7242b24ad72af35ac877ce0efe0cc3529ee19bdb1b8db6d6e4ce66",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/graphormer_layers.py": {
+    "sha256": "c3fbbcf039f47969a658e49fc46710410a78cb479caf6c3e06b55cc2dec229dd",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/layer_drop.py": {
+    "sha256": "251556ba361b094bd7d1588ec87522b543f6f1ec3cccf2c9b9e9f6c3ced0ebe5",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/layer_norm.py": {
+    "sha256": "25aa47361d2d89cdc9ae5f3c8766ba96e8e4d20bcdaecf00b71958db923fd4e9",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/multihead_attention.py": {
+    "sha256": "f0dfc5a9ce01a0f14f7c7e979ccee6710e022b2038d9ae587d55b7fff2e93574",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/quant_noise.py": {
+    "sha256": "054195f1ccdb8e4a0fa9ba289377a394ef78db5a1411e794b3ae635d5489fb26",
+    "link": ""
+  },
+  "GIMLET-adapter/model/graphormer/modules/softmax.py": {
+    "sha256": "aecad03cdcbf292bc05e33c77baaf40edbf7b62eb30f2a1c70bb8a7f1db13a1d",
+    "link": ""
+  },
+  "GIMLET-adapter/model/llm.py": {
+    "sha256": "b54ad51e409793baafbc88a41b98ee9adbd716375c5fd7bb82866f76e3dfb441",
+    "link": ""
+  },
+  "GIMLET-adapter/pretraining_gimlet.py": {
+    "sha256": "3c1e4912879fe9d44092aa158fa61cced44902a84359d2e5fa80d73e9ba79647",
+    "link": ""
+  },
+  "GIMLET-adapter/pretraining_graph_only.py": {
+    "sha256": "3177d42ba5c53edb4c5d0f8d72efff41ca29b35d56ac6e307d85e4817726879f",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/ablated_prompt_downstream_task.json": {
+    "sha256": "c90a6e82ac9be359e19f57ff176d4c4e8e64e6d5b1709357828b3e2d3d4376df",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/augment_prompt.py": {
+    "sha256": "2b815cd061ad7b23fcba5d8436e5b0f4648ace9216fbe48b04d5edba192c2aa4",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/augmented_prompt_downstream_task.json": {
+    "sha256": "dd0e5415fdf135efc32fce2acab6d6963b780eaa7d166f7467d8558d4592f7f9",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/augmented_prompt_pretrain.json": {
+    "sha256": "f70c35a75cf21a2a5626e9834639e89d3e3b3d845bb9e4ac58f2d1ae5e77d364",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/augmented_selected_prompt_downstream_task.json": {
+    "sha256": "1faba168220d38d1124ea2c74725a245b517fc86d1d4351434a825ff602cad07",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/generate_pcba_prompt.py": {
+    "sha256": "af82c374e477cd8ddab09ce2c1b7af96626df962e82378c61ca6f36b95532a7f",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/generate_pretrain_dataset.py": {
+    "sha256": "b8304632b85c9efa5d72a9a4508565f6401abeb06ed8a9e7839553bcf2af4bdf",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/generate_pretrain_dataset_merge.py": {
+    "sha256": "c4437ebda19b524e45031ed183bd6fc508fcaae68b103efa36643446c1e60c46",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/generate_toxcast_prompt.py": {
+    "sha256": "adacc85bb21d2230d45d14dc9fdef7f3892367077d954e328b25f4f7f561315e",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/pretrain_data_crawler.py": {
+    "sha256": "5da0c45dc07ba6290220fee594f92e870981e9ddff84f3f810d4f6efb67008d1",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/prompt_ablation.py": {
+    "sha256": "9ac5d3cddd8081be8335d80f50e269b1f36546cb2ca26209b6cb83cd411f17a8",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/prompt_downstream_task.json": {
+    "sha256": "bf36a2fd9c3f8e112995fd8e3ab9abd8db6d390b6efe2c685e226629119cec35",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/prompt_pretrain.json": {
+    "sha256": "dbdbbcca3e7d9f918c9027f48cacbf7588d84abca04e6f526db6571b94d7ebe5",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/select_prompt.py": {
+    "sha256": "1b19a5975e4c76b192874e4071bd265e9fe53c21f7754a7360ac45023d702763",
+    "link": ""
+  },
+  "GIMLET-adapter/prompts/selected_prompt_downstream_task.json": {
+    "sha256": "c263cd93515b01fdad4610a206b5cc61faf7272867bba4dcdef8a37a01a1485d",
+    "link": ""
+  },
+  "GIMLET-adapter/research-results/five-seed-study-archive.zip": {
+    "sha256": "08d55b32035753c828dc0cf765d4f78c7664f20b30791fa28ec31b35e85b18b4",
+    "link": ""
+  },
+  "GIMLET-adapter/result_statistic.py": {
+    "sha256": "ffc6a4a4a708dcd4f1d42eb0e0cfd3f21ea72ba046362256006b5440d89b7a06",
+    "link": ""
+  },
+  "GIMLET-adapter/run_experiments.sh": {
+    "sha256": "84d0046a6e90f960a6a4aaef8840f19d0f0f5d9e63ba905b8df2d48c16a37fdb",
+    "link": ""
+  },
+  "GIMLET-adapter/tests/test_adapter.py": {
+    "sha256": "2c927124f84e837e136c23b11352962ce9b2489fa20f8ebd9d6ae6a644e108d6",
+    "link": ""
+  },
+  "GIMLET-adapter/tests/test_adapter_integration.py": {
+    "sha256": "445760c1c69ce23eb2840d2e8dbbdcc0d45c46a0b46edf91278de20f0af2f6e5",
+    "link": ""
+  },
+  "property_data/bace/raw/bace.csv": {
+    "sha256": "f3fb9ce90bada3e2bd6148b0df13f8f8145a357bf87df0dd5b391ede974fc737",
+    "link": ""
+  },
+  "property_data/bbbp/raw/BBBP.csv": {
+    "sha256": "d07a38487aeac5cee5508413e468043ef3097451d2a112701c2d60be9ec6b662",
+    "link": ""
+  },
+  "property_data/esol/raw/delaney-processed.csv": {
+    "sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+    "link": ""
+  },
+  "property_data/freesolv/raw/SAMPL.csv": {
+    "sha256": "ab5895d914ee87cb563bd7b9611e869527bba45bec6b014d34dc495a0f9dcb72",
+    "link": ""
+  },
+  "property_data/hiv/raw/HIV.csv": {
+    "sha256": "9ffa7fe57dc86c342627ee1d5255e937e2ab812393c73c4d16c697022f6e1d22",
+    "link": ""
+  },
+  "property_data/tox21/raw/tox21.csv": {
+    "sha256": "7d7e7facd853a63e79ddce4e9c3fcb7a0d83a1c300b603031c0f2c64fbe77761",
+    "link": ""
+  },
+  "review/check_rebuild_graphs.py": {
+    "sha256": "cbe9ee6440d06e92899be8175c433d740dafbc734eb6b36814b5a95a1882b7c1",
+    "link": ""
+  },
+  "review/coverage_train.py": {
+    "sha256": "1e55e76f3629472c520d8f2400e7839365864e1c1889785d209f44120cea3927",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-AR-LBD_labels.json": {
+    "sha256": "1b0e40e1d1aeb82c23dfe0b93bf0f8db388d758c3a9e669218556fca2d2ed01c",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-AR-LBD_support.json": {
+    "sha256": "4ca162af9d803eb41fe93b0d89d69ac98dcdd46842358b219dd7fedd4a1f0bb5",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-AR_labels.json": {
+    "sha256": "322fe7567498d82762a3d3fc475a78644467d3857f061a5b14d9db29869be11e",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-AR_support.json": {
+    "sha256": "8a7178bfc7b0c14bca685ae9fa7ee6f2249e90fc2abd340d19ec3eed7866bbfc",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-AhR_labels.json": {
+    "sha256": "03562953854cee929ec812cab0d5f9cd2210fe1f6e0bb4903479c21159a521d6",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-AhR_support.json": {
+    "sha256": "511f5de2d865e2feb0e16f16dbc89d884b7108e47c84a58027bfaeab1d494169",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-Aromatase_labels.json": {
+    "sha256": "593e5ad652234f4fa7f7deac36e5eada62d539f5602bd33062a52c8e0793d60c",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-Aromatase_support.json": {
+    "sha256": "acf130c31406c433684a1fcbc55f41e92435db7254b03f7035c83edcf1346fab",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-ER-LBD_labels.json": {
+    "sha256": "4d310b90dc4406ad8fef107630893d3df215fb5ccc14d5c7eb4e1f303bd46285",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-ER-LBD_support.json": {
+    "sha256": "d91b52deeb919e5040a74a9593362ba5476a87362b686f4d520d4c8d3cba3e50",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-ER_labels.json": {
+    "sha256": "16e7e8feea2775a89776754c1ee81ace01891b1b6cfd010f75a7ed0db0d2f6ef",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-ER_support.json": {
+    "sha256": "3ddff6bc1f3fbd1545acca890b27d95c78601f6ce123bda482a94226dcf6a728",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-PPAR-gamma_labels.json": {
+    "sha256": "e1f43d5d02f59b4967c5992854f6e13cf9077ee039b61031a91b3cd9f58b8045",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/NR-PPAR-gamma_support.json": {
+    "sha256": "490712c0a22b30fdb91f1cc6cc63343a6a4ffc829e6de6a97a8c22a04075a52a",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-ARE_labels.json": {
+    "sha256": "525f47c4ce53d0aa7077470bf04823a32b6b0facf2f98f54da4f331f8b66162d",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-ARE_support.json": {
+    "sha256": "667bbd8d828dfa5aa4fbf718572e0a38d038339b58db64e0428e02c89c4766a4",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-ATAD5_labels.json": {
+    "sha256": "5f6c1ee9453ba54a17edadfc6bb8ac0c46b438c1ded50890bbaebc964300801e",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-ATAD5_support.json": {
+    "sha256": "8675bd1ef6c4107423b0604bb7d50354ab8ea72ac3ff1075253f523634ed0b48",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-HSE_labels.json": {
+    "sha256": "475b2aaefb26c882943af6ac4e2521819d6bf0137b158f29ac481c99123dc236",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-HSE_support.json": {
+    "sha256": "fe3d1efc06c8f06c7ba1722850ed680fbc970e82a2d5f1e27f8fbbf5722bdcba",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-MMP_labels.json": {
+    "sha256": "a163ae7a5413b38f865866e57e5750fa7619a0b3551bbf40b98d0aef6c4d425b",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-MMP_support.json": {
+    "sha256": "6df77505580db5e5af4758266415f156ea55cde77048643490f75f223c7a0af8",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-p53_labels.json": {
+    "sha256": "7c5e53752d2915c32c1993e56ad60ca24ea6779f602754ad189b42c7b415c2a8",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/SR-p53_support.json": {
+    "sha256": "0b93a5228e90b7ee3609cc79151ae20d5bb558504b527a4f5e860d1104f1fe03",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/data_versions.json": {
+    "sha256": "b32c2fbf64cb584b23c850cd709255a100cb68aab2c33fe91bf740cd7ac5bda1",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/esol_labels.json": {
+    "sha256": "73dcdfc1282eb56bd052ffee2d77453ab84c01c1b21f88cd8f6bccfd0bb96152",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/esol_splits.json": {
+    "sha256": "88183171614dede2d863043a60c2bc644cd09bec039c07af745d8ee1bf43c05c",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/esol_support.json": {
+    "sha256": "18900ca96629ac7a3f2bb1e414db3228547e98618f3c3f04a613dc9ddf9beea2",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/freesolv_labels.json": {
+    "sha256": "2de1bb0dcc50ea99e0602681a522eb05a9f324b6f1a8630e65395b18c20e783c",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/freesolv_splits.json": {
+    "sha256": "6e2d77ac2ee16033965c19a28e2c942e17494934d5ba363ab15c339bbfe0cfaf",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/freesolv_support.json": {
+    "sha256": "8224072189bc911fdcc3b6b561365abcb2134e37843eb0932b21fec0b45ec13c",
+    "link": ""
+  },
+  "review/extra/coverage/benzene/manifests/tox21_splits.json": {
+    "sha256": "37c3dd2d62e41ab69a86b6c3b41ce38616544e1ad7a54c7f16ad8ba9271c7b91",
+    "link": ""
+  },
+  "review/extra/coverage/counts.csv": {
+    "sha256": "49cd540e7e96670bbf3763cc4b9925c69acd1c31fdd3584c625739bbea2cf0a6",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-AR-LBD_labels.json": {
+    "sha256": "1b0e40e1d1aeb82c23dfe0b93bf0f8db388d758c3a9e669218556fca2d2ed01c",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-AR-LBD_support.json": {
+    "sha256": "f79907a95d27681a7fbdc5baced4fa875ab53c168531734b5cbfee4543666366",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-AR_labels.json": {
+    "sha256": "322fe7567498d82762a3d3fc475a78644467d3857f061a5b14d9db29869be11e",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-AR_support.json": {
+    "sha256": "79d34630be65dc34fbbe1a871eafd2bac1a3ed6462f13fb28d2e8b9a8345b872",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-AhR_labels.json": {
+    "sha256": "03562953854cee929ec812cab0d5f9cd2210fe1f6e0bb4903479c21159a521d6",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-AhR_support.json": {
+    "sha256": "cb6b3d58c8caf4f3d4cb11d66c16bdac2fe59c2f693fedd77afa3ee85ed590d7",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-Aromatase_labels.json": {
+    "sha256": "593e5ad652234f4fa7f7deac36e5eada62d539f5602bd33062a52c8e0793d60c",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-Aromatase_support.json": {
+    "sha256": "787b533e7bd2445f0f08ca404813841e05bc625740e2178c9aaf519a2543f918",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-ER-LBD_labels.json": {
+    "sha256": "4d310b90dc4406ad8fef107630893d3df215fb5ccc14d5c7eb4e1f303bd46285",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-ER-LBD_support.json": {
+    "sha256": "d4c965540f1414ede1f7ae857e7c6afe1ac0955f279e62c70ff909078fbe2fa9",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-ER_labels.json": {
+    "sha256": "16e7e8feea2775a89776754c1ee81ace01891b1b6cfd010f75a7ed0db0d2f6ef",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-ER_support.json": {
+    "sha256": "b3e69a3bcd5ceab4b34bf45ce53402c43ef02a8aae4f126b2002dcff4078cee5",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-PPAR-gamma_labels.json": {
+    "sha256": "e1f43d5d02f59b4967c5992854f6e13cf9077ee039b61031a91b3cd9f58b8045",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/NR-PPAR-gamma_support.json": {
+    "sha256": "ae540a946866943b7d8101a65706b6483b07a4208391913ac780a60e037e6ac9",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-ARE_labels.json": {
+    "sha256": "525f47c4ce53d0aa7077470bf04823a32b6b0facf2f98f54da4f331f8b66162d",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-ARE_support.json": {
+    "sha256": "158ddfd78c478d45bad787a1cab8e286bf845ae56f57e039e9372aa631fca47b",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-ATAD5_labels.json": {
+    "sha256": "5f6c1ee9453ba54a17edadfc6bb8ac0c46b438c1ded50890bbaebc964300801e",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-ATAD5_support.json": {
+    "sha256": "f08e4e378a287319f923fcf3ff5b0be54eca6af344929ff630eb2315eab8fdb0",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-HSE_labels.json": {
+    "sha256": "475b2aaefb26c882943af6ac4e2521819d6bf0137b158f29ac481c99123dc236",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-HSE_support.json": {
+    "sha256": "f5b47454526b8fb88d77a8ce6e351a53023ff7a67922be552ddc51e1a47a6ce4",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-MMP_labels.json": {
+    "sha256": "a163ae7a5413b38f865866e57e5750fa7619a0b3551bbf40b98d0aef6c4d425b",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-MMP_support.json": {
+    "sha256": "0699e211adca6bb825584f340d0f87064ba6f1baad2475060f98b39fe9010d6f",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-p53_labels.json": {
+    "sha256": "7c5e53752d2915c32c1993e56ad60ca24ea6779f602754ad189b42c7b415c2a8",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/SR-p53_support.json": {
+    "sha256": "806ef0c8ca57d28d428820792d702648f2dd80a6cad90ba6adae9125c54b802f",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/data_versions.json": {
+    "sha256": "b32c2fbf64cb584b23c850cd709255a100cb68aab2c33fe91bf740cd7ac5bda1",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/esol_labels.json": {
+    "sha256": "73dcdfc1282eb56bd052ffee2d77453ab84c01c1b21f88cd8f6bccfd0bb96152",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/esol_splits.json": {
+    "sha256": "67a77df64289cb26e4c1b38b19ee306d0440b044c843c44b427c99fd1a9d35b2",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/esol_support.json": {
+    "sha256": "550858fcd526adf051c6cef7aa5158c2567d61050039cda1eacf1bad511398bc",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/freesolv_labels.json": {
+    "sha256": "2de1bb0dcc50ea99e0602681a522eb05a9f324b6f1a8630e65395b18c20e783c",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/freesolv_splits.json": {
+    "sha256": "806542375045f569d4f22a37824637d55703564c726b75419982d7bdede809be",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/freesolv_support.json": {
+    "sha256": "0240626a9f2c3f4243d865796c47585de3436932ad7f8590d93811bd1fcc93ed",
+    "link": ""
+  },
+  "review/extra/coverage/empty/manifests/tox21_splits.json": {
+    "sha256": "7adcc001795bcf6e84f6471060270c28cc1be9e861071f856ec0cee151d5808e",
+    "link": ""
+  },
+  "review/extra/coverage/manifest_hashes.json": {
+    "sha256": "e11366198e1d2128b7f10fea0bec74b04cd835d6c78253fec8094ed08214ca55",
+    "link": ""
+  },
+  "review/extra/coverage/runs.csv": {
+    "sha256": "4b38ee867f7bf189003503b2eb88a27b9944d3afcc4acb4d91bb2f359b8a4efc",
+    "link": ""
+  },
+  "review/extra/matched/runs.csv": {
+    "sha256": "7f87dba004fb3d34427989702fd6f1c520581b5321150b12ed97d5901f31d596",
+    "link": ""
+  },
+  "review/extra/prompt/runs.csv": {
+    "sha256": "303965d77a3b37194f26b046f8d3d6a677caf770faf572bb599f025bfc585770",
+    "link": ""
+  },
+  "review/extra/readout/runs.csv": {
+    "sha256": "af3791fbbe32c1515b6bb19637d13c0e8c03a2fdf212d728aa5c4cda55747e64",
+    "link": ""
+  },
+  "review/matched_scope.py": {
+    "sha256": "1bd330ef2cd2999cf3ba6eeaea718821547b35a78912c4a7d4ff02dbab388005",
+    "link": ""
+  },
+  "review/native_width.py": {
+    "sha256": "6552cbc96fb3860f73ca90503c688cb90400e6b5483b1709b02956095507310a",
+    "link": ""
+  },
+  "review/prompt_extremes.py": {
+    "sha256": "9d7e0fdec677fc0cdb7a418e802df7b911d0b56a6893b43ce157f55f4f93f127",
+    "link": ""
+  },
+  "review/readout_train.py": {
+    "sha256": "5a0c3a105aeadd8d7f71969b2d0e6e527761086c42277d2433817daa969fec3e",
+    "link": ""
+  },
+  "review/remote_extras.py": {
+    "sha256": "c437ed12c8c82d404aa4b236d160e22124d00f34c315a15da562901e74b63c3c",
+    "link": ""
+  },
+  "review/run_coverage.sh": {
+    "sha256": "e2c1df1f65e5142212a3b801034a167c92faf3f858e56e606b41a351b411f1a2",
+    "link": ""
+  },
+  "review/run_matched.sh": {
+    "sha256": "55037dc81a2ecd18e6ab9afa768287d42a85a7701e498d52eebd7bf40b896024",
+    "link": ""
+  },
+  "review/run_prompts.sh": {
+    "sha256": "316ddb91fd307f599c550331c5db91b7b124d5d4c47503e373f2430b6ef05ef8",
+    "link": ""
+  },
+  "review/run_readout.sh": {
+    "sha256": "ee1c2a67ce80e255932b5798d7dada483b48639f1566f17609b3d8fa705f8849",
+    "link": ""
+  }
+}

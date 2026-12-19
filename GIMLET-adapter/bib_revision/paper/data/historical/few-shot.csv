@@ -1,0 +1,27 @@
+model,dataset,reported_metric,mean,sd,seeds,source,source_table
+KVPLM,BACE,ROC-AUC,0.672,0.056,5,Earlier GIFT evaluation,1
+KVPLM,HIV,ROC-AUC,0.664,0.030,5,Earlier GIFT evaluation,1
+KVPLM,BBBP,ROC-AUC,0.607,0.047,5,Earlier GIFT evaluation,1
+KVPLM,Tox21,ROC-AUC,0.606,0.015,5,Earlier GIFT evaluation,1
+KVPLM,Average,ROC-AUC,0.637,0.028,5,Earlier GIFT evaluation,1
+MoMu,BACE,ROC-AUC,0.641,0.021,5,Earlier GIFT evaluation,1
+MoMu,HIV,ROC-AUC,0.668,0.010,5,Earlier GIFT evaluation,1
+MoMu,BBBP,ROC-AUC,0.635,0.013,5,Earlier GIFT evaluation,1
+MoMu,Tox21,ROC-AUC,0.609,0.012,5,Earlier GIFT evaluation,1
+MoMu,Average,ROC-AUC,0.638,0.010,5,Earlier GIFT evaluation,1
+GIMLET,BACE,ROC-AUC,0.738,0.008,5,Earlier GIFT evaluation,1
+GIMLET,HIV,ROC-AUC,0.730,0.006,5,Earlier GIFT evaluation,1
+GIMLET,BBBP,ROC-AUC,0.648,0.005,5,Earlier GIFT evaluation,1
+GIMLET,Tox21,ROC-AUC,0.672,0.002,5,Earlier GIFT evaluation,1
+GIMLET,Average,ROC-AUC,0.697,0.003,5,Earlier GIFT evaluation,1
+GIFT,BACE,ROC-AUC,0.752,0.078,5,Revised adapter study,1
+GIFT,HIV,ROC-AUC,0.694,0.030,5,Revised adapter study,1
+GIFT,BBBP,ROC-AUC,0.704,0.021,5,Revised adapter study,1
+GIFT,Tox21,ROC-AUC,0.665,0.012,5,Revised adapter study,1
+GIFT,Average,ROC-AUC,0.704,0.020,5,Revised adapter study,1
+KVPLM,ESOL,RMSE,4.237,0.787,5,Earlier GIFT evaluation,2
+KVPLM,FreeSolv,RMSE,8.349,2.735,5,Earlier GIFT evaluation,2
+GIMLET,ESOL,RMSE,1.104,0.011,5,Earlier GIFT evaluation,2
+GIMLET,FreeSolv,RMSE,3.496,0.224,5,Earlier GIFT evaluation,2
+GIFT,ESOL,Residual SD,1.013,0.052,5,Revised adapter study,2
+GIFT,FreeSolv,Residual SD,2.230,0.083,5,Revised adapter study,2

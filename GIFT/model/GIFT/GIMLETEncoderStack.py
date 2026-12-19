@@ -1,6 +1,6 @@
 import torch
 import torch.nn as nn
-import torch.nn.functional as F
+from .optimal_transport import compute_optimal_transport_plan
 from torch.utils.checkpoint import checkpoint
 from transformers.models.t5.modeling_t5 import T5Stack
 from model.GIFT.gnn_model import GNN
@@ -13,92 +13,6 @@ from .adapter import BottleneckAdapter
 from model.graphormer.modules.graphormer_graph_encoder import GraphEncoder
 
 logger = logging.get_logger(__name__)
-
-
-def compute_optimal_transport_plan(hidden_states, hidden_states_graph_mapped, epsilon=0.1, n_iters=100,
-                                   text_mask=None, graph_mask=None):
-    """
-    Compute optimal transport plan T.
-    
-    Args:
-        hidden_states: Text features H_t, shape [Batch, Text_Len, Dim]
-        hidden_states_graph_mapped: Graph features H_m, shape [Batch, Graph_Len, Dim]
-        epsilon: Entropy regularization coefficient (controls smoothness, smaller is harder to converge)
-        n_iters: Sinkhorn iteration times
-        text_mask: [Batch, Text_Len], True/1 for valid text positions.
-        graph_mask: [Batch, Graph_Len], True/1 for valid graph positions,
-            including the virtual graph token. None means all positions are valid.
-        
-    Returns:
-        T: Optimal transport assignment plan matrix, shape [Batch, Text_Len, Graph_Len].
-            Padding has zero mass; each valid side has total mass one.
-        C: Cosine transport costs.
-    """
-    B, N_t, Dim = hidden_states.shape
-    _, N_m, _ = hidden_states_graph_mapped.shape
-    if epsilon <= 0 or n_iters < 1:
-        raise ValueError("OT requires epsilon > 0 and n_iters >= 1")
-
-    def valid_positions(mask, shape, name):
-        if mask is None:
-            mask = torch.ones(shape, dtype=torch.bool, device=hidden_states.device)
-        else:
-            if tuple(mask.shape) != shape:
-                raise ValueError("{} must have shape {}".format(name, shape))
-            mask = mask.to(device=hidden_states.device, dtype=torch.bool)
-        if not mask.any(dim=1).all():
-            raise ValueError("{} requires at least one valid position per sample".format(name))
-        return mask
-
-    text_mask = valid_positions(text_mask, (B, N_t), "text_mask")
-    graph_mask = valid_positions(graph_mask, (B, N_m), "graph_mask")
-    # Keep the exponential kernel and normalization stable in mixed precision.
-    work_dtype = torch.float32 if hidden_states.dtype in (torch.float16, torch.bfloat16) else hidden_states.dtype
-
-    # ==========================================
-    # Step 1: Compute local transport cost matrix C
-    # ==========================================
-    # L2 normalize features on the last dimension
-    Ht_norm = F.normalize(hidden_states.to(work_dtype).masked_fill(~text_mask.unsqueeze(-1), 0), p=2, dim=-1)
-    Hm_norm = F.normalize(hidden_states_graph_mapped.to(work_dtype).masked_fill(~graph_mask.unsqueeze(-1), 0), p=2, dim=-1)
-
-    # Compute cosine similarity via matrix multiplication: cos(h^t_i, h^m_j)
-    # Result shape: [B, N_t, N_m]
-    cos_sim = torch.bmm(Ht_norm, Hm_norm.transpose(1, 2))
-
-    # Compute cost matrix: C_{ij} = 1 - cos(h^t_i, h^m_j)
-    C = 1.0 - cos_sim
-
-    # Uniform marginals over VALID positions only, independently per sample.
-    mu = text_mask.to(C.dtype) / text_mask.sum(dim=1, keepdim=True)
-    nu = graph_mask.to(C.dtype) / graph_mask.sum(dim=1, keepdim=True)
-
-    # ==========================================
-    # Step 2: Use Sinkhorn algorithm to solve for T
-    # ==========================================
-    # Compute Kernel matrix: exp(-C / epsilon)
-    K = torch.exp(-C / epsilon)
-    valid_pairs = text_mask.unsqueeze(2) & graph_mask.unsqueeze(1)
-    K = K.masked_fill(~valid_pairs, 0)
-
-    # Initialize dual variables u and v
-    u = mu
-    v = nu
-    min_denominator = torch.finfo(K.dtype).tiny
-
-    # Sinkhorn iterations to find optimal solution
-    with torch.no_grad():
-        for _ in range(n_iters):
-            # Update u
-            u = mu / torch.bmm(K, v.unsqueeze(2)).squeeze(2).clamp_min(min_denominator)
-            # Update v
-            v = nu / torch.bmm(K.transpose(1, 2), u.unsqueeze(2)).squeeze(2).clamp_min(min_denominator)
-
-    # Compute final optimal transport assignment matrix T
-    # T_{ij} = u_i * K_{ij} * v_j
-    T = u.unsqueeze(2) * K * v.unsqueeze(1)
-
-    return T.to(hidden_states.dtype), C
 
 
 def shared_instruction_message(text, text_mask, graph_mask):
@@ -261,41 +175,7 @@ class GIMLETEncoderStack(T5Stack):
             return
 
         for i, source_block in enumerate(self.block):
-            source_attention = source_block.layer[0].SelfAttention
-            source_ffn = source_block.layer[1].DenseReluDense
-            expert_block = GraphExpertEncoderLayer(
-                d_model=self.config.d_model,
-                num_heads=self.config.num_heads,
-                d_ff=self.config.d_ff,
-                dropout_rate=self.config.dropout_rate,
-            ).to(
-                device=source_attention.q.weight.device,
-                dtype=source_attention.q.weight.dtype,
-            )
-
-            with torch.no_grad():
-                for target in (expert_block.attention.q_text, expert_block.attention.q_graph):
-                    target.weight.copy_(source_attention.q.weight)
-                for target in (expert_block.attention.k_text, expert_block.attention.k_graph):
-                    target.weight.copy_(source_attention.k.weight)
-                for target in (expert_block.attention.v_text, expert_block.attention.v_graph):
-                    target.weight.copy_(source_attention.v.weight)
-                expert_block.attention.o_proj.weight.copy_(source_attention.o.weight)
-                expert_block.layer_norm_1.weight.copy_(source_block.layer[0].layer_norm.weight)
-
-                if hasattr(source_ffn, "wi"):
-                    source_wi = source_ffn.wi
-                elif hasattr(source_ffn, "wi_0"):
-                    source_wi = source_ffn.wi_0
-                else:
-                    raise AttributeError("Unsupported T5 FFN: missing wi/wi_0 weight")
-                for target in (expert_block.ffn.text_ffn[0], expert_block.ffn.graph_ffn[0]):
-                    target.weight.copy_(source_wi.weight)
-                for target in (expert_block.ffn.text_ffn[3], expert_block.ffn.graph_ffn[3]):
-                    target.weight.copy_(source_ffn.wo.weight)
-                expert_block.layer_norm_2.weight.copy_(source_block.layer[1].layer_norm.weight)
-
-            self.block[i] = expert_block
+            self.block[i] = GraphExpertEncoderLayer.from_t5(source_block, self.config)
 
         self.use_graph_expert = True
         self.graph_encoder.args.use_graph_expert = True

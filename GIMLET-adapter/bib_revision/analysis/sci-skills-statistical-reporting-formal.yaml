@@ -1,0 +1,19 @@
+contract_version: "1.0"
+expert_skill: "sci-skills-statistical-reporting"
+project_id: null
+paper_family: null
+stage_id: null
+task_id: null
+task_status: "COMPLETE"
+inputs_reviewed: ["../manifests/runs.csv", "../manifests/counts.csv", "../results/formal/freesolv_B_s101_r5_n128_t7_correct/test-correct.csv.gz", "tables.py", "check_saved.py", "delivery.py"]
+outputs: ["tables/main.csv", "tables/contrasts.csv", "../results/reproduction/final-verification.json"]
+evidence_status: ["EXECUTED_LOCAL"]
+assumptions: ["Within-split scaffold disjointness, paired support IDs, raw molecular prediction reconstruction"]
+author_input_needed: ["Verify author names, affiliations, funding, conflicts, AI disclosure and repository access before submission"]
+manual_actions: []
+quality_checks: ["../results/logs/reconstruction.log", "../results/logs/final-tex.log"]
+conflicts: []
+conflict_resolution_status: "NOT_REQUIRED"
+merge_permission: "orchestrator_only"
+recommended_next_action: "Author verification of the final submission metadata"
+stage_acceptance_recommendation: "PASS_CANDIDATE"

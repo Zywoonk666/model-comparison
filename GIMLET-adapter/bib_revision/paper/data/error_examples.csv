@@ -1,0 +1,421 @@
+id,task,arm,split,seed,selection,molecule_id,raw,parsed,truth,status,fallback,prediction
+freesolv_B_s101_r5_n128_t7_correct,freesolv,B,101,5,maximum absolute error,362,-9.8,-9.8,-25.47,ok,-3.00796875,-9.8
+freesolv_B_s101_r6_n128_t7_correct,freesolv,B,101,6,maximum absolute error,362,-6.46,-6.46,-25.47,ok,-3.035625,-6.46
+freesolv_B_s101_r7_n128_t7_correct,freesolv,B,101,7,maximum absolute error,362,-9.78,-9.78,-25.47,ok,-3.281328125,-9.78
+freesolv_B_s101_r9_n128_t7_correct,freesolv,B,101,9,maximum absolute error,362,-9.8,-9.8,-25.47,ok,-2.929375,-9.8
+freesolv_B_s303_r9_n128_t7_correct,freesolv,B,303,9,maximum absolute error,362,-6.88,-6.88,-25.47,ok,-3.619296875,-6.88
+freesolv_B_s303_r6_n128_t7_correct,freesolv,B,303,6,maximum absolute error,362,-3.88,-3.88,-25.47,ok,-3.124140625,-3.88
+freesolv_B_s303_r7_n128_t7_correct,freesolv,B,303,7,maximum absolute error,362,-6.82,-6.82,-25.47,ok,-3.3598437499999996,-6.82
+freesolv_B_s202_r7_n128_t7_correct,freesolv,B,202,7,maximum absolute error,362,-6.78,-6.78,-25.47,ok,-3.2184375000000003,-6.78
+freesolv_B_s303_r8_n128_t7_correct,freesolv,B,303,8,maximum absolute error,362,-9.82,-9.82,-25.47,ok,-3.6030468749999995,-9.82
+freesolv_B_s101_r8_n128_t7_correct,freesolv,B,101,8,maximum absolute error,362,-9.3,-9.3,-25.47,ok,-2.87015625,-9.3
+freesolv_B_s303_r5_n128_t7_correct,freesolv,B,303,5,maximum absolute error,362,-9.4,-9.4,-25.47,ok,-3.378046875,-9.4
+freesolv_B_s202_r9_n128_t7_correct,freesolv,B,202,9,maximum absolute error,362,-0.8,-0.8,-25.47,ok,-3.514765625,-0.8
+freesolv_B_s202_r8_n128_t7_correct,freesolv,B,202,8,maximum absolute error,362,-6.69,-6.69,-25.47,ok,-3.02515625,-6.69
+freesolv_B_s202_r6_n128_t7_correct,freesolv,B,202,6,maximum absolute error,362,-9.4,-9.4,-25.47,ok,-2.7603906250000003,-9.4
+freesolv_B_s202_r5_n128_t7_correct,freesolv,B,202,5,maximum absolute error,362,-6.23,-6.23,-25.47,ok,-3.40921875,-6.23
+freesolv_E_s101_r7_n128_t5_correct,freesolv,E,101,7,maximum absolute error,362,-9.4,-9.4,-25.47,ok,-3.281328125,-9.4
+freesolv_E_s202_r5_n128_t5_correct,freesolv,E,202,5,maximum absolute error,362,-6.83,-6.83,-25.47,ok,-3.40921875,-6.83
+freesolv_E_s202_r7_n128_t5_correct,freesolv,E,202,7,maximum absolute error,362,-6.83,-6.83,-25.47,ok,-3.2184375000000003,-6.83
+freesolv_E_s303_r7_n128_t5_correct,freesolv,E,303,7,maximum absolute error,362,-6.82,-6.82,-25.47,ok,-3.3598437499999996,-6.82
+freesolv_E_s101_r8_n128_t5_correct,freesolv,E,101,8,maximum absolute error,362,-9.8,-9.8,-25.47,ok,-2.87015625,-9.8
+freesolv_E_s202_r8_n128_t5_correct,freesolv,E,202,8,maximum absolute error,362,-6.69,-6.69,-25.47,ok,-3.02515625,-6.69
+freesolv_E_s101_r5_n128_t5_correct,freesolv,E,101,5,maximum absolute error,362,-6.72,-6.72,-25.47,ok,-3.00796875,-6.72
+freesolv_E_s303_r5_n128_t5_correct,freesolv,E,303,5,maximum absolute error,362,-9.4,-9.4,-25.47,ok,-3.378046875,-9.4
+freesolv_E_s101_r6_n128_t5_correct,freesolv,E,101,6,maximum absolute error,362,-9.8,-9.8,-25.47,ok,-3.035625,-9.8
+freesolv_E_s303_r8_n128_t5_correct,freesolv,E,303,8,maximum absolute error,362,-6.82,-6.82,-25.47,ok,-3.6030468749999995,-6.82
+freesolv_E_s202_r9_n128_t5_correct,freesolv,E,202,9,maximum absolute error,362,-6.84,-6.84,-25.47,ok,-3.514765625,-6.84
+freesolv_E_s202_r6_n128_t5_correct,freesolv,E,202,6,maximum absolute error,362,-5.79,-5.79,-25.47,ok,-2.7603906250000003,-5.79
+freesolv_E_s101_r9_n128_t5_correct,freesolv,E,101,9,maximum absolute error,362,-6.88,-6.88,-25.47,ok,-2.929375,-6.88
+freesolv_E_s303_r6_n128_t5_correct,freesolv,E,303,6,maximum absolute error,362,-3.88,-3.88,-25.47,ok,-3.124140625,-3.88
+freesolv_E_s303_r9_n128_t5_correct,freesolv,E,303,9,maximum absolute error,362,-5.49,-5.49,-25.47,ok,-3.619296875,-5.49
+esol_B_s101_r9_n128_t7_correct,esol,B,101,9,maximum absolute error,659,-6.11,-6.11,-1.8,ok,-3.1990937500000003,-6.11
+esol_B_s202_r9_n128_t7_correct,esol,B,202,9,maximum absolute error,922,-8.04,-8.04,-3.931,ok,-3.042359375,-8.04
+esol_B_s202_r5_n128_t7_correct,esol,B,202,5,maximum absolute error,922,-8.11,-8.11,-3.931,ok,-2.8962031250000004,-8.11
+esol_B_s101_r8_n128_t7_correct,esol,B,101,8,maximum absolute error,939,-11.6,-11.6,-4.445,ok,-3.1702109375,-11.6
+esol_B_s303_r5_n128_t7_correct,esol,B,303,5,maximum absolute error,555,-6.92,-6.92,-4.081,ok,-2.5098671875,-6.92
+esol_B_s303_r7_n128_t7_correct,esol,B,303,7,maximum absolute error,1025,-2.57,-2.57,0.79,ok,-3.055171875,-2.57
+esol_B_s202_r6_n128_t7_correct,esol,B,202,6,maximum absolute error,939,-8.7,-8.7,-4.445,ok,-2.9154375000000003,-8.7
+esol_B_s101_r6_n128_t7_correct,esol,B,101,6,maximum absolute error,555,-8.02,-8.02,-4.081,ok,-2.9225234375000007,-8.02
+esol_B_s202_r7_n128_t7_correct,esol,B,202,7,maximum absolute error,511,-7.19,-7.19,-1.981,ok,-2.8458046875000003,-7.19
+esol_B_s101_r7_n128_t7_correct,esol,B,101,7,maximum absolute error,1025,-3.03,-3.03,0.79,ok,-3.045890625,-3.03
+esol_B_s101_r5_n128_t7_correct,esol,B,101,5,maximum absolute error,555,-9.8,-9.8,-4.081,ok,-3.0983203125000003,-9.8
+esol_B_s202_r8_n128_t7_correct,esol,B,202,8,maximum absolute error,939,-8.82,-8.82,-4.445,ok,-2.8572109375,-8.82
+esol_B_s303_r6_n128_t7_correct,esol,B,303,6,maximum absolute error,939,-7.92,-7.92,-4.445,ok,-3.186078125,-7.92
+esol_B_s303_r8_n128_t7_correct,esol,B,303,8,maximum absolute error,939,-8.88,-8.88,-4.445,ok,-2.5308828125,-8.88
+esol_B_s303_r9_n128_t7_correct,esol,B,303,9,maximum absolute error,744,47.56,47.56,-8.176,ok,-2.9138046875,47.56
+esol_E_s303_r5_n128_t5_correct,esol,E,303,5,maximum absolute error,555,-6.92,-6.92,-4.081,ok,-2.5098671875,-6.92
+esol_E_s303_r7_n128_t5_correct,esol,E,303,7,maximum absolute error,555,-9.11,-9.11,-4.081,ok,-3.055171875,-9.11
+esol_E_s202_r5_n128_t5_correct,esol,E,202,5,maximum absolute error,939,-8.81,-8.81,-4.445,ok,-2.8962031250000004,-8.81
+esol_E_s202_r9_n128_t5_correct,esol,E,202,9,maximum absolute error,939,-8.75,-8.75,-4.445,ok,-3.042359375,-8.75
+esol_E_s303_r9_n128_t5_correct,esol,E,303,9,maximum absolute error,939,-7.66,-7.66,-4.445,ok,-2.9138046875,-7.66
+esol_E_s101_r9_n128_t5_correct,esol,E,101,9,maximum absolute error,659,-5.57,-5.57,-1.8,ok,-3.1990937500000003,-5.57
+esol_E_s101_r5_n128_t5_correct,esol,E,101,5,maximum absolute error,939,-8.09,-8.09,-4.445,ok,-3.0983203125000003,-8.09
+esol_E_s101_r7_n128_t5_correct,esol,E,101,7,maximum absolute error,1025,-3.03,-3.03,0.79,ok,-3.045890625,-3.03
+esol_E_s202_r6_n128_t5_correct,esol,E,202,6,maximum absolute error,939,-8.4,-8.4,-4.445,ok,-2.9154375000000003,-8.4
+esol_E_s303_r6_n128_t5_correct,esol,E,303,6,maximum absolute error,939,-7.92,-7.92,-4.445,ok,-3.186078125,-7.92
+esol_E_s202_r7_n128_t5_correct,esol,E,202,7,maximum absolute error,511,-6.03,-6.03,-1.981,ok,-2.8458046875000003,-6.03
+esol_E_s101_r6_n128_t5_correct,esol,E,101,6,maximum absolute error,939,-7.92,-7.92,-4.445,ok,-2.9225234375000007,-7.92
+esol_E_s101_r8_n128_t5_correct,esol,E,101,8,maximum absolute error,1025,-5.08,-5.08,0.79,ok,-3.1702109375,-5.08
+esol_E_s202_r8_n128_t5_correct,esol,E,202,8,maximum absolute error,939,-8.82,-8.82,-4.445,ok,-2.8572109375,-8.82
+esol_E_s303_r8_n128_t5_correct,esol,E,303,8,maximum absolute error,1025,-5.16,-5.16,0.79,ok,-2.5308828125,-5.16
+NR-AR_B_s202_r9_n64_t7_correct,NR-AR,B,202,9,largest wrong-side Yes minus No margin,4517,,,0.0,,,8.232634544372559
+NR-AR_B_s202_r8_n64_t7_correct,NR-AR,B,202,8,largest wrong-side Yes minus No margin,5541,,,0.0,,,13.312591552734375
+NR-AR_B_s303_r6_n64_t7_correct,NR-AR,B,303,6,largest wrong-side Yes minus No margin,6751,,,0.0,,,13.384124755859375
+NR-AR_B_s303_r7_n64_t7_correct,NR-AR,B,303,7,largest wrong-side Yes minus No margin,6842,,,0.0,,,11.738030433654785
+NR-AR_B_s101_r7_n64_t7_correct,NR-AR,B,101,7,largest wrong-side Yes minus No margin,1280,,,0.0,,,8.803794860839844
+NR-AR_B_s303_r5_n64_t7_correct,NR-AR,B,303,5,largest wrong-side Yes minus No margin,3906,,,0.0,,,18.290729522705078
+NR-AR_B_s101_r5_n64_t7_correct,NR-AR,B,101,5,largest wrong-side Yes minus No margin,1264,,,0.0,,,7.212548732757568
+NR-AR_B_s303_r9_n64_t7_correct,NR-AR,B,303,9,largest wrong-side Yes minus No margin,6841,,,0.0,,,5.8862385749816895
+NR-AR_B_s202_r6_n64_t7_correct,NR-AR,B,202,6,largest wrong-side Yes minus No margin,143,,,0.0,,,10.07273006439209
+NR-AR_B_s303_r8_n64_t7_correct,NR-AR,B,303,8,largest wrong-side Yes minus No margin,3906,,,0.0,,,7.3207855224609375
+NR-AR_B_s101_r6_n64_t7_correct,NR-AR,B,101,6,largest wrong-side Yes minus No margin,7800,,,0.0,,,15.842000961303711
+NR-AR_B_s202_r5_n64_t7_correct,NR-AR,B,202,5,largest wrong-side Yes minus No margin,4336,,,0.0,,,8.81395149230957
+NR-AR_B_s202_r7_n64_t7_correct,NR-AR,B,202,7,largest wrong-side Yes minus No margin,2506,,,0.0,,,14.780176162719727
+NR-AR_B_s101_r8_n64_t7_correct,NR-AR,B,101,8,largest wrong-side Yes minus No margin,7603,,,0.0,,,9.676763534545898
+NR-AR_B_s101_r9_n64_t7_correct,NR-AR,B,101,9,largest wrong-side Yes minus No margin,7800,,,0.0,,,14.732728004455566
+NR-AR_E_s202_r9_n64_t5_correct,NR-AR,E,202,9,largest wrong-side Yes minus No margin,4336,,,0.0,,,6.987112045288086
+NR-AR_E_s303_r5_n64_t5_correct,NR-AR,E,303,5,largest wrong-side Yes minus No margin,6842,,,0.0,,,7.237590312957764
+NR-AR_E_s303_r9_n64_t5_correct,NR-AR,E,303,9,largest wrong-side Yes minus No margin,6841,,,0.0,,,6.4750752449035645
+NR-AR_E_s101_r8_n64_t5_correct,NR-AR,E,101,8,largest wrong-side Yes minus No margin,7603,,,0.0,,,14.02966594696045
+NR-AR_E_s101_r7_n64_t5_correct,NR-AR,E,101,7,largest wrong-side Yes minus No margin,1280,,,0.0,,,9.24881362915039
+NR-AR_E_s202_r5_n64_t5_correct,NR-AR,E,202,5,largest wrong-side Yes minus No margin,3413,,,0.0,,,19.34470558166504
+NR-AR_E_s303_r7_n64_t5_correct,NR-AR,E,303,7,largest wrong-side Yes minus No margin,6841,,,0.0,,,5.812751293182373
+NR-AR_E_s202_r6_n64_t5_correct,NR-AR,E,202,6,largest wrong-side Yes minus No margin,1711,,,0.0,,,16.72150421142578
+NR-AR_E_s101_r9_n64_t5_correct,NR-AR,E,101,9,largest wrong-side Yes minus No margin,6151,,,0.0,,,17.289257049560547
+NR-AR_E_s303_r6_n64_t5_correct,NR-AR,E,303,6,largest wrong-side Yes minus No margin,2101,,,0.0,,,8.099258422851562
+NR-AR_E_s303_r8_n64_t5_correct,NR-AR,E,303,8,largest wrong-side Yes minus No margin,5157,,,0.0,,,7.180756568908691
+NR-AR_E_s202_r7_n64_t5_correct,NR-AR,E,202,7,largest wrong-side Yes minus No margin,3615,,,0.0,,,13.860426902770996
+NR-AR_E_s202_r8_n64_t5_correct,NR-AR,E,202,8,largest wrong-side Yes minus No margin,1446,,,0.0,,,9.638068199157715
+NR-AR_E_s101_r5_n64_t5_correct,NR-AR,E,101,5,largest wrong-side Yes minus No margin,1264,,,0.0,,,7.4113616943359375
+NR-AR_E_s101_r6_n64_t5_correct,NR-AR,E,101,6,largest wrong-side Yes minus No margin,7538,,,0.0,,,14.898802757263184
+NR-AR-LBD_B_s303_r9_n64_t7_correct,NR-AR-LBD,B,303,9,largest wrong-side Yes minus No margin,3906,,,0.0,,,9.405206680297852
+NR-AR-LBD_B_s101_r5_n64_t7_correct,NR-AR-LBD,B,101,5,largest wrong-side Yes minus No margin,1264,,,0.0,,,17.98048210144043
+NR-AR-LBD_B_s101_r8_n64_t7_correct,NR-AR-LBD,B,101,8,largest wrong-side Yes minus No margin,1264,,,0.0,,,7.479929447174072
+NR-AR-LBD_B_s202_r9_n64_t7_correct,NR-AR-LBD,B,202,9,largest wrong-side Yes minus No margin,1990,,,1.0,,,-17.630409240722656
+NR-AR-LBD_B_s202_r7_n64_t7_correct,NR-AR-LBD,B,202,7,largest wrong-side Yes minus No margin,143,,,0.0,,,20.122835159301758
+NR-AR-LBD_B_s101_r6_n64_t7_correct,NR-AR-LBD,B,101,6,largest wrong-side Yes minus No margin,7800,,,0.0,,,6.9625396728515625
+NR-AR-LBD_B_s101_r7_n64_t7_correct,NR-AR-LBD,B,101,7,largest wrong-side Yes minus No margin,1264,,,0.0,,,10.214126586914062
+NR-AR-LBD_B_s303_r7_n64_t7_correct,NR-AR-LBD,B,303,7,largest wrong-side Yes minus No margin,3906,,,0.0,,,13.298418045043945
+NR-AR-LBD_B_s303_r6_n64_t7_correct,NR-AR-LBD,B,303,6,largest wrong-side Yes minus No margin,3906,,,0.0,,,5.573253631591797
+NR-AR-LBD_B_s101_r9_n64_t7_correct,NR-AR-LBD,B,101,9,largest wrong-side Yes minus No margin,2010,,,0.0,,,9.317034721374512
+NR-AR-LBD_B_s303_r8_n64_t7_correct,NR-AR-LBD,B,303,8,largest wrong-side Yes minus No margin,5757,,,0.0,,,16.393413543701172
+NR-AR-LBD_B_s202_r6_n64_t7_correct,NR-AR-LBD,B,202,6,largest wrong-side Yes minus No margin,3879,,,0.0,,,19.69779396057129
+NR-AR-LBD_B_s202_r8_n64_t7_correct,NR-AR-LBD,B,202,8,largest wrong-side Yes minus No margin,4396,,,1.0,,,-5.588433265686035
+NR-AR-LBD_B_s202_r5_n64_t7_correct,NR-AR-LBD,B,202,5,largest wrong-side Yes minus No margin,3128,,,0.0,,,9.947667121887207
+NR-AR-LBD_B_s303_r5_n64_t7_correct,NR-AR-LBD,B,303,5,largest wrong-side Yes minus No margin,337,,,0.0,,,6.246035575866699
+NR-AR-LBD_E_s303_r9_n64_t5_correct,NR-AR-LBD,E,303,9,largest wrong-side Yes minus No margin,3906,,,0.0,,,10.132845878601074
+NR-AR-LBD_E_s303_r7_n64_t5_correct,NR-AR-LBD,E,303,7,largest wrong-side Yes minus No margin,6842,,,0.0,,,16.530948638916016
+NR-AR-LBD_E_s202_r6_n64_t5_correct,NR-AR-LBD,E,202,6,largest wrong-side Yes minus No margin,260,,,0.0,,,18.23811149597168
+NR-AR-LBD_E_s202_r9_n64_t5_correct,NR-AR-LBD,E,202,9,largest wrong-side Yes minus No margin,4336,,,0.0,,,19.604684829711914
+NR-AR-LBD_E_s101_r8_n64_t5_correct,NR-AR-LBD,E,101,8,largest wrong-side Yes minus No margin,3006,,,0.0,,,19.23862648010254
+NR-AR-LBD_E_s303_r5_n64_t5_correct,NR-AR-LBD,E,303,5,largest wrong-side Yes minus No margin,337,,,0.0,,,7.029661178588867
+NR-AR-LBD_E_s303_r6_n64_t5_correct,NR-AR-LBD,E,303,6,largest wrong-side Yes minus No margin,3824,,,0.0,,,6.214227199554443
+NR-AR-LBD_E_s101_r7_n64_t5_correct,NR-AR-LBD,E,101,7,largest wrong-side Yes minus No margin,2010,,,0.0,,,8.803045272827148
+NR-AR-LBD_E_s101_r6_n64_t5_correct,NR-AR-LBD,E,101,6,largest wrong-side Yes minus No margin,2010,,,0.0,,,14.912660598754883
+NR-AR-LBD_E_s101_r9_n64_t5_correct,NR-AR-LBD,E,101,9,largest wrong-side Yes minus No margin,2010,,,0.0,,,10.295328140258789
+NR-AR-LBD_E_s202_r7_n64_t5_correct,NR-AR-LBD,E,202,7,largest wrong-side Yes minus No margin,260,,,0.0,,,15.583890914916992
+NR-AR-LBD_E_s101_r5_n64_t5_correct,NR-AR-LBD,E,101,5,largest wrong-side Yes minus No margin,2010,,,0.0,,,5.934474468231201
+NR-AR-LBD_E_s202_r5_n64_t5_correct,NR-AR-LBD,E,202,5,largest wrong-side Yes minus No margin,4336,,,0.0,,,7.703257083892822
+NR-AR-LBD_E_s202_r8_n64_t5_correct,NR-AR-LBD,E,202,8,largest wrong-side Yes minus No margin,4396,,,1.0,,,-14.518403053283691
+NR-AR-LBD_E_s303_r8_n64_t5_correct,NR-AR-LBD,E,303,8,largest wrong-side Yes minus No margin,6842,,,0.0,,,17.207256317138672
+NR-AhR_B_s202_r5_n64_t7_correct,NR-AhR,B,202,5,largest wrong-side Yes minus No margin,6579,,,0.0,,,4.941228866577148
+NR-AhR_B_s101_r7_n64_t7_correct,NR-AhR,B,101,7,largest wrong-side Yes minus No margin,5116,,,0.0,,,3.9962711334228516
+NR-AhR_B_s303_r5_n64_t7_correct,NR-AhR,B,303,5,largest wrong-side Yes minus No margin,6648,,,0.0,,,6.648872375488281
+NR-AhR_B_s202_r7_n64_t7_correct,NR-AhR,B,202,7,largest wrong-side Yes minus No margin,4712,,,0.0,,,6.733989238739014
+NR-AhR_B_s101_r5_n64_t7_correct,NR-AhR,B,101,5,largest wrong-side Yes minus No margin,2804,,,0.0,,,3.540935516357422
+NR-AhR_B_s202_r8_n64_t7_correct,NR-AhR,B,202,8,largest wrong-side Yes minus No margin,4712,,,0.0,,,4.437350749969482
+NR-AhR_B_s202_r9_n64_t7_correct,NR-AhR,B,202,9,largest wrong-side Yes minus No margin,5368,,,0.0,,,4.576123237609863
+NR-AhR_B_s303_r6_n64_t7_correct,NR-AhR,B,303,6,largest wrong-side Yes minus No margin,3137,,,0.0,,,4.666813850402832
+NR-AhR_B_s303_r9_n64_t7_correct,NR-AhR,B,303,9,largest wrong-side Yes minus No margin,6660,,,0.0,,,5.82553768157959
+NR-AhR_B_s101_r8_n64_t7_correct,NR-AhR,B,101,8,largest wrong-side Yes minus No margin,5116,,,0.0,,,6.242119312286377
+NR-AhR_B_s101_r9_n64_t7_correct,NR-AhR,B,101,9,largest wrong-side Yes minus No margin,1094,,,0.0,,,3.5850648880004883
+NR-AhR_B_s101_r6_n64_t7_correct,NR-AhR,B,101,6,largest wrong-side Yes minus No margin,2588,,,0.0,,,5.555655479431152
+NR-AhR_B_s303_r8_n64_t7_correct,NR-AhR,B,303,8,largest wrong-side Yes minus No margin,6867,,,1.0,,,-3.7475876808166504
+NR-AhR_B_s303_r7_n64_t7_correct,NR-AhR,B,303,7,largest wrong-side Yes minus No margin,7282,,,1.0,,,-5.111571311950684
+NR-AhR_B_s202_r6_n64_t7_correct,NR-AhR,B,202,6,largest wrong-side Yes minus No margin,1789,,,0.0,,,4.601380348205566
+NR-AhR_E_s101_r7_n64_t5_correct,NR-AhR,E,101,7,largest wrong-side Yes minus No margin,6817,,,0.0,,,4.198910713195801
+NR-AhR_E_s101_r9_n64_t5_correct,NR-AhR,E,101,9,largest wrong-side Yes minus No margin,5835,,,1.0,,,-7.377762317657471
+NR-AhR_E_s303_r5_n64_t5_correct,NR-AhR,E,303,5,largest wrong-side Yes minus No margin,6648,,,0.0,,,6.7104644775390625
+NR-AhR_E_s202_r8_n64_t5_correct,NR-AhR,E,202,8,largest wrong-side Yes minus No margin,4062,,,0.0,,,20.07976531982422
+NR-AhR_E_s202_r6_n64_t5_correct,NR-AhR,E,202,6,largest wrong-side Yes minus No margin,6706,,,0.0,,,6.233705520629883
+NR-AhR_E_s101_r6_n64_t5_correct,NR-AhR,E,101,6,largest wrong-side Yes minus No margin,2588,,,0.0,,,5.583640098571777
+NR-AhR_E_s303_r9_n64_t5_correct,NR-AhR,E,303,9,largest wrong-side Yes minus No margin,2465,,,0.0,,,20.626697540283203
+NR-AhR_E_s202_r5_n64_t5_correct,NR-AhR,E,202,5,largest wrong-side Yes minus No margin,6579,,,0.0,,,6.176880836486816
+NR-AhR_E_s101_r8_n64_t5_correct,NR-AhR,E,101,8,largest wrong-side Yes minus No margin,2145,,,0.0,,,22.556753158569336
+NR-AhR_E_s202_r7_n64_t5_correct,NR-AhR,E,202,7,largest wrong-side Yes minus No margin,4712,,,0.0,,,6.589129447937012
+NR-AhR_E_s101_r5_n64_t5_correct,NR-AhR,E,101,5,largest wrong-side Yes minus No margin,2804,,,0.0,,,4.718816757202148
+NR-AhR_E_s303_r6_n64_t5_correct,NR-AhR,E,303,6,largest wrong-side Yes minus No margin,1094,,,0.0,,,4.155929088592529
+NR-AhR_E_s202_r9_n64_t5_correct,NR-AhR,E,202,9,largest wrong-side Yes minus No margin,4712,,,0.0,,,5.666543483734131
+NR-AhR_E_s303_r8_n64_t5_correct,NR-AhR,E,303,8,largest wrong-side Yes minus No margin,433,,,1.0,,,-7.904034614562988
+NR-AhR_E_s303_r7_n64_t5_correct,NR-AhR,E,303,7,largest wrong-side Yes minus No margin,7282,,,1.0,,,-6.118692874908447
+NR-Aromatase_B_s101_r9_n64_t7_correct,NR-Aromatase,B,101,9,largest wrong-side Yes minus No margin,6859,,,0.0,,,7.209816932678223
+NR-Aromatase_B_s202_r5_n64_t7_correct,NR-Aromatase,B,202,5,largest wrong-side Yes minus No margin,2603,,,1.0,,,-4.212411880493164
+NR-Aromatase_B_s303_r6_n64_t7_correct,NR-Aromatase,B,303,6,largest wrong-side Yes minus No margin,1964,,,0.0,,,21.26722526550293
+NR-Aromatase_B_s303_r7_n64_t7_correct,NR-Aromatase,B,303,7,largest wrong-side Yes minus No margin,5038,,,0.0,,,6.200921058654785
+NR-Aromatase_B_s101_r7_n64_t7_correct,NR-Aromatase,B,101,7,largest wrong-side Yes minus No margin,4823,,,0.0,,,8.586308479309082
+NR-Aromatase_B_s303_r8_n64_t7_correct,NR-Aromatase,B,303,8,largest wrong-side Yes minus No margin,4311,,,0.0,,,8.674820899963379
+NR-Aromatase_B_s101_r8_n64_t7_correct,NR-Aromatase,B,101,8,largest wrong-side Yes minus No margin,7350,,,0.0,,,4.641048431396484
+NR-Aromatase_B_s202_r9_n64_t7_correct,NR-Aromatase,B,202,9,largest wrong-side Yes minus No margin,6632,,,0.0,,,14.046833038330078
+NR-Aromatase_B_s303_r5_n64_t7_correct,NR-Aromatase,B,303,5,largest wrong-side Yes minus No margin,956,,,0.0,,,5.943695068359375
+NR-Aromatase_B_s303_r9_n64_t7_correct,NR-Aromatase,B,303,9,largest wrong-side Yes minus No margin,2103,,,1.0,,,-13.459909439086914
+NR-Aromatase_B_s202_r8_n64_t7_correct,NR-Aromatase,B,202,8,largest wrong-side Yes minus No margin,3275,,,0.0,,,5.8581318855285645
+NR-Aromatase_B_s202_r6_n64_t7_correct,NR-Aromatase,B,202,6,largest wrong-side Yes minus No margin,2603,,,1.0,,,-5.311678886413574
+NR-Aromatase_B_s202_r7_n64_t7_correct,NR-Aromatase,B,202,7,largest wrong-side Yes minus No margin,3272,,,0.0,,,4.862503528594971
+NR-Aromatase_B_s101_r5_n64_t7_correct,NR-Aromatase,B,101,5,largest wrong-side Yes minus No margin,956,,,0.0,,,6.646227836608887
+NR-Aromatase_B_s101_r6_n64_t7_correct,NR-Aromatase,B,101,6,largest wrong-side Yes minus No margin,4406,,,0.0,,,15.646773338317871
+NR-Aromatase_E_s303_r9_n64_t5_correct,NR-Aromatase,E,303,9,largest wrong-side Yes minus No margin,5038,,,0.0,,,7.92868709564209
+NR-Aromatase_E_s303_r5_n64_t5_correct,NR-Aromatase,E,303,5,largest wrong-side Yes minus No margin,3385,,,0.0,,,5.963107585906982
+NR-Aromatase_E_s101_r5_n64_t5_correct,NR-Aromatase,E,101,5,largest wrong-side Yes minus No margin,3514,,,0.0,,,7.633932113647461
+NR-Aromatase_E_s202_r8_n64_t5_correct,NR-Aromatase,E,202,8,largest wrong-side Yes minus No margin,6226,,,0.0,,,7.575318336486816
+NR-Aromatase_E_s202_r6_n64_t5_correct,NR-Aromatase,E,202,6,largest wrong-side Yes minus No margin,2603,,,1.0,,,-6.462576389312744
+NR-Aromatase_E_s303_r6_n64_t5_correct,NR-Aromatase,E,303,6,largest wrong-side Yes minus No margin,1964,,,0.0,,,20.37099266052246
+NR-Aromatase_E_s303_r7_n64_t5_correct,NR-Aromatase,E,303,7,largest wrong-side Yes minus No margin,5038,,,0.0,,,8.199555397033691
+NR-Aromatase_E_s202_r5_n64_t5_correct,NR-Aromatase,E,202,5,largest wrong-side Yes minus No margin,2603,,,1.0,,,-6.6879119873046875
+NR-Aromatase_E_s202_r7_n64_t5_correct,NR-Aromatase,E,202,7,largest wrong-side Yes minus No margin,2603,,,1.0,,,-5.808330059051514
+NR-Aromatase_E_s101_r8_n64_t5_correct,NR-Aromatase,E,101,8,largest wrong-side Yes minus No margin,4612,,,0.0,,,7.541489601135254
+NR-Aromatase_E_s101_r9_n64_t5_correct,NR-Aromatase,E,101,9,largest wrong-side Yes minus No margin,5524,,,0.0,,,8.243478775024414
+NR-Aromatase_E_s101_r6_n64_t5_correct,NR-Aromatase,E,101,6,largest wrong-side Yes minus No margin,4228,,,0.0,,,7.844226360321045
+NR-Aromatase_E_s202_r9_n64_t5_correct,NR-Aromatase,E,202,9,largest wrong-side Yes minus No margin,5368,,,0.0,,,12.462841987609863
+NR-Aromatase_E_s101_r7_n64_t5_correct,NR-Aromatase,E,101,7,largest wrong-side Yes minus No margin,2064,,,0.0,,,7.777446269989014
+NR-Aromatase_E_s303_r8_n64_t5_correct,NR-Aromatase,E,303,8,largest wrong-side Yes minus No margin,5038,,,0.0,,,11.851767539978027
+NR-ER_B_s202_r5_n64_t7_correct,NR-ER,B,202,5,largest wrong-side Yes minus No margin,6430,,,0.0,,,4.598817825317383
+NR-ER_B_s202_r7_n64_t7_correct,NR-ER,B,202,7,largest wrong-side Yes minus No margin,7115,,,0.0,,,6.2506914138793945
+NR-ER_B_s101_r6_n64_t7_correct,NR-ER,B,101,6,largest wrong-side Yes minus No margin,6075,,,1.0,,,-16.039133071899414
+NR-ER_B_s303_r5_n64_t7_correct,NR-ER,B,303,5,largest wrong-side Yes minus No margin,7549,,,0.0,,,5.995332717895508
+NR-ER_B_s303_r9_n64_t7_correct,NR-ER,B,303,9,largest wrong-side Yes minus No margin,6890,,,1.0,,,-0.9155435562133789
+NR-ER_B_s101_r7_n64_t7_correct,NR-ER,B,101,7,largest wrong-side Yes minus No margin,5265,,,0.0,,,2.0587551593780518
+NR-ER_B_s303_r8_n64_t7_correct,NR-ER,B,303,8,largest wrong-side Yes minus No margin,1608,,,0.0,,,10.722993850708008
+NR-ER_B_s101_r9_n64_t7_correct,NR-ER,B,101,9,largest wrong-side Yes minus No margin,5265,,,0.0,,,2.0048975944519043
+NR-ER_B_s202_r8_n64_t7_correct,NR-ER,B,202,8,largest wrong-side Yes minus No margin,4142,,,0.0,,,6.450656414031982
+NR-ER_B_s303_r6_n64_t7_correct,NR-ER,B,303,6,largest wrong-side Yes minus No margin,1964,,,0.0,,,10.049352645874023
+NR-ER_B_s303_r7_n64_t7_correct,NR-ER,B,303,7,largest wrong-side Yes minus No margin,2382,,,0.0,,,5.56110143661499
+NR-ER_B_s101_r5_n64_t7_correct,NR-ER,B,101,5,largest wrong-side Yes minus No margin,5538,,,1.0,,,-2.1056904792785645
+NR-ER_B_s202_r9_n64_t7_correct,NR-ER,B,202,9,largest wrong-side Yes minus No margin,1271,,,0.0,,,6.538549900054932
+NR-ER_B_s202_r6_n64_t7_correct,NR-ER,B,202,6,largest wrong-side Yes minus No margin,1956,,,0.0,,,8.724923133850098
+NR-ER_B_s101_r8_n64_t7_correct,NR-ER,B,101,8,largest wrong-side Yes minus No margin,4664,,,1.0,,,-0.8670005798339844
+NR-ER_E_s101_r7_n64_t5_correct,NR-ER,E,101,7,largest wrong-side Yes minus No margin,5265,,,0.0,,,3.6570754051208496
+NR-ER_E_s303_r8_n64_t5_correct,NR-ER,E,303,8,largest wrong-side Yes minus No margin,1733,,,0.0,,,16.37872886657715
+NR-ER_E_s101_r5_n64_t5_correct,NR-ER,E,101,5,largest wrong-side Yes minus No margin,5538,,,1.0,,,-2.093676805496216
+NR-ER_E_s303_r6_n64_t5_correct,NR-ER,E,303,6,largest wrong-side Yes minus No margin,1964,,,0.0,,,10.198503494262695
+NR-ER_E_s202_r8_n64_t5_correct,NR-ER,E,202,8,largest wrong-side Yes minus No margin,4142,,,0.0,,,8.104565620422363
+NR-ER_E_s303_r7_n64_t5_correct,NR-ER,E,303,7,largest wrong-side Yes minus No margin,7409,,,0.0,,,6.413877487182617
+NR-ER_E_s202_r5_n64_t5_correct,NR-ER,E,202,5,largest wrong-side Yes minus No margin,5023,,,0.0,,,5.642027378082275
+NR-ER_E_s303_r9_n64_t5_correct,NR-ER,E,303,9,largest wrong-side Yes minus No margin,5569,,,0.0,,,7.126089572906494
+NR-ER_E_s202_r7_n64_t5_correct,NR-ER,E,202,7,largest wrong-side Yes minus No margin,3200,,,0.0,,,9.240030288696289
+NR-ER_E_s101_r6_n64_t5_correct,NR-ER,E,101,6,largest wrong-side Yes minus No margin,6075,,,1.0,,,-11.709739685058594
+NR-ER_E_s101_r9_n64_t5_correct,NR-ER,E,101,9,largest wrong-side Yes minus No margin,3959,,,0.0,,,2.3056812286376953
+NR-ER_E_s101_r8_n64_t5_correct,NR-ER,E,101,8,largest wrong-side Yes minus No margin,5538,,,1.0,,,-1.4778752326965332
+NR-ER_E_s303_r5_n64_t5_correct,NR-ER,E,303,5,largest wrong-side Yes minus No margin,6731,,,0.0,,,5.640826225280762
+NR-ER_E_s202_r6_n64_t5_correct,NR-ER,E,202,6,largest wrong-side Yes minus No margin,6414,,,0.0,,,15.826990127563477
+NR-ER_E_s202_r9_n64_t5_correct,NR-ER,E,202,9,largest wrong-side Yes minus No margin,4396,,,1.0,,,-7.824526309967041
+NR-ER-LBD_B_s101_r8_n64_t7_correct,NR-ER-LBD,B,101,8,largest wrong-side Yes minus No margin,2601,,,1.0,,,-4.1223039627075195
+NR-ER-LBD_B_s101_r5_n64_t7_correct,NR-ER-LBD,B,101,5,largest wrong-side Yes minus No margin,7538,,,0.0,,,5.008978843688965
+NR-ER-LBD_B_s101_r9_n64_t7_correct,NR-ER-LBD,B,101,9,largest wrong-side Yes minus No margin,6817,,,0.0,,,7.299360275268555
+NR-ER-LBD_B_s202_r9_n64_t7_correct,NR-ER-LBD,B,202,9,largest wrong-side Yes minus No margin,4799,,,0.0,,,11.916631698608398
+NR-ER-LBD_B_s303_r8_n64_t7_correct,NR-ER-LBD,B,303,8,largest wrong-side Yes minus No margin,5235,,,0.0,,,3.3461389541625977
+NR-ER-LBD_B_s101_r7_n64_t7_correct,NR-ER-LBD,B,101,7,largest wrong-side Yes minus No margin,5556,,,0.0,,,5.491177558898926
+NR-ER-LBD_B_s202_r7_n64_t7_correct,NR-ER-LBD,B,202,7,largest wrong-side Yes minus No margin,1401,,,0.0,,,4.59035587310791
+NR-ER-LBD_B_s303_r6_n64_t7_correct,NR-ER-LBD,B,303,6,largest wrong-side Yes minus No margin,6867,,,0.0,,,2.070239305496216
+NR-ER-LBD_B_s303_r7_n64_t7_correct,NR-ER-LBD,B,303,7,largest wrong-side Yes minus No margin,4803,,,0.0,,,3.1074392795562744
+NR-ER-LBD_B_s202_r5_n64_t7_correct,NR-ER-LBD,B,202,5,largest wrong-side Yes minus No margin,5083,,,0.0,,,14.028467178344727
+NR-ER-LBD_B_s303_r9_n64_t7_correct,NR-ER-LBD,B,303,9,largest wrong-side Yes minus No margin,5001,,,0.0,,,7.616018295288086
+NR-ER-LBD_B_s202_r8_n64_t7_correct,NR-ER-LBD,B,202,8,largest wrong-side Yes minus No margin,6757,,,0.0,,,4.084087371826172
+NR-ER-LBD_B_s101_r6_n64_t7_correct,NR-ER-LBD,B,101,6,largest wrong-side Yes minus No margin,6885,,,0.0,,,7.0549211502075195
+NR-ER-LBD_B_s202_r6_n64_t7_correct,NR-ER-LBD,B,202,6,largest wrong-side Yes minus No margin,4755,,,0.0,,,4.109786510467529
+NR-ER-LBD_B_s303_r5_n64_t7_correct,NR-ER-LBD,B,303,5,largest wrong-side Yes minus No margin,2335,,,0.0,,,16.835285186767578
+NR-ER-LBD_E_s101_r6_n64_t5_correct,NR-ER-LBD,E,101,6,largest wrong-side Yes minus No margin,1377,,,0.0,,,23.504423141479492
+NR-ER-LBD_E_s101_r9_n64_t5_correct,NR-ER-LBD,E,101,9,largest wrong-side Yes minus No margin,3952,,,0.0,,,7.679629325866699
+NR-ER-LBD_E_s303_r5_n64_t5_correct,NR-ER-LBD,E,303,5,largest wrong-side Yes minus No margin,5661,,,0.0,,,15.30088996887207
+NR-ER-LBD_E_s202_r7_n64_t5_correct,NR-ER-LBD,E,202,7,largest wrong-side Yes minus No margin,1401,,,0.0,,,6.722586631774902
+NR-ER-LBD_E_s303_r7_n64_t5_correct,NR-ER-LBD,E,303,7,largest wrong-side Yes minus No margin,7538,,,0.0,,,7.930500030517578
+NR-ER-LBD_E_s202_r8_n64_t5_correct,NR-ER-LBD,E,202,8,largest wrong-side Yes minus No margin,3952,,,0.0,,,3.4521286487579346
+NR-ER-LBD_E_s202_r6_n64_t5_correct,NR-ER-LBD,E,202,6,largest wrong-side Yes minus No margin,3960,,,0.0,,,12.18694019317627
+NR-ER-LBD_E_s202_r5_n64_t5_correct,NR-ER-LBD,E,202,5,largest wrong-side Yes minus No margin,3952,,,0.0,,,5.728388786315918
+NR-ER-LBD_E_s303_r9_n64_t5_correct,NR-ER-LBD,E,303,9,largest wrong-side Yes minus No margin,433,,,0.0,,,9.839895248413086
+NR-ER-LBD_E_s303_r6_n64_t5_correct,NR-ER-LBD,E,303,6,largest wrong-side Yes minus No margin,6867,,,0.0,,,5.184230327606201
+NR-ER-LBD_E_s202_r9_n64_t5_correct,NR-ER-LBD,E,202,9,largest wrong-side Yes minus No margin,1406,,,0.0,,,18.905689239501953
+NR-ER-LBD_E_s101_r7_n64_t5_correct,NR-ER-LBD,E,101,7,largest wrong-side Yes minus No margin,5569,,,0.0,,,8.65726089477539
+NR-ER-LBD_E_s303_r8_n64_t5_correct,NR-ER-LBD,E,303,8,largest wrong-side Yes minus No margin,5235,,,0.0,,,3.3931937217712402
+NR-ER-LBD_E_s101_r8_n64_t5_correct,NR-ER-LBD,E,101,8,largest wrong-side Yes minus No margin,5538,,,1.0,,,-3.7752456665039062
+NR-ER-LBD_E_s101_r5_n64_t5_correct,NR-ER-LBD,E,101,5,largest wrong-side Yes minus No margin,2861,,,0.0,,,18.405223846435547
+NR-PPAR-gamma_B_s101_r9_n64_t7_correct,NR-PPAR-gamma,B,101,9,largest wrong-side Yes minus No margin,7042,,,0.0,,,6.543007850646973
+NR-PPAR-gamma_B_s303_r9_n64_t7_correct,NR-PPAR-gamma,B,303,9,largest wrong-side Yes minus No margin,353,,,0.0,,,8.920052528381348
+NR-PPAR-gamma_B_s202_r5_n64_t7_correct,NR-PPAR-gamma,B,202,5,largest wrong-side Yes minus No margin,4847,,,0.0,,,10.525068283081055
+NR-PPAR-gamma_B_s202_r6_n64_t7_correct,NR-PPAR-gamma,B,202,6,largest wrong-side Yes minus No margin,6242,,,0.0,,,4.889763832092285
+NR-PPAR-gamma_B_s303_r7_n64_t7_correct,NR-PPAR-gamma,B,303,7,largest wrong-side Yes minus No margin,574,,,0.0,,,14.283846855163574
+NR-PPAR-gamma_B_s303_r8_n64_t7_correct,NR-PPAR-gamma,B,303,8,largest wrong-side Yes minus No margin,3789,,,0.0,,,7.927928924560547
+NR-PPAR-gamma_B_s101_r5_n64_t7_correct,NR-PPAR-gamma,B,101,5,largest wrong-side Yes minus No margin,2115,,,0.0,,,13.48665714263916
+NR-PPAR-gamma_B_s101_r6_n64_t7_correct,NR-PPAR-gamma,B,101,6,largest wrong-side Yes minus No margin,4007,,,0.0,,,18.209413528442383
+NR-PPAR-gamma_B_s202_r8_n64_t7_correct,NR-PPAR-gamma,B,202,8,largest wrong-side Yes minus No margin,2088,,,0.0,,,17.322772979736328
+NR-PPAR-gamma_B_s101_r8_n64_t7_correct,NR-PPAR-gamma,B,101,8,largest wrong-side Yes minus No margin,4187,,,0.0,,,6.748496055603027
+NR-PPAR-gamma_B_s101_r7_n64_t7_correct,NR-PPAR-gamma,B,101,7,largest wrong-side Yes minus No margin,4007,,,0.0,,,16.03631591796875
+NR-PPAR-gamma_B_s303_r6_n64_t7_correct,NR-PPAR-gamma,B,303,6,largest wrong-side Yes minus No margin,3379,,,0.0,,,6.892487525939941
+NR-PPAR-gamma_B_s202_r7_n64_t7_correct,NR-PPAR-gamma,B,202,7,largest wrong-side Yes minus No margin,6579,,,0.0,,,18.889272689819336
+NR-PPAR-gamma_B_s303_r5_n64_t7_correct,NR-PPAR-gamma,B,303,5,largest wrong-side Yes minus No margin,4262,,,0.0,,,7.8603363037109375
+NR-PPAR-gamma_B_s202_r9_n64_t7_correct,NR-PPAR-gamma,B,202,9,largest wrong-side Yes minus No margin,6087,,,0.0,,,7.354079723358154
+NR-PPAR-gamma_E_s101_r7_n64_t5_correct,NR-PPAR-gamma,E,101,7,largest wrong-side Yes minus No margin,5175,,,0.0,,,20.28375816345215
+NR-PPAR-gamma_E_s202_r8_n64_t5_correct,NR-PPAR-gamma,E,202,8,largest wrong-side Yes minus No margin,2088,,,0.0,,,5.8793416023254395
+NR-PPAR-gamma_E_s303_r5_n64_t5_correct,NR-PPAR-gamma,E,303,5,largest wrong-side Yes minus No margin,7042,,,0.0,,,8.086809158325195
+NR-PPAR-gamma_E_s101_r5_n64_t5_correct,NR-PPAR-gamma,E,101,5,largest wrong-side Yes minus No margin,4187,,,0.0,,,22.866106033325195
+NR-PPAR-gamma_E_s303_r8_n64_t5_correct,NR-PPAR-gamma,E,303,8,largest wrong-side Yes minus No margin,1531,,,0.0,,,20.75542640686035
+NR-PPAR-gamma_E_s202_r9_n64_t5_correct,NR-PPAR-gamma,E,202,9,largest wrong-side Yes minus No margin,6087,,,0.0,,,7.200311660766602
+NR-PPAR-gamma_E_s101_r8_n64_t5_correct,NR-PPAR-gamma,E,101,8,largest wrong-side Yes minus No margin,6129,,,0.0,,,8.32840347290039
+NR-PPAR-gamma_E_s303_r9_n64_t5_correct,NR-PPAR-gamma,E,303,9,largest wrong-side Yes minus No margin,7618,,,0.0,,,6.2961015701293945
+NR-PPAR-gamma_E_s202_r5_n64_t5_correct,NR-PPAR-gamma,E,202,5,largest wrong-side Yes minus No margin,4847,,,0.0,,,14.429975509643555
+NR-PPAR-gamma_E_s303_r6_n64_t5_correct,NR-PPAR-gamma,E,303,6,largest wrong-side Yes minus No margin,1677,,,0.0,,,8.390164375305176
+NR-PPAR-gamma_E_s101_r9_n64_t5_correct,NR-PPAR-gamma,E,101,9,largest wrong-side Yes minus No margin,7042,,,0.0,,,12.027958869934082
+NR-PPAR-gamma_E_s101_r6_n64_t5_correct,NR-PPAR-gamma,E,101,6,largest wrong-side Yes minus No margin,6129,,,0.0,,,13.543113708496094
+NR-PPAR-gamma_E_s202_r6_n64_t5_correct,NR-PPAR-gamma,E,202,6,largest wrong-side Yes minus No margin,6242,,,0.0,,,6.391327857971191
+NR-PPAR-gamma_E_s202_r7_n64_t5_correct,NR-PPAR-gamma,E,202,7,largest wrong-side Yes minus No margin,1637,,,0.0,,,11.292728424072266
+NR-PPAR-gamma_E_s303_r7_n64_t5_correct,NR-PPAR-gamma,E,303,7,largest wrong-side Yes minus No margin,6881,,,0.0,,,18.612712860107422
+SR-ARE_B_s101_r9_n64_t7_correct,SR-ARE,B,101,9,largest wrong-side Yes minus No margin,7414,,,0.0,,,19.930517196655273
+SR-ARE_B_s202_r9_n64_t7_correct,SR-ARE,B,202,9,largest wrong-side Yes minus No margin,4963,,,0.0,,,17.096939086914062
+SR-ARE_B_s303_r6_n64_t7_correct,SR-ARE,B,303,6,largest wrong-side Yes minus No margin,6449,,,0.0,,,7.225071907043457
+SR-ARE_B_s101_r7_n64_t7_correct,SR-ARE,B,101,7,largest wrong-side Yes minus No margin,2269,,,0.0,,,15.465341567993164
+SR-ARE_B_s202_r8_n64_t7_correct,SR-ARE,B,202,8,largest wrong-side Yes minus No margin,7330,,,0.0,,,3.869312047958374
+SR-ARE_B_s101_r8_n64_t7_correct,SR-ARE,B,101,8,largest wrong-side Yes minus No margin,961,,,0.0,,,15.646907806396484
+SR-ARE_B_s303_r5_n64_t7_correct,SR-ARE,B,303,5,largest wrong-side Yes minus No margin,1641,,,0.0,,,3.5442309379577637
+SR-ARE_B_s303_r8_n64_t7_correct,SR-ARE,B,303,8,largest wrong-side Yes minus No margin,1964,,,0.0,,,2.821049928665161
+SR-ARE_B_s303_r9_n64_t7_correct,SR-ARE,B,303,9,largest wrong-side Yes minus No margin,6288,,,0.0,,,4.6965508460998535
+SR-ARE_B_s202_r5_n64_t7_correct,SR-ARE,B,202,5,largest wrong-side Yes minus No margin,2088,,,0.0,,,8.082533836364746
+SR-ARE_B_s101_r6_n64_t7_correct,SR-ARE,B,101,6,largest wrong-side Yes minus No margin,6449,,,0.0,,,6.155656814575195
+SR-ARE_B_s202_r7_n64_t7_correct,SR-ARE,B,202,7,largest wrong-side Yes minus No margin,7676,,,1.0,,,-9.226438522338867
+SR-ARE_B_s303_r7_n64_t7_correct,SR-ARE,B,303,7,largest wrong-side Yes minus No margin,3385,,,0.0,,,3.428250789642334
+SR-ARE_B_s101_r5_n64_t7_correct,SR-ARE,B,101,5,largest wrong-side Yes minus No margin,1046,,,0.0,,,15.692513465881348
+SR-ARE_B_s202_r6_n64_t7_correct,SR-ARE,B,202,6,largest wrong-side Yes minus No margin,7330,,,0.0,,,5.519820213317871
+SR-ARE_E_s202_r6_n64_t5_correct,SR-ARE,E,202,6,largest wrong-side Yes minus No margin,5177,,,0.0,,,7.1284708976745605
+SR-ARE_E_s202_r8_n64_t5_correct,SR-ARE,E,202,8,largest wrong-side Yes minus No margin,7330,,,0.0,,,5.708621025085449
+SR-ARE_E_s303_r5_n64_t5_correct,SR-ARE,E,303,5,largest wrong-side Yes minus No margin,6643,,,0.0,,,4.335509777069092
+SR-ARE_E_s303_r8_n64_t5_correct,SR-ARE,E,303,8,largest wrong-side Yes minus No margin,5001,,,1.0,,,-3.755880355834961
+SR-ARE_E_s202_r7_n64_t5_correct,SR-ARE,E,202,7,largest wrong-side Yes minus No margin,7398,,,0.0,,,14.67701530456543
+SR-ARE_E_s101_r7_n64_t5_correct,SR-ARE,E,101,7,largest wrong-side Yes minus No margin,6513,,,0.0,,,21.00623321533203
+SR-ARE_E_s202_r9_n64_t5_correct,SR-ARE,E,202,9,largest wrong-side Yes minus No margin,2178,,,0.0,,,19.88226318359375
+SR-ARE_E_s303_r6_n64_t5_correct,SR-ARE,E,303,6,largest wrong-side Yes minus No margin,6449,,,0.0,,,8.14534854888916
+SR-ARE_E_s101_r9_n64_t5_correct,SR-ARE,E,101,9,largest wrong-side Yes minus No margin,2941,,,0.0,,,16.044824600219727
+SR-ARE_E_s303_r9_n64_t5_correct,SR-ARE,E,303,9,largest wrong-side Yes minus No margin,6288,,,0.0,,,5.687848091125488
+SR-ARE_E_s101_r8_n64_t5_correct,SR-ARE,E,101,8,largest wrong-side Yes minus No margin,6513,,,0.0,,,17.61289405822754
+SR-ARE_E_s303_r7_n64_t5_correct,SR-ARE,E,303,7,largest wrong-side Yes minus No margin,1964,,,0.0,,,3.8091893196105957
+SR-ARE_E_s101_r6_n64_t5_correct,SR-ARE,E,101,6,largest wrong-side Yes minus No margin,4200,,,0.0,,,5.475030422210693
+SR-ARE_E_s202_r5_n64_t5_correct,SR-ARE,E,202,5,largest wrong-side Yes minus No margin,2140,,,0.0,,,7.279962539672852
+SR-ARE_E_s101_r5_n64_t5_correct,SR-ARE,E,101,5,largest wrong-side Yes minus No margin,5314,,,0.0,,,5.998496055603027
+SR-ATAD5_B_s101_r7_n64_t7_correct,SR-ATAD5,B,101,7,largest wrong-side Yes minus No margin,6513,,,0.0,,,7.82273530960083
+SR-ATAD5_B_s101_r9_n64_t7_correct,SR-ATAD5,B,101,9,largest wrong-side Yes minus No margin,1677,,,0.0,,,11.31922435760498
+SR-ATAD5_B_s202_r5_n64_t7_correct,SR-ATAD5,B,202,5,largest wrong-side Yes minus No margin,3275,,,0.0,,,9.744841575622559
+SR-ATAD5_B_s303_r9_n64_t7_correct,SR-ATAD5,B,303,9,largest wrong-side Yes minus No margin,7549,,,0.0,,,20.064786911010742
+SR-ATAD5_B_s303_r6_n64_t7_correct,SR-ATAD5,B,303,6,largest wrong-side Yes minus No margin,4978,,,0.0,,,3.671292781829834
+SR-ATAD5_B_s202_r8_n64_t7_correct,SR-ATAD5,B,202,8,largest wrong-side Yes minus No margin,3275,,,0.0,,,3.457540273666382
+SR-ATAD5_B_s202_r6_n64_t7_correct,SR-ATAD5,B,202,6,largest wrong-side Yes minus No margin,3275,,,0.0,,,7.107656955718994
+SR-ATAD5_B_s101_r5_n64_t7_correct,SR-ATAD5,B,101,5,largest wrong-side Yes minus No margin,4653,,,0.0,,,4.468692779541016
+SR-ATAD5_B_s202_r9_n64_t7_correct,SR-ATAD5,B,202,9,largest wrong-side Yes minus No margin,4143,,,0.0,,,3.6261401176452637
+SR-ATAD5_B_s303_r5_n64_t7_correct,SR-ATAD5,B,303,5,largest wrong-side Yes minus No margin,1968,,,0.0,,,21.443254470825195
+SR-ATAD5_B_s101_r8_n64_t7_correct,SR-ATAD5,B,101,8,largest wrong-side Yes minus No margin,4823,,,0.0,,,21.40675163269043
+SR-ATAD5_B_s101_r6_n64_t7_correct,SR-ATAD5,B,101,6,largest wrong-side Yes minus No margin,7238,,,0.0,,,5.978418350219727
+SR-ATAD5_B_s303_r8_n64_t7_correct,SR-ATAD5,B,303,8,largest wrong-side Yes minus No margin,7762,,,0.0,,,15.696310043334961
+SR-ATAD5_B_s303_r7_n64_t7_correct,SR-ATAD5,B,303,7,largest wrong-side Yes minus No margin,1231,,,0.0,,,8.126404762268066
+SR-ATAD5_B_s202_r7_n64_t7_correct,SR-ATAD5,B,202,7,largest wrong-side Yes minus No margin,3275,,,0.0,,,7.159106731414795
+SR-ATAD5_E_s202_r7_n64_t5_correct,SR-ATAD5,E,202,7,largest wrong-side Yes minus No margin,3275,,,0.0,,,9.33934211730957
+SR-ATAD5_E_s202_r5_n64_t5_correct,SR-ATAD5,E,202,5,largest wrong-side Yes minus No margin,6980,,,0.0,,,10.563108444213867
+SR-ATAD5_E_s101_r8_n64_t5_correct,SR-ATAD5,E,101,8,largest wrong-side Yes minus No margin,4653,,,0.0,,,12.510686874389648
+SR-ATAD5_E_s101_r9_n64_t5_correct,SR-ATAD5,E,101,9,largest wrong-side Yes minus No margin,2861,,,0.0,,,11.50168228149414
+SR-ATAD5_E_s101_r7_n64_t5_correct,SR-ATAD5,E,101,7,largest wrong-side Yes minus No margin,2803,,,0.0,,,20.57140350341797
+SR-ATAD5_E_s202_r8_n64_t5_correct,SR-ATAD5,E,202,8,largest wrong-side Yes minus No margin,4753,,,0.0,,,4.931762218475342
+SR-ATAD5_E_s303_r6_n64_t5_correct,SR-ATAD5,E,303,6,largest wrong-side Yes minus No margin,4978,,,0.0,,,4.692256927490234
+SR-ATAD5_E_s101_r5_n64_t5_correct,SR-ATAD5,E,101,5,largest wrong-side Yes minus No margin,4653,,,0.0,,,5.0704522132873535
+SR-ATAD5_E_s303_r5_n64_t5_correct,SR-ATAD5,E,303,5,largest wrong-side Yes minus No margin,4150,,,0.0,,,18.359189987182617
+SR-ATAD5_E_s202_r9_n64_t5_correct,SR-ATAD5,E,202,9,largest wrong-side Yes minus No margin,3708,,,0.0,,,4.959714889526367
+SR-ATAD5_E_s303_r9_n64_t5_correct,SR-ATAD5,E,303,9,largest wrong-side Yes minus No margin,1231,,,0.0,,,14.94534969329834
+SR-ATAD5_E_s303_r8_n64_t5_correct,SR-ATAD5,E,303,8,largest wrong-side Yes minus No margin,5988,,,0.0,,,19.2280216217041
+SR-ATAD5_E_s303_r7_n64_t5_correct,SR-ATAD5,E,303,7,largest wrong-side Yes minus No margin,2184,,,0.0,,,6.994503498077393
+SR-ATAD5_E_s202_r6_n64_t5_correct,SR-ATAD5,E,202,6,largest wrong-side Yes minus No margin,7346,,,0.0,,,12.259836196899414
+SR-ATAD5_E_s101_r6_n64_t5_correct,SR-ATAD5,E,101,6,largest wrong-side Yes minus No margin,7238,,,0.0,,,10.02207088470459
+SR-HSE_B_s202_r8_n64_t7_correct,SR-HSE,B,202,8,largest wrong-side Yes minus No margin,4313,,,0.0,,,18.563106536865234
+SR-HSE_B_s303_r7_n64_t7_correct,SR-HSE,B,303,7,largest wrong-side Yes minus No margin,3964,,,0.0,,,2.654676675796509
+SR-HSE_B_s101_r8_n64_t7_correct,SR-HSE,B,101,8,largest wrong-side Yes minus No margin,2015,,,0.0,,,4.493695259094238
+SR-HSE_B_s202_r7_n64_t7_correct,SR-HSE,B,202,7,largest wrong-side Yes minus No margin,1891,,,0.0,,,11.762331008911133
+SR-HSE_B_s303_r5_n64_t7_correct,SR-HSE,B,303,5,largest wrong-side Yes minus No margin,5964,,,0.0,,,5.0282816886901855
+SR-HSE_B_s202_r6_n64_t7_correct,SR-HSE,B,202,6,largest wrong-side Yes minus No margin,4313,,,0.0,,,5.302606105804443
+SR-HSE_B_s202_r5_n64_t7_correct,SR-HSE,B,202,5,largest wrong-side Yes minus No margin,4313,,,0.0,,,4.260464668273926
+SR-HSE_B_s101_r6_n64_t7_correct,SR-HSE,B,101,6,largest wrong-side Yes minus No margin,7691,,,0.0,,,5.915148735046387
+SR-HSE_B_s303_r6_n64_t7_correct,SR-HSE,B,303,6,largest wrong-side Yes minus No margin,2158,,,0.0,,,21.404346466064453
+SR-HSE_B_s303_r8_n64_t7_correct,SR-HSE,B,303,8,largest wrong-side Yes minus No margin,337,,,0.0,,,7.202096462249756
+SR-HSE_B_s101_r7_n64_t7_correct,SR-HSE,B,101,7,largest wrong-side Yes minus No margin,2015,,,0.0,,,11.015714645385742
+SR-HSE_B_s202_r9_n64_t7_correct,SR-HSE,B,202,9,largest wrong-side Yes minus No margin,4313,,,0.0,,,8.359847068786621
+SR-HSE_B_s303_r9_n64_t7_correct,SR-HSE,B,303,9,largest wrong-side Yes minus No margin,5001,,,0.0,,,5.003042221069336
+SR-HSE_B_s101_r9_n64_t7_correct,SR-HSE,B,101,9,largest wrong-side Yes minus No margin,2282,,,0.0,,,5.23840856552124
+SR-HSE_B_s101_r5_n64_t7_correct,SR-HSE,B,101,5,largest wrong-side Yes minus No margin,4675,,,0.0,,,6.685700416564941
+SR-HSE_E_s101_r5_n64_t5_correct,SR-HSE,E,101,5,largest wrong-side Yes minus No margin,7042,,,0.0,,,14.706941604614258
+SR-HSE_E_s101_r9_n64_t5_correct,SR-HSE,E,101,9,largest wrong-side Yes minus No margin,2282,,,0.0,,,5.160614967346191
+SR-HSE_E_s303_r9_n64_t5_correct,SR-HSE,E,303,9,largest wrong-side Yes minus No margin,3789,,,0.0,,,9.41612434387207
+SR-HSE_E_s303_r7_n64_t5_correct,SR-HSE,E,303,7,largest wrong-side Yes minus No margin,513,,,0.0,,,3.3969106674194336
+SR-HSE_E_s202_r8_n64_t5_correct,SR-HSE,E,202,8,largest wrong-side Yes minus No margin,4313,,,0.0,,,7.6937127113342285
+SR-HSE_E_s303_r6_n64_t5_correct,SR-HSE,E,303,6,largest wrong-side Yes minus No margin,6892,,,0.0,,,21.80012321472168
+SR-HSE_E_s101_r7_n64_t5_correct,SR-HSE,E,101,7,largest wrong-side Yes minus No margin,3861,,,0.0,,,11.641437530517578
+SR-HSE_E_s202_r5_n64_t5_correct,SR-HSE,E,202,5,largest wrong-side Yes minus No margin,3128,,,0.0,,,6.827031135559082
+SR-HSE_E_s202_r7_n64_t5_correct,SR-HSE,E,202,7,largest wrong-side Yes minus No margin,5285,,,0.0,,,23.644624710083008
+SR-HSE_E_s101_r6_n64_t5_correct,SR-HSE,E,101,6,largest wrong-side Yes minus No margin,3497,,,0.0,,,7.00491189956665
+SR-HSE_E_s303_r8_n64_t5_correct,SR-HSE,E,303,8,largest wrong-side Yes minus No margin,5001,,,0.0,,,7.028867721557617
+SR-HSE_E_s202_r6_n64_t5_correct,SR-HSE,E,202,6,largest wrong-side Yes minus No margin,4313,,,0.0,,,5.27908992767334
+SR-HSE_E_s202_r9_n64_t5_correct,SR-HSE,E,202,9,largest wrong-side Yes minus No margin,4313,,,0.0,,,9.246438026428223
+SR-HSE_E_s303_r5_n64_t5_correct,SR-HSE,E,303,5,largest wrong-side Yes minus No margin,55,,,0.0,,,6.730870246887207
+SR-HSE_E_s101_r8_n64_t5_correct,SR-HSE,E,101,8,largest wrong-side Yes minus No margin,2015,,,0.0,,,5.957910060882568
+SR-MMP_B_s101_r6_n64_t7_correct,SR-MMP,B,101,6,largest wrong-side Yes minus No margin,5835,,,1.0,,,-6.501684188842773
+SR-MMP_B_s303_r6_n64_t7_correct,SR-MMP,B,303,6,largest wrong-side Yes minus No margin,2673,,,0.0,,,7.434530258178711
+SR-MMP_B_s202_r9_n64_t7_correct,SR-MMP,B,202,9,largest wrong-side Yes minus No margin,4358,,,0.0,,,4.876640796661377
+SR-MMP_B_s101_r5_n64_t7_correct,SR-MMP,B,101,5,largest wrong-side Yes minus No margin,1535,,,0.0,,,6.462008953094482
+SR-MMP_B_s101_r7_n64_t7_correct,SR-MMP,B,101,7,largest wrong-side Yes minus No margin,6628,,,0.0,,,8.204718589782715
+SR-MMP_B_s303_r8_n64_t7_correct,SR-MMP,B,303,8,largest wrong-side Yes minus No margin,3789,,,0.0,,,4.344971179962158
+SR-MMP_B_s202_r8_n64_t7_correct,SR-MMP,B,202,8,largest wrong-side Yes minus No margin,1759,,,0.0,,,7.295631408691406
+SR-MMP_B_s202_r7_n64_t7_correct,SR-MMP,B,202,7,largest wrong-side Yes minus No margin,4358,,,0.0,,,9.322469711303711
+SR-MMP_B_s101_r8_n64_t7_correct,SR-MMP,B,101,8,largest wrong-side Yes minus No margin,5643,,,0.0,,,17.245798110961914
+SR-MMP_B_s202_r6_n64_t7_correct,SR-MMP,B,202,6,largest wrong-side Yes minus No margin,4228,,,0.0,,,6.674205303192139
+SR-MMP_B_s202_r5_n64_t7_correct,SR-MMP,B,202,5,largest wrong-side Yes minus No margin,4397,,,0.0,,,4.145394325256348
+SR-MMP_B_s303_r9_n64_t7_correct,SR-MMP,B,303,9,largest wrong-side Yes minus No margin,2673,,,0.0,,,6.372643947601318
+SR-MMP_B_s303_r7_n64_t7_correct,SR-MMP,B,303,7,largest wrong-side Yes minus No margin,4669,,,1.0,,,-3.800424098968506
+SR-MMP_B_s101_r9_n64_t7_correct,SR-MMP,B,101,9,largest wrong-side Yes minus No margin,6817,,,0.0,,,9.610986709594727
+SR-MMP_B_s303_r5_n64_t7_correct,SR-MMP,B,303,5,largest wrong-side Yes minus No margin,7409,,,0.0,,,4.669753551483154
+SR-MMP_E_s101_r5_n64_t5_correct,SR-MMP,E,101,5,largest wrong-side Yes minus No margin,5832,,,0.0,,,20.867637634277344
+SR-MMP_E_s202_r6_n64_t5_correct,SR-MMP,E,202,6,largest wrong-side Yes minus No margin,1875,,,0.0,,,9.003256797790527
+SR-MMP_E_s101_r9_n64_t5_correct,SR-MMP,E,101,9,largest wrong-side Yes minus No margin,6628,,,0.0,,,10.199810981750488
+SR-MMP_E_s303_r9_n64_t5_correct,SR-MMP,E,303,9,largest wrong-side Yes minus No margin,2673,,,0.0,,,5.97596549987793
+SR-MMP_E_s303_r6_n64_t5_correct,SR-MMP,E,303,6,largest wrong-side Yes minus No margin,2673,,,0.0,,,10.210494995117188
+SR-MMP_E_s202_r5_n64_t5_correct,SR-MMP,E,202,5,largest wrong-side Yes minus No margin,4260,,,0.0,,,4.916062355041504
+SR-MMP_E_s303_r5_n64_t5_correct,SR-MMP,E,303,5,largest wrong-side Yes minus No margin,4601,,,0.0,,,10.964910507202148
+SR-MMP_E_s303_r7_n64_t5_correct,SR-MMP,E,303,7,largest wrong-side Yes minus No margin,4669,,,1.0,,,-5.069333553314209
+SR-MMP_E_s202_r7_n64_t5_correct,SR-MMP,E,202,7,largest wrong-side Yes minus No margin,4358,,,0.0,,,7.852312088012695
+SR-MMP_E_s303_r8_n64_t5_correct,SR-MMP,E,303,8,largest wrong-side Yes minus No margin,3300,,,0.0,,,7.466283321380615
+SR-MMP_E_s101_r6_n64_t5_correct,SR-MMP,E,101,6,largest wrong-side Yes minus No margin,3959,,,0.0,,,8.230120658874512
+SR-MMP_E_s202_r8_n64_t5_correct,SR-MMP,E,202,8,largest wrong-side Yes minus No margin,4260,,,0.0,,,8.076833724975586
+SR-MMP_E_s101_r8_n64_t5_correct,SR-MMP,E,101,8,largest wrong-side Yes minus No margin,4406,,,0.0,,,16.356725692749023
+SR-MMP_E_s202_r9_n64_t5_correct,SR-MMP,E,202,9,largest wrong-side Yes minus No margin,4358,,,0.0,,,5.5905070304870605
+SR-MMP_E_s101_r7_n64_t5_correct,SR-MMP,E,101,7,largest wrong-side Yes minus No margin,1535,,,0.0,,,7.9055023193359375
+SR-p53_B_s303_r9_n64_t7_correct,SR-p53,B,303,9,largest wrong-side Yes minus No margin,2958,,,0.0,,,4.721945285797119
+SR-p53_B_s303_r8_n64_t7_correct,SR-p53,B,303,8,largest wrong-side Yes minus No margin,3379,,,0.0,,,14.843210220336914
+SR-p53_B_s202_r6_n64_t7_correct,SR-p53,B,202,6,largest wrong-side Yes minus No margin,6980,,,0.0,,,10.986244201660156
+SR-p53_B_s101_r9_n64_t7_correct,SR-p53,B,101,9,largest wrong-side Yes minus No margin,3086,,,0.0,,,12.295774459838867
+SR-p53_B_s101_r5_n64_t7_correct,SR-p53,B,101,5,largest wrong-side Yes minus No margin,4406,,,0.0,,,6.31796932220459
+SR-p53_B_s101_r6_n64_t7_correct,SR-p53,B,101,6,largest wrong-side Yes minus No margin,4406,,,0.0,,,20.257274627685547
+SR-p53_B_s303_r5_n64_t7_correct,SR-p53,B,303,5,largest wrong-side Yes minus No margin,1964,,,0.0,,,19.624296188354492
+SR-p53_B_s202_r7_n64_t7_correct,SR-p53,B,202,7,largest wrong-side Yes minus No margin,6127,,,0.0,,,4.855868816375732
+SR-p53_B_s202_r8_n64_t7_correct,SR-p53,B,202,8,largest wrong-side Yes minus No margin,5235,,,0.0,,,5.446313858032227
+SR-p53_B_s202_r5_n64_t7_correct,SR-p53,B,202,5,largest wrong-side Yes minus No margin,5603,,,0.0,,,2.8138084411621094
+SR-p53_B_s101_r8_n64_t7_correct,SR-p53,B,101,8,largest wrong-side Yes minus No margin,4406,,,0.0,,,5.940138816833496
+SR-p53_B_s202_r9_n64_t7_correct,SR-p53,B,202,9,largest wrong-side Yes minus No margin,4753,,,0.0,,,3.7311697006225586
+SR-p53_B_s303_r7_n64_t7_correct,SR-p53,B,303,7,largest wrong-side Yes minus No margin,6325,,,0.0,,,17.229995727539062
+SR-p53_B_s303_r6_n64_t7_correct,SR-p53,B,303,6,largest wrong-side Yes minus No margin,3356,,,0.0,,,10.025140762329102
+SR-p53_B_s101_r7_n64_t7_correct,SR-p53,B,101,7,largest wrong-side Yes minus No margin,6045,,,0.0,,,6.793749809265137
+SR-p53_E_s303_r6_n64_t5_correct,SR-p53,E,303,6,largest wrong-side Yes minus No margin,3356,,,0.0,,,16.268342971801758
+SR-p53_E_s202_r9_n64_t5_correct,SR-p53,E,202,9,largest wrong-side Yes minus No margin,1224,,,0.0,,,5.662347793579102
+SR-p53_E_s101_r5_n64_t5_correct,SR-p53,E,101,5,largest wrong-side Yes minus No margin,4406,,,0.0,,,9.449995040893555
+SR-p53_E_s202_r8_n64_t5_correct,SR-p53,E,202,8,largest wrong-side Yes minus No margin,3735,,,0.0,,,19.471237182617188
+SR-p53_E_s101_r9_n64_t5_correct,SR-p53,E,101,9,largest wrong-side Yes minus No margin,6636,,,0.0,,,18.101459503173828
+SR-p53_E_s303_r9_n64_t5_correct,SR-p53,E,303,9,largest wrong-side Yes minus No margin,2958,,,0.0,,,4.392778396606445
+SR-p53_E_s303_r5_n64_t5_correct,SR-p53,E,303,5,largest wrong-side Yes minus No margin,7249,,,0.0,,,19.166156768798828
+SR-p53_E_s101_r6_n64_t5_correct,SR-p53,E,101,6,largest wrong-side Yes minus No margin,2015,,,0.0,,,8.891823768615723
+SR-p53_E_s202_r6_n64_t5_correct,SR-p53,E,202,6,largest wrong-side Yes minus No margin,6980,,,0.0,,,11.194311141967773
+SR-p53_E_s101_r7_n64_t5_correct,SR-p53,E,101,7,largest wrong-side Yes minus No margin,5265,,,0.0,,,16.965999603271484
+SR-p53_E_s202_r5_n64_t5_correct,SR-p53,E,202,5,largest wrong-side Yes minus No margin,4720,,,1.0,,,-4.313476085662842
+SR-p53_E_s303_r7_n64_t5_correct,SR-p53,E,303,7,largest wrong-side Yes minus No margin,3680,,,0.0,,,15.451581954956055
+SR-p53_E_s202_r7_n64_t5_correct,SR-p53,E,202,7,largest wrong-side Yes minus No margin,7830,,,0.0,,,16.513996124267578
+SR-p53_E_s101_r8_n64_t5_correct,SR-p53,E,101,8,largest wrong-side Yes minus No margin,2440,,,0.0,,,7.941535472869873
+SR-p53_E_s303_r8_n64_t5_correct,SR-p53,E,303,8,largest wrong-side Yes minus No margin,3379,,,0.0,,,20.683425903320312

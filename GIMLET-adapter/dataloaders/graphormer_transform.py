@@ -72,7 +72,7 @@ def graphormer_data_transform(item,rich_features=False):
     return item_new
 
 
-def graphormer_data_transform_tensor(item,rich_features=False):
+def graphormer_data_transform_tensor(item,rich_features=False, max_hops=None):
     if 'node_feat' in item and 'edge_feat' in item:
         edge_attr, edge_index, x = item['edge_feat'].long(), item['edge_index'].long(), item['node_feat'].long()
     elif hasattr(item, 'x') and hasattr(item, 'edge_attr'):
@@ -102,7 +102,11 @@ def graphormer_data_transform_tensor(item,rich_features=False):
 
     shortest_path_result, path = algos.floyd_warshall(adj.numpy())
     max_dist = np.amax(shortest_path_result)
-    edge_input = algos.gen_edge_input(max_dist, path, attn_edge_type.numpy())
+    if max_hops is not None:
+        from .algos_limited import gen_edge_input
+        edge_input = gen_edge_input(min(max_dist, max_hops), path, attn_edge_type.numpy())
+    else:
+        edge_input = algos.gen_edge_input(max_dist, path, attn_edge_type.numpy())
     spatial_pos = torch.from_numpy((shortest_path_result)).long()
     attn_bias = torch.zeros([N + 1, N + 1], dtype=torch.float)  # with graph token
 

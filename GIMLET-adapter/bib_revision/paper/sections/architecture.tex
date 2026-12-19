@@ -1,0 +1,63 @@
+\subsection{Graph--Text Adapter}
+To adapt the pretrained graph--text representations to each downstream task, we insert a bottleneck adapter after the self-attention and feed-forward operations of each encoder layer. Let $h_i^{(l)}\in\mathbb{R}^{d_h}$ denote the representation of the $i$-th token at layer $l$ before adaptation. The updated representation is given by
+\begin{equation}
+\begin{aligned}
+ z_i^{(l)} &= \operatorname{ReLU}\bigl(\operatorname{LayerNorm}(h_i^{(l)})W_D^{(l)}\bigr),\\
+ \hat h_i^{(l)} &= h_i^{(l)}+z_i^{(l)}W_U^{(l)},
+\end{aligned}
+\label{eq:adapter}
+\end{equation}
+where $W_D^{(l)}$ and $W_U^{(l)}$ denote the down-projection and up-projection, respectively. The hidden dimension $d_h$ is 512 and the bottleneck dimension is 64. The up-projection is initialized to zero, such that the adapter initially preserves the pretrained representations. Graph and text tokens share the same adapter within each layer, while different layers employ independent adapters. The six adapters contain 402\,816 parameters in total.
+
+\subsection{Graph Expert Module}
+The graph expert module (GEM) gives molecular and instruction tokens distinct query, key, value and feed-forward matrices. Both token types still participate in the same attention operation.
+
+Let $H = [H^g; H^t] \in \mathbb{R}^{(N+m)\times d_h}$ denote the concatenation of the graph representations $H^g$ and the textual representations $H^t$. We use $\mathcal{I}_g$ and $\mathcal{I}_t$ to denote the index sets of graph and text tokens, respectively. After layer normalization, the query, key, and value of each token are computed using modality-specific projection matrices as follows.
+\begin{equation}
+(q_i,k_i,v_i) =
+\begin{cases}
+\bigl(\tilde{h}_iW_g^Q,\ \tilde{h}_iW_g^K,\ \tilde{h}_iW_g^V\bigr), & i \in \mathcal{I}_g,\\
+\bigl(\tilde{h}_iW_t^Q,\ \tilde{h}_iW_t^K,\ \tilde{h}_iW_t^V\bigr), & i \in \mathcal{I}_t.
+\end{cases}
+\end{equation}
+Here, $\{W_s^Q,W_s^K,W_s^V\}_{s\in\{g,t\}}$ are modality-specific projection matrices for graph and text tokens. The resulting queries, keys, and values are concatenated and processed through standard multi-head self-attention. Consequently, graph and text tokens retain modality-specific projections while still attending to one another in a shared attention space.
+
+Similarly, each modality employs an independent FFN. In each of the six layers, we initialize the graph and text QKV projections and both FFN weight matrices from their pretrained counterparts. During fine-tuning, we update the graph-specific parameters while freezing the corresponding text parameters. The attention output projection remains shared and frozen.
+
+\subsection{Layer-wise masking}
+The pretrained graph--text Transformer uses different attention biases for different types of token pairs. For graph--graph pairs, the base structural bias of the pretrained Graphormer-style encoder \citep{ying2021,zhao2023} is given by
+\begin{equation}
+b_{ij}^{\mathrm{GG}} = b_{\mathrm{POS}(i,j)}^D +
+  \underset{k\in\mathrm{SP}(i,j)}{\operatorname{Mean}}\, b_{e_k}^{E},
+\end{equation}
+where $b^D$ denotes the spatial position bias, $\mathrm{SP}(i,j)$ denotes the shortest path between graph nodes $i$ and $j$, and $b_{e_k}^{E}$ denotes the embedding of the $k$-th edge along that path. For text--text pairs, the model retains the T5 relative position bias \citep{raffel2020}, whereas graph--text and text--graph pairs use the cross-modal graph position bias from the pretrained graph--text model. We collectively denote these pair-dependent biases as $b_{ij}^{\mathrm{base}}$.
+
+In addition to these base biases, the pretrained model employs a unidirectional attention mask. Specifically, graph tokens are prevented from attending to text tokens, whereas text tokens can still attend to graph tokens. At fixed weights this constraint makes the graph representation independent of the prompt as long as all previous layers also enforce it.
+
+We vary the depth at which this restriction is lifted. Let $l \in \{1,\ldots,L\}$ denote the layer index, and let $L_{\mathrm{threshold}}$ denote the layer at which the constraint is removed. We define the layer-dependent mask bias as
+\begin{equation}
+m_{ij}^{(l)} =
+\begin{cases}
+-\infty, & i \in \mathcal{I}_g,\ j \in \mathcal{I}_t,\ l < L_{\mathrm{threshold}},\\
+0, & \text{otherwise},
+\end{cases}
+\end{equation}
+where $\mathcal{I}_g$ and $\mathcal{I}_t$ denote the index sets of graph and text tokens, respectively. Here, $i$ indexes the query token and $j$ indexes the key token. Therefore, in shallow layers, $m_{ij}^{(l)}=-\infty$ prevents a graph query from attending to a text key. In deeper layers, the mask is relaxed to zero, allowing bidirectional interaction between graph and text tokens.
+
+The final attention bias at layer $l$ is
+\begin{equation}
+\tilde{b}_{ij}^{(l)} = b_{ij}^{\mathrm{base}} + m_{ij}^{(l)}.
+\end{equation}
+The base term $b_{ij}^{\mathrm{base}}$ encodes the structural or positional relationship appropriate for each type of token pair, whereas $m_{ij}^{(l)} \in \{0,-\infty\}$ is a non-learnable mask bias that controls whether the corresponding attention connection is permitted. Thus, the layer-wise mask modifies only the cross-modal attention connectivity and does not alter the pretrained structural or positional biases.
+
+In our experiments, $L=6$. The adapter baseline retains the unidirectional mask throughout the encoder, corresponding to $L_{\mathrm{threshold}}=7$. For progressive masking, we set $L_{\mathrm{threshold}}=\lfloor 0.8L\rfloor+1=5$ before fine-tuning. Thus, graph tokens attend to text tokens only in the fifth and sixth layers. Padding positions remain masked in all layers.
+
+The distinction between the last two layers follows from the decoder input. All token representations at layer $l$ are computed from the outputs of layer $l-1$. A graph token that attends to the instruction in the fifth layer can therefore provide instruction-dependent information to a text token in the sixth layer. If the constraint were removed only in the final layer, there would be no subsequent encoder layer in which the updated graph representations could influence the text representations read by the decoder.
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.95\textwidth]{figures/architecture.pdf}
+\caption{Information flow for GIFT with the first opening at layer 5. Rows indicate queries and columns indicate keys. The mask diagrams describe non-padding tokens. A text query reads graph keys in both schedules. The decoder consumes final text states. The last graph update therefore has no subsequent opportunity to change a text state.}
+\label{fig:architecture}
+\end{figure*}

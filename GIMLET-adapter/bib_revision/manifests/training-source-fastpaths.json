@@ -1,0 +1,21 @@
+{
+  "bib_revision/run.py": "d9a9c89647624f34cdfb7997e4ad99489ca69695ebde9f2e2594746e5f7cad0e",
+  "bib_revision/variants.py": "00b387fe3a4a76759f83e3f19ca2ba76b51e66ad0add88ea793742718ee02691",
+  "bib_revision/tasks.py": "177a74880573f8e77271896842cdc89747554546a1419bc0dc3a93f4cb0e6bee",
+  "bib_revision/training.py": "1703f610262b380da1e2df052f8f1b945379e52d3204509f89543b28490f7898",
+  "bib_revision/metrics.py": "0764e7cd8986962c15cbbc57f56de028867d76f23b1824ffe807cb3db87aa04e",
+  "bib_revision/prepare.py": "c187ec4f13d57aff4529ee9a1cd8a3d48bac97910113da1d95a5c82b66285ee2",
+  "bib_revision/forest.py": "06ab67fe8e153f983f50201561f9c39bb12c7f3f353e029e0034efc62a8d60a1",
+  "downstream_test.py": "01ea95420108b4d53e65c7db739427334578b383d76df6a34e2e18d8f4de5a89",
+  "model/__init__.py": "af957ab1b5d8fa39cf7e33d4d5f2d496e32680d606e84bb6c0c1fc52e7a4528c",
+  "model/GIMLET/adapter.py": "271aa6fc9b38bb91d5005a0d56a728ac626c5cfa245c065820962bda3edfd843",
+  "model/GIMLET/GIMLETEncoderStack.py": "3fa77ed0b4c8896cd683128fa607f82bd1c08d1f8a3b8dad0e32d80fc9d6d4b0",
+  "model/GIMLET/GIMLETTransformerForConditionalGeneration.py": "ab098964ce14cf52181564846eb82d0caeb9efebcd902443eea92a627c40c2ad",
+  "model/GIMLET/GraphExpertEncoderLayer.py": "f196cd314dd72f53b3725f78d11d09e33b8a448b8681e55c548c94fbb1d9a1f4",
+  "model/graphormer/modules/graphormer_layers.py": "c3fbbcf039f47969a658e49fc46710410a78cb479caf6c3e06b55cc2dec229dd",
+  "dataloaders/graphormer_collator.py": "3e524a009e3886554a8f9cc94e6fa767d21d12e756fc7fe12a0d87bffe82f99a",
+  "dataloaders/graphormer_transform.py": "1ada2f5f889e6238c873097176b829c3ffe57107752c6ac8898451a2720e31f3",
+  "dataloaders/algos.pyx": "d6b1bb9850eec8edb2f267f9f88093b48ca7f8631516ee7e273323fc13e3d272",
+  "bib_revision/manifests/protocol.md": "dbc6eeb82cf842b01fdad79029c44ab192a2faa527ad6b7d00b03f818d42b635",
+  "dataloaders/algos_limited.pyx": "d32fe1860be5a5dd25c6625206a2fdc296c7eb9a993442f624004ff5363376cd"
+}

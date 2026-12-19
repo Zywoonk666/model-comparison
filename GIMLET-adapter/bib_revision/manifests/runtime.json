@@ -1,0 +1,115 @@
+{
+  "python": "3.9.7",
+  "packages": {
+    "torch": "2.0.0",
+    "transformers": "4.28.1",
+    "tokenizers": "0.13.3",
+    "huggingface-hub": "0.16.4",
+    "torch-geometric": "1.7.2",
+    "torch-scatter": "2.1.2+pt20cpu",
+    "torch-sparse": "0.6.18+pt20cpu",
+    "torch-cluster": "1.6.3+pt20cpu",
+    "torch-spline-conv": "1.2.2+pt20cpu",
+    "ogb": "1.3.6",
+    "rdkit": "2023.9.6",
+    "numpy": "1.20.3",
+    "pandas": "1.3.4",
+    "scipy": "1.7.1",
+    "scikit-learn": "0.24.2",
+    "Cython": "0.29.24",
+    "matplotlib": "3.4.3",
+    "pyarrow": "14.0.2",
+    "sentencepiece": "0.2.0",
+    "commentjson": "0.9.0"
+  },
+  "torch_build": "2.0.0+cu117",
+  "torch_cuda": "11.7",
+  "platform": "Linux-5.4.0-164-generic-x86_64-with-glibc2.31",
+  "xelatex": "XeTeX 3.14159265-2.6-0.999991 (TeX Live 2019/Debian)",
+  "processed": {
+    "freesolv": {
+      "pre_transform.pt": {
+        "bytes": 443,
+        "sha256": "279a6ecff894ab1eac74b52ab15ed28715a410c54c0c74f66f7585636fe6731d"
+      },
+      "rich_data_ogb_encoding.pt": {
+        "bytes": 880944,
+        "sha256": "be2964aa36a3e15db2c95a646c523713578003cc3722a9d7fea9409cc308ec3f"
+      },
+      "pre_filter.pt": {
+        "bytes": 437,
+        "sha256": "183e4139ad6d0371ab13c43c53b0360599ba9a6dcd8bf6b82e8977f769798f69"
+      }
+    },
+    "esol": {
+      "pre_transform.pt": {
+        "bytes": 443,
+        "sha256": "279a6ecff894ab1eac74b52ab15ed28715a410c54c0c74f66f7585636fe6731d"
+      },
+      "rich_data_ogb_encoding.pt": {
+        "bytes": 2402480,
+        "sha256": "a11c084912fd6c4313be6ee16bd3f74f243cc7f8207705007922b1a72aca767d"
+      },
+      "pre_filter.pt": {
+        "bytes": 437,
+        "sha256": "183e4139ad6d0371ab13c43c53b0360599ba9a6dcd8bf6b82e8977f769798f69"
+      }
+    },
+    "bbbp": {
+      "pre_transform.pt": {
+        "bytes": 443,
+        "sha256": "279a6ecff894ab1eac74b52ab15ed28715a410c54c0c74f66f7585636fe6731d"
+      },
+      "rich_data_ogb_encoding.pt": {
+        "bytes": 7984304,
+        "sha256": "1742afa94797e8f51c1b953e24e746dd1aa07cd78dd4b8b8827994d6f2eec924"
+      },
+      "pre_filter.pt": {
+        "bytes": 437,
+        "sha256": "183e4139ad6d0371ab13c43c53b0360599ba9a6dcd8bf6b82e8977f769798f69"
+      }
+    },
+    "bace": {
+      "pre_transform.pt": {
+        "bytes": 443,
+        "sha256": "279a6ecff894ab1eac74b52ab15ed28715a410c54c0c74f66f7585636fe6731d"
+      },
+      "rich_data_ogb_encoding.pt": {
+        "bytes": 8357872,
+        "sha256": "544d11262bf6e7721e12236a8feddbb8a1a688402b8c6fefd75be14fa6b0e05f"
+      },
+      "pre_filter.pt": {
+        "bytes": 437,
+        "sha256": "183e4139ad6d0371ab13c43c53b0360599ba9a6dcd8bf6b82e8977f769798f69"
+      }
+    },
+    "hiv": {
+      "pre_transform.pt": {
+        "bytes": 443,
+        "sha256": "279a6ecff894ab1eac74b52ab15ed28715a410c54c0c74f66f7585636fe6731d"
+      },
+      "rich_data_ogb_encoding.pt": {
+        "bytes": 170003120,
+        "sha256": "57a141e5a9016914c7b2ca006e95d14199c77701d29af630e393b9c57365cb36"
+      },
+      "pre_filter.pt": {
+        "bytes": 437,
+        "sha256": "183e4139ad6d0371ab13c43c53b0360599ba9a6dcd8bf6b82e8977f769798f69"
+      }
+    },
+    "tox21": {
+      "pre_transform.pt": {
+        "bytes": 443,
+        "sha256": "279a6ecff894ab1eac74b52ab15ed28715a410c54c0c74f66f7585636fe6731d"
+      },
+      "rich_data_ogb_encoding.pt": {
+        "bytes": 23609392,
+        "sha256": "3019a9f04c050b9bd7c13e7175852eae379d5f35df629e71db003eaf4e12d22a"
+      },
+      "pre_filter.pt": {
+        "bytes": 437,
+        "sha256": "183e4139ad6d0371ab13c43c53b0360599ba9a6dcd8bf6b82e8977f769798f69"
+      }
+    }
+  }
+}

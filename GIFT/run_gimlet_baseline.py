@@ -74,6 +74,9 @@ def prepare(args):
             command += ["--comparison_tasks"] + [str(task) for task in expected_tasks]
         if args.variant in ("gimlet_adapter", "gift_adapter"):
             command += ["--adapter_dim", str(args.adapter_dim)]
+        if args.variant == 'gimlet_adapter':
+            command += ['--' + flag for flag in ('use_ot_alignment', 'use_graph_expert', 'use_progressive_mask')
+                        if getattr(args, flag, False)]
         if is_gift:
             command += ["--alignment_mode", alignment_mode, "--use_projector", "True", "--use_ot_alignment", "True",
                         "--use_progressive_mask", "True", "--use_graph_expert", "True",
@@ -108,6 +111,9 @@ def main():
     parser.add_argument("--comparison_tasks", type=int, nargs="+",
                         help="Run these manifest properties in an independent process")
     parser.add_argument("--paired_scoring", action="store_true")
+    parser.add_argument("--use_ot_alignment", action="store_true")
+    parser.add_argument("--use_graph_expert", action="store_true")
+    parser.add_argument("--use_progressive_mask", action="store_true")
     parser.add_argument("--alignment_mode", choices=["sinkhorn", "broadcast", "fixed_mix", "learned_mix"], default="sinkhorn")
     parser.add_argument("--adapter_dim", type=int, default=int(os.environ.get("ADAPTER_DIM", "64")))
     parser.add_argument("--dry_run", action="store_true")

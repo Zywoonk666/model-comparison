@@ -1,5 +1,7 @@
 # GIMLET + bottleneck Adapter
 
+The BiB revision uses the named-assay and matched-budget protocol in [the reproduction guide](bib_revision/README_reproduce.md). The comparison commands below describe the earlier sampling/metric protocol. Its exact source snapshot accompanies the historical five-seed archive.
+
 This worktree adds one residual bottleneck Adapter after each joint GIMLET
 encoder block (self-attention and FFN), before graph/text states are split.
 Within a layer, all graph and text tokens use the same Adapter. Each layer
@@ -93,3 +95,32 @@ It uses synthetic inputs and a tiny local checkpoint. Only unused baseline
 imports (GIN, KVPLM, MoMu, LLM) are replaced in the test; the GIMLET graph
 embedding, T5 encoder/decoder, Adapter, and model-loading code are exercised.
 This does not run a full MoleculeNet experiment.
+
+## GIFT modules and cumulative ablation
+
+The comparison launcher and `downstream_test.py` accept three independent
+flags. All three are off by default for the native pretrained checkpoint.
+
+- `--use_ot_alignment` adds a Sinkhorn-weighted text message to each graph
+  position immediately before every encoder block. Padded positions carry zero
+  transport mass. The virtual graph token participates in the transport.
+- `--use_graph_expert` initializes separate graph and text Q/K/V projections
+  and FFNs from each pretrained T5 block. Both streams use joint attention,
+  a shared output projection, and the existing post-block adapter. During
+  adapter tuning the graph-specific Q/K/V and FFN train at 0.01 times the
+  head/adapter learning rate, following GIFT.
+- `--use_progressive_mask` relaxes the graph-query/text-key mask after
+  `int(0.8 * num_layers)` blocks. With the six-layer checkpoint, blocks 1–4
+  mask that direction and blocks 5–6 allow it. Disabling this flag keeps all
+  six blocks on the original mask. Padding masks apply at every depth.
+
+For example, run the all-on BACE arm with the existing protocol and a fresh
+output directory:
+
+```bash
+bash run_experiments.sh --datasets bace --runseed 6 --use_ot_alignment \
+    --use_graph_expert --use_progressive_mask --output_dir cache/all_on_bace
+```
+
+The six-dataset comparison with the original GIMLET baseline is in the
+[seed 6 test results](research-results/README.md).

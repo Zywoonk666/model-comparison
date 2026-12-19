@@ -9,6 +9,8 @@ from transformers.modeling_outputs import (
 )
 from model.graphormer.modules.graphormer_graph_encoder import GraphEncoder
 from .adapter import BottleneckAdapter
+from .GraphExpertEncoderLayer import GraphExpertEncoderLayer
+from .optimal_transport import compute_optimal_transport_plan
 
 logger = logging.get_logger(__name__)
 
@@ -59,6 +61,22 @@ class GIMLETEncoderStack(T5Stack):
             for _ in self.block
         ]) if adapter_dim else nn.ModuleList()
 
+        self.use_ot_alignment = getattr(config, 'use_ot_alignment', False)
+        self.use_progressive_mask = getattr(config, 'use_progressive_mask', False)
+        self.open_layers = getattr(config, 'open_layers', None)
+        self.use_graph_expert = False
+        if getattr(config, 'use_graph_expert', False):
+            self.enable_graph_experts()
+
+    def enable_graph_experts(self):
+        # Keep the pretrained relative bias when replacing the first T5 block.
+        attention = self.block[0].layer[0].SelfAttention
+        self.relative_attention_bias = attention.relative_attention_bias
+        self.compute_text_bias = attention.compute_bias
+        with torch.random.fork_rng(devices=[]):
+            for i, block in enumerate(self.block):
+                self.block[i] = GraphExpertEncoderLayer.from_t5(block, self.config)
+        self.use_graph_expert = True
 
     def forward(
         self,
@@ -166,7 +184,8 @@ class GIMLETEncoderStack(T5Stack):
         hidden_states = self.dropout(inputs_embeds)
 
         # construct position_bias for T5, where graph tokens are all treated as a special distance to each text token
-        position_bias=self.block[0].layer[0].SelfAttention.compute_bias(hidden_states.shape[1], hidden_states.shape[1], device=hidden_states.device)
+        compute_bias = self.compute_text_bias if self.use_graph_expert else self.block[0].layer[0].SelfAttention.compute_bias
+        position_bias=compute_bias(hidden_states.shape[1], hidden_states.shape[1], device=hidden_states.device)
         position_embedding_graph_spaned=self.position_embedding_graph(
             torch.zeros(1,hidden_states.shape[1],hidden_state_graph.shape[0]).long().to(self.position_embedding_graph.weight.device))\
             .transpose(3,1)
@@ -180,15 +199,20 @@ class GIMLETEncoderStack(T5Stack):
         position_bias_merged = position_bias_merged.repeat(attention_bias_graph_unimodel.shape[0], 1, 1, 1) #attention_bias_graph_unimodel.shape[0] is batch size
         position_bias_merged[:, :, 0:attention_bias_graph_unimodel.shape[2],
                             0:attention_bias_graph_unimodel.shape[3]] = attention_bias_graph_unimodel
+        graph_length = hidden_state_graph.shape[0]
+        open_layers = self.open_layers
+        if open_layers is None:
+            first = int(len(self.block) * 0.8) + 1 if self.use_progressive_mask else len(self.block) + 1
+            open_layers = range(first, len(self.block) + 1)
+        masked_bias = position_bias_merged
         if self.graph_encoder.args.maskt2g:
-            position_bias_merged[:,:,0:attention_bias_graph_unimodel.shape[2],attention_bias_graph_unimodel.shape[3]:]=float("-inf")
+            masked_bias = position_bias_merged.clone()
+            masked_bias[:, :, :graph_length, graph_length:] = float("-inf")
+        attention_mask_merged = torch.cat(
+            [attention_mask_graph.unsqueeze(1).unsqueeze(1), extended_attention_mask], 3)
 
         for i, (layer_module, past_key_value) in enumerate(zip(self.block, past_key_values)):
-
-            #Because hidden_state_graph size is length,batch,embedding_dim, need transpose before input to T5
-            # transpose to be consistant with the non-unimodel
-            # hidden_state_graph=hidden_state_graph.transpose(0,1)
-
+            current_bias = position_bias_merged if i + 1 in open_layers else masked_bias
             layer_head_mask = head_mask[i]
             cross_attn_layer_head_mask = cross_attn_head_mask[i]
             # Model parallel
@@ -212,57 +236,29 @@ class GIMLETEncoderStack(T5Stack):
             if output_hidden_states:
                 all_hidden_states = all_hidden_states + (hidden_states,)
 
+            hidden_states_graph_mapped = hidden_state_graph.transpose(0, 1)
+            if self.use_ot_alignment:
+                plan, _ = compute_optimal_transport_plan(
+                    hidden_states, hidden_states_graph_mapped,
+                    text_mask=attention_mask, graph_mask=~padding_mask_graph.bool())
+                values = hidden_states.masked_fill(~attention_mask.bool().unsqueeze(-1), 0)
+                hidden_states_graph_mapped = hidden_states_graph_mapped + plan.transpose(1, 2).bmm(values)
+            hidden_states_merged = torch.cat([hidden_states_graph_mapped, hidden_states], 1)
+
+            kwargs = dict(encoder_hidden_states=encoder_hidden_states,
+                          encoder_attention_mask=encoder_extended_attention_mask,
+                          encoder_decoder_position_bias=encoder_decoder_position_bias,
+                          layer_head_mask=layer_head_mask, cross_attn_layer_head_mask=cross_attn_layer_head_mask,
+                          past_key_value=past_key_value, use_cache=use_cache, output_attentions=output_attentions)
+            if self.use_graph_expert:
+                kwargs['graph_length'] = graph_length
             if self.gradient_checkpointing and self.training:
-                if use_cache:
-                    logger.warning(
-                        "`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`..."
-                    )
-                    use_cache = False
-
-                def create_custom_forward(module):
-                    def custom_forward(*inputs):
-                        return tuple(module(*inputs, use_cache, output_attentions))
-
-                    return custom_forward
-
-                layer_outputs = checkpoint(
-                    create_custom_forward(layer_module),
-                    hidden_states,
-                    extended_attention_mask,
-                    position_bias_merged,
-                    encoder_hidden_states,
-                    encoder_extended_attention_mask,
-                    encoder_decoder_position_bias,
-                    layer_head_mask,
-                    cross_attn_layer_head_mask,
-                    None,  # past_key_value is always None with gradient checkpointing
-                )
+                def run_block(states, bias, module=layer_module, options=kwargs):
+                    return module(states, position_bias=bias, **options)
+                layer_outputs = checkpoint(run_block, hidden_states_merged, current_bias + attention_mask_merged)
             else:
-                # transpose [length,batch,dim] to [batch,length,dim]
-                # if not self.graph_encoder.args.unimodel:
-                #     hidden_states_graph_mapped = (self.graph_projector(hidden_state_graph)).transpose(0, 1)
-                # else:
-                hidden_states_graph_mapped = hidden_state_graph.transpose(0, 1)
-
-                hidden_states_merged = torch.cat([hidden_states_graph_mapped, hidden_states], 1)
-                attention_mask_merged = torch.cat(
-                    [attention_mask_graph.unsqueeze(1).unsqueeze(1), extended_attention_mask], 3)
-
-
-
-                layer_outputs = layer_module(
-                    hidden_states_merged,
-                    # attention_mask=attention_mask_merged,
-                    position_bias=position_bias_merged + attention_mask_merged,
-                    encoder_hidden_states=encoder_hidden_states,
-                    encoder_attention_mask=encoder_extended_attention_mask,
-                    encoder_decoder_position_bias=encoder_decoder_position_bias,
-                    layer_head_mask=layer_head_mask,
-                    cross_attn_layer_head_mask=cross_attn_layer_head_mask,
-                    past_key_value=past_key_value,
-                    use_cache=use_cache,
-                    output_attentions=output_attentions,
-                )
+                layer_outputs = layer_module(hidden_states_merged, position_bias=current_bias + attention_mask_merged,
+                                             **kwargs)
 
             # layer_outputs is a tuple with:
             # hidden-states, key-value-states, (self-attention position bias), (self-attention weights), (cross-attention position bias), (cross-attention weights)

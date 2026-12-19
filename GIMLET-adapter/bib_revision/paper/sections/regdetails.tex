@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering\small
+\caption{Regression diagnostics under independent decoding.}\label{tab:regdetails}
+\begin{tabular}{lrrrrrrr}\toprule
+Dataset & Arm & RMSE & MAE & $R^2$ & Signed error & Residual SD & Failed (\%) \\
+\midrule
+FreeSolv & A & 7.666 & 6.250 & -1.874 & 4.400 & 6.252 & 0.0 \\
+FreeSolv & B & 4.090 & 2.535 & 0.211 & 1.260 & 3.816 & 0.0 \\
+FreeSolv & C & 4.109 & 2.576 & 0.201 & 1.486 & 3.804 & 0.0 \\
+FreeSolv & D & 3.771 & 2.330 & 0.323 & 1.111 & 3.556 & 0.0 \\
+FreeSolv & E & 4.024 & 2.499 & 0.236 & 1.314 & 3.750 & 0.0 \\
+FreeSolv & F & 3.951 & 2.379 & 0.263 & 1.181 & 3.724 & 0.0 \\
+FreeSolv & G & 7.270 & 6.007 & -1.524 & 4.186 & 5.877 & 0.0 \\
+FreeSolv & H & 5.001 & 3.353 & -0.187 & 3.020 & 4.000 & 0.0 \\
+ESOL & A & 4.979 & 3.516 & -7.220 & 2.947 & 4.029 & 0.0 \\
+ESOL & B & 1.767 & 1.048 & -1.861 & -0.197 & 1.715 & 0.0 \\
+ESOL & C & 1.206 & 0.930 & 0.521 & -0.279 & 1.159 & 0.0 \\
+ESOL & D & 1.189 & 0.922 & 0.527 & -0.279 & 1.150 & 0.0 \\
+ESOL & E & 1.223 & 0.933 & 0.506 & -0.306 & 1.171 & 0.0 \\
+ESOL & F & 1.263 & 0.966 & 0.481 & -0.357 & 1.188 & 0.0 \\
+ESOL & G & 5.156 & 2.911 & -8.218 & 2.260 & 4.641 & 0.0 \\
+ESOL & H & 1.753 & 1.386 & -0.025 & 0.587 & 1.603 & 0.0 \\
+\bottomrule\end{tabular}\par
+\tabnotes{Means across 15 fits. The numeric fallback uses each support mean. H directly returns a scalar. A negative signed error denotes underprediction.}
+\end{table*}

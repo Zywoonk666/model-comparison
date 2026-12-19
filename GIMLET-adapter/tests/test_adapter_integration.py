@@ -149,3 +149,69 @@ def test_pretrained_identity_training_and_checkpoint_reload(gimlet, tmp_path, mo
     restored_local = gimlet.get_model(args, graph_args, list(range(32))).eval()
     with torch.no_grad():
         assert torch.equal(adapted(**batch).logits, restored_local(**batch).logits)
+
+
+def test_gift_switches_layer_masks_and_reload(gimlet, tmp_path, monkeypatch):
+    import itertools
+    from transformers import BatchEncoding, T5Config
+
+    graph_args = gimlet.GIMLETConfig()
+    graph_args.transformer_backbone = "gimlet"
+    config = T5Config(vocab_size=32, d_model=16, d_kv=8, d_ff=32, num_layers=6,
+                      num_decoder_layers=1, num_heads=2, dropout_rate=0.,
+                      decoder_start_token_id=0, adapter_dim=4)
+    cls = gimlet.GraphT5TransformerForConditionalGeneration
+    path = tmp_path / "native"
+    cls(config, graph_args).save_pretrained(path)
+    graph = BatchEncoding(dict(
+        x=torch.tensor([[[2, 514], [3, 514], [0, 0]]]),
+        in_degree=torch.tensor([[2, 2, 0]]), out_degree=torch.tensor([[2, 2, 0]]),
+        attn_bias=torch.zeros(1, 4, 4), spatial_pos=torch.ones(1, 3, 3, dtype=torch.long),
+        attn_edge_type=torch.ones(1, 3, 3, 2, dtype=torch.long),
+        edge_input=torch.ones(1, 3, 3, 2, 2, dtype=torch.long)))
+    graph.attn_bias[:, :, -1] = -torch.inf
+    batch = dict(graph=graph, input_ids=torch.tensor([[2, 1, 0]]), attention_mask=torch.tensor([[1, 1, 0]]),
+                 labels=torch.tensor([[5, 1]]))
+    stack = importlib.import_module("model.GIMLET.GIMLETEncoderStack")
+    compute = stack.compute_optimal_transport_plan
+    plans = []
+
+    def record_plan(*args, **kwargs):
+        plan, costs = compute(*args, **kwargs)
+        assert plan[:, -1].count_nonzero() == plan[:, :, -1].count_nonzero() == 0
+        plans.append(plan)
+        return plan, costs
+
+    monkeypatch.setattr(stack, "compute_optimal_transport_plan", record_plan)
+    for ot, gem, progressive in itertools.product((False, True), repeat=3):
+        args = SimpleNamespace(transformer_backbone="gimlet", model_name_or_path=str(path),
+                               tokenizer_name=str(path), few_shot_fashion="adapter", adapter_dim=4,
+                               use_ot_alignment=ot, use_graph_expert=gem, use_progressive_mask=progressive)
+        model = gimlet.get_model(args, graph_args, range(32)).eval()
+        biases = []
+        hooks = [block.register_forward_pre_hook(
+            lambda _, inputs, kw: biases.append(kw["position_bias"]), with_kwargs=True)
+            for block in model.encoder.block]
+        plans.clear()
+        with torch.no_grad():
+            expected = model(**batch).logits
+        for hook in hooks:
+            hook.remove()
+        assert torch.isfinite(expected).all()
+        assert len(plans) == (6 if ot else 0)
+        assert len(biases) == len(model.encoder.adapters) == 6
+        for layer, bias in enumerate(biases):
+            gq_tk = bias[:, :, :3, 4:6]
+            assert torch.isneginf(gq_tk).all() if layer < 4 or not progressive else torch.isfinite(gq_tk).all()
+            assert torch.isfinite(bias[:, :, 4:6, :3]).all()
+            assert (bias[..., -1] < -1e9).all()
+            assert (bias[..., 3] < -1e9).all()
+        if gem:
+            assert all(torch.equal(b.attention.q_graph.weight, b.attention.q_text.weight) for b in model.encoder.block)
+        if ot and gem and progressive:
+            saved = tmp_path / "all"
+            model.save_pretrained(saved)
+            restored, info = cls.from_pretrained(saved, output_loading_info=True)
+            assert not info["missing_keys"] and not info["unexpected_keys"]
+            with torch.no_grad():
+                assert torch.equal(expected, restored.eval()(**batch).logits)

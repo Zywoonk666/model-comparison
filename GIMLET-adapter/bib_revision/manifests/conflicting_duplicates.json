@@ -1,0 +1,146 @@
+[
+  {
+    "dataset": "esol",
+    "task": "esol",
+    "molecule_id": 147,
+    "labels": [
+      -2.658,
+      -2.468
+    ]
+  },
+  {
+    "dataset": "esol",
+    "task": "esol",
+    "molecule_id": 213,
+    "labels": [
+      -1.74,
+      -1.64
+    ]
+  },
+  {
+    "dataset": "esol",
+    "task": "esol",
+    "molecule_id": 232,
+    "labels": [
+      -4.402,
+      -4.16
+    ]
+  },
+  {
+    "dataset": "esol",
+    "task": "esol",
+    "molecule_id": 233,
+    "labels": [
+      0.06,
+      1.09
+    ]
+  },
+  {
+    "dataset": "esol",
+    "task": "esol",
+    "molecule_id": 701,
+    "labels": [
+      -2.21,
+      -2.148
+    ]
+  },
+  {
+    "dataset": "esol",
+    "task": "esol",
+    "molecule_id": 703,
+    "labels": [
+      -1.26,
+      -1.22
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 16,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 98,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 124,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 172,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 263,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 280,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 301,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 321,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 322,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  },
+  {
+    "dataset": "bbbp",
+    "task": "bbbp",
+    "molecule_id": 566,
+    "labels": [
+      0.0,
+      1.0
+    ]
+  }
+]

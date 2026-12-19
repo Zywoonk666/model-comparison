@@ -1,0 +1,21 @@
+{
+  "haitengzhao/gimlet": {
+    "cache_revision": "dda4130774cc2ed02daf8cf65383d55241a22b22",
+    "files": {
+      "config.json": "76d8a3c0fa4ffcdd93222aa989517ac2d3b99872612fc0585025e3972d95b001",
+      "pytorch_model.bin": "d7e081be25379599645d22843caee9d717bdd2c762f7b604218278c61547ab68",
+      "generation_config.json": "7abe396b8c19215b2ea33c989332c8e6bd922b4715aaea9f92117ee4be98a969"
+    }
+  },
+  "t5-small": {
+    "cache_revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+    "files": {
+      "config.json": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1",
+      "tokenizer.json": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066",
+      "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "tokenizer_config.json": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+    }
+  },
+  "hardware": "NVIDIA GeForce RTX 4090, 24564 MiB, 535.129.03",
+  "head": "cffa90951d20f606d1d776b32a5cbb7135b2e0fd"
+}

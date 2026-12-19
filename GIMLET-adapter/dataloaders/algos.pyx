@@ -85,7 +85,7 @@ def gen_edge_input(max_dist, path, edge_feat):
                 continue
             path = [i] + get_all_edges(path_copy, i, j) + [j]
             num_path = len(path) - 1
-            for k in range(num_path):
+            for k in range(min(num_path, max_dist_copy)):
                 edge_fea_all[i, j, k, :] = edge_feat_copy[path[k], path[k+1], :]
 
     return edge_fea_all

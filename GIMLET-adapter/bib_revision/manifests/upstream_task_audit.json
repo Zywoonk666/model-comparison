@@ -1,0 +1,154 @@
+{
+  "ncats": "https://tripod.nih.gov/tox21/challenge/data.jsp",
+  "chembl_source_api": "https://www.ebi.ac.uk/chembl/api/data/source.json",
+  "chembl_assay_api": "https://www.ebi.ac.uk/chembl/api/data/assay.json",
+  "source_ids": [
+    7
+  ],
+  "prompt_sha256": "dbdbbcca3e7d9f918c9027f48cacbf7588d84abca04e6f526db6571b94d7ebe5",
+  "augmented_prompt_sha256": "f70c35a75cf21a2a5626e9834639e89d3e3b3d845bb9e4ac58f2d1ae5e77d364",
+  "public_tasks": 1036,
+  "tasks_with_reference_text": 1036,
+  "other_source_id_collisions": 12,
+  "endpoints": [
+    {
+      "task": "bace",
+      "ncats_pubchem_aid": null,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 1
+    },
+    {
+      "task": "bbbp",
+      "ncats_pubchem_aid": null,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "hiv",
+      "ncats_pubchem_aid": null,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 6
+    },
+    {
+      "task": "esol",
+      "ncats_pubchem_aid": null,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 2
+    },
+    {
+      "task": "freesolv",
+      "ncats_pubchem_aid": null,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "NR-AR",
+      "ncats_pubchem_aid": 743040,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "NR-AR-LBD",
+      "ncats_pubchem_aid": 743053,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "NR-ER",
+      "ncats_pubchem_aid": 743079,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 2
+    },
+    {
+      "task": "NR-ER-LBD",
+      "ncats_pubchem_aid": 743077,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 2
+    },
+    {
+      "task": "NR-AhR",
+      "ncats_pubchem_aid": 743122,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 1
+    },
+    {
+      "task": "NR-Aromatase",
+      "ncats_pubchem_aid": 743139,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "NR-PPAR-gamma",
+      "ncats_pubchem_aid": 743140,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 7
+    },
+    {
+      "task": "SR-ARE",
+      "ncats_pubchem_aid": 743219,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 1
+    },
+    {
+      "task": "SR-ATAD5",
+      "ncats_pubchem_aid": 720516,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "SR-HSE",
+      "ncats_pubchem_aid": 743228,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 2
+    },
+    {
+      "task": "SR-MMP",
+      "ncats_pubchem_aid": 720637,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 0
+    },
+    {
+      "task": "SR-p53",
+      "ncats_pubchem_aid": 720552,
+      "pubchem_source_chembl_ids": [],
+      "upstream_ids_with_source_match": [],
+      "topic_matches": 5
+    }
+  ],
+  "null_index_rows": 9111976,
+  "first_prompt_descriptor_counts": {
+    "Molecule_molecules_molecule_properties_full_mwt": 726318,
+    "Molecule_molecules_molecule_properties_rtb": 725308,
+    "Molecule_molecules_molecule_properties_hbd": 724334,
+    "Molecule_molecules_molecule_properties_qed_weighted": 724472,
+    "Molecule_molecules_molecule_properties_heavy_atoms": 725430,
+    "Molecule_molecules_molecule_properties_ro3_pass": 725375,
+    "Molecule_molecules_molecule_properties_aromatic_rings": 725150,
+    "Molecule_molecules_molecule_properties_psa": 724120,
+    "Molecule_molecules_molecule_properties_num_lipinski_ro5_violations": 724050,
+    "Molecule_molecules_molecule_properties_hba": 724788,
+    "Molecule_molecules_molecule_properties_cx_logp_negative": 362595,
+    "Molecule_molecules_molecule_properties_cx_logp": 361803,
+    "Molecule_molecules_molecule_properties_cx_logd_negative": 362790,
+    "Molecule_molecules_molecule_properties_cx_logd": 362106,
+    "Molecule_molecules_molecule_properties_cx_most_apka_negative": 206671,
+    "Molecule_molecules_molecule_properties_cx_most_apka": 206666
+  },
+  "interpretation": "A numeric source ID alone is insufficient. Lexical candidates identify related assay topics; protocol and label identity remain unresolved without direct records."
+}

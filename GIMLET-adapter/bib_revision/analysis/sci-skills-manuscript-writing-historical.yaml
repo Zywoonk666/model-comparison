@@ -1,0 +1,19 @@
+contract_version: "1.0"
+expert_skill: "sci-skills-manuscript-writing"
+project_id: null
+paper_family: null
+stage_id: null
+task_id: null
+task_status: "PARTIAL"
+inputs_reviewed: ["../../GIFT-BiB-Standard-LaTeX.zip", "../../research-results/five-seed-study-archive.zip", "history.py", "standard_tables.py"]
+outputs: ["../paper/main.tex", "../paper/main.pdf"]
+evidence_status: ["EXECUTED_LOCAL"]
+assumptions: ["Validation selects historical epoch; displayed scores and differences rounded independently"]
+author_input_needed: ["Verify author names, affiliations, funding, conflicts, AI disclosure and repository access before submission"]
+manual_actions: []
+quality_checks: ["../results/historical/standard-check.log", "../results/historical/standard-archive-crosscheck.log"]
+conflicts: []
+conflict_resolution_status: "NOT_REQUIRED"
+merge_permission: "orchestrator_only"
+recommended_next_action: "Complete the prespecified paired training and statistical reconstruction"
+stage_acceptance_recommendation: "NOT_ASSESSED"

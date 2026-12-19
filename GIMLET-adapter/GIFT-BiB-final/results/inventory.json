@@ -1,0 +1,39 @@
+{
+  "through": "prompt",
+  "main": {
+    "requested": 13065,
+    "reused": 2985,
+    "distinct": 10080,
+    "neural": 9825,
+    "cpu": 255,
+    "failed": 0,
+    "pending": 0,
+    "validation_rows": 20911100,
+    "test_rows": 7017740
+  },
+  "all_fits": {
+    "requested": 16635,
+    "reused": 2985,
+    "distinct": 13650,
+    "neural": 12720,
+    "cpu": 930,
+    "failed": 0,
+    "pending": 0,
+    "validation_rows": 26018370,
+    "test_rows": 9896225
+  },
+  "formal_gpu_union_hours": 18.624604059590233,
+  "fixed_probe": {
+    "checkpoints": 504,
+    "files": 2520,
+    "rows": 1540700
+  },
+  "pilot_transfers_in_main": 16,
+  "verification_only": {
+    "repeated_runs": 4,
+    "compared_files": 14,
+    "cold_runs": 14,
+    "cold_files": 56,
+    "extra_kernels": 255
+  }
+}

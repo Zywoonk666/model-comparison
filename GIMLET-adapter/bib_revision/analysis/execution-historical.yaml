@@ -1,0 +1,13 @@
+contract_version: "1.0"
+execution_status: "EXECUTED_LOCAL"
+sample_unit: "Archived task fit at a validation-selected epoch"
+input_files: ["../../GIFT-BiB-Standard-LaTeX.zip", "../../research-results/five-seed-study-archive.zip"]
+analysis_source: ["history.py", "standard_tables.py"]
+software_version: "Python 3.9.7, NumPy 1.20.3, pandas 1.3.4, PyTorch 2.0.0+cu117"
+environment_notes: ["Local workstation; base checkpoint and tokenizer digests in ../manifests/assets.json"]
+random_seed: null
+execution_log: ["../results/historical/standard-check.log", "../results/historical/standard-archive-crosscheck.log"]
+output_files: ["../results/historical/audit.json", "../results/historical/standard-archive-crosscheck.log"]
+assumptions_checked: ["Validation selects historical epoch; displayed scores and differences rounded independently"]
+deviations_from_plan: []
+executed_on: "2026-12-12T06:14:35.724576+00:00"

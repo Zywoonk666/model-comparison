@@ -1,0 +1,104 @@
+%%
+%% Copyright 2022 OXFORD UNIVERSITY PRESS
+%%
+%% This file is part of the 'oup-authoring-template Bundle'.
+%% ---------------------------------------------
+%%
+%% It may be distributed under the conditions of the LaTeX Project Public
+%% License, either version 1.2 of this license or (at your option) any
+%% later version.  The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%% and version 1.2 or later is part of all distributions of LaTeX
+%% version 1999/12/01 or later.
+%%
+%% The list of all files belonging to the 'oup-authoring-template Bundle' is
+%% given in the file `manifest.txt'.
+%%
+%% Template article for OXFORD UNIVERSITY PRESS's document class `oup-authoring-template'
+%% with bibliographic references
+%%
+
+%%%CONTEMPORARY%%%
+\documentclass[unnumsec,webpdf,contemporary,large,namedate]{oup-authoring-template}
+
+\usepackage{booktabs}
+
+\usepackage{etoolbox}
+\newif\ifincludesupplement
+\includesupplementtrue % Use \includesupplementfalse for the main article alone.
+\makeatletter
+% Keep the supplied anonymous layout without publisher-only metadata.
+\patchcmd{\@maketitle}
+  {\if@contemporary\if@large\hbox to \textwidth}
+  {\if@contemporary\if@large\setbox\z@=\hbox to \textwidth}
+  {}{\PackageWarningNoLine{Manuscript}{Check title block for publisher metadata}}
+\ifdefined\XeTeXversion
+  \let\shipout@PageObjects\relax
+  \let\rest@dvi@pages\relax
+\fi
+% The running rule spans both columns. Give it the full line width.
+\pretocmd{\@evenhead}{\hsize=\textwidth}{}{}
+\pretocmd{\@oddhead}{\hsize=\textwidth}{}{}
+\addtolength{\headheight}{1pt}
+\addtolength{\headsep}{-1pt}
+\newcommand{\tablerows}[1]{\@@input sections/#1.tex }
+\makeatother
+
+\setcitestyle{aysep={},citesep={;}}
+\setlength{\bibsep}{2.4pt plus 0.35pt}
+\setlength{\emergencystretch}{1.2em}
+% With separate tables, mark their intended positions for the editor.
+\newif\ifseparatetables
+\separatetablesfalse
+\newcommand{\tableposition}[1]{%
+  \ifseparatetables
+  \par\refstepcounter{table}\label{tab:#1}%
+  \smallskip{\centering\small\itshape [Insert Table~\thetable\ here]\par}\smallskip
+  \fi}
+\newcommand{\tnmark}[1]{\textsuperscript{\normalfont\itshape #1}}
+\newcommand{\tabnotes}[1]{\par\smallskip
+  \begingroup\raggedright\fontsize{7.5}{9.2}\selectfont
+  \setlength{\parindent}{0pt}#1\par\endgroup}
+\newcommand{\ourscore}[2]{\ensuremath{#1\,{\pm}\,#2}}
+\newcommand{\bestscore}[2]{\ensuremath{\mathbf{#1}\,{\pm}\,#2}}
+\newcommand{\secondscore}[2]{\ensuremath{\underline{#1}\,{\pm}\,#2}}
+\newcommand{\StudyTitle}{When should molecular graphs attend to task instructions? A systematic study of graph--text fusion for few-shot molecular property prediction}
+\hypersetup{pdftitle={\StudyTitle},pdfauthor={Anonymous},pdfsubject={Few-shot molecular property prediction}}
+\begin{document}
+\journaltitle{}
+\copyrightyear{}
+\DOI{}
+\appnotes{\mbox{}}
+\title{\StudyTitle}
+\author{Anonymous submission}
+\authormark{Anonymous submission}
+\titlemark{Graph--instruction fusion for molecular property prediction}
+
+
+\input{sections/abstract}
+\keywords{molecular property prediction, scaffold split, graph--text attention, molecular solubility, assay annotation}
+\maketitle
+\thispagestyle{plain}
+\input{sections/introduction}
+\section{Methods}
+\input{sections/architecture}
+\input{sections/protocol}
+\section{Results}
+\input{sections/findings}
+\section{Discussion}
+\input{sections/discussion}
+\section{Conclusion}
+\input{sections/conclusion}
+\section{Key Points}
+\input{sections/keypoints}
+\section{Data and code availability}
+The revision directory includes the data hashes, scaffold assignments, support IDs, full instruction mapping and training and evaluation code. Each completed fit has a configuration, epoch log, validation predictions and selected model scores. Test predictions are indexed by molecule and instruction. The starting checkpoint is available from \href{https://huggingface.co/haitengzhao/gimlet}{Hugging Face}. Source data for the historical supplementary tables and the original checking script are included under \texttt{data/historical}. A persistent publication link requires author approval.
+\section{Acknowledgements and disclosures}
+OpenAI Codex assisted with auditing the archive, modifying the implementation, running experiments, recalculating statistics and drafting and typesetting this revision. The authors are responsible for verifying it. Authorship, affiliations, corresponding-author details, funding and conflicts of interest await author confirmation.
+\renewcommand{\bibfont}{\fontsize{8}{9.5}\selectfont}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\ifincludesupplement
+  \input{sections/supplement}
+\fi
+\end{document}

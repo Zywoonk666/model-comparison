@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{Absolute test error on the two regression tasks at 128 support molecules.}\label{tab:regression}
+\begin{tabular}{lrrrr}\toprule
+Arm & FreeSolv RMSE & FreeSolv MAE & ESOL RMSE & ESOL MAE \\
+\midrule
+A & \ourscore{7.666}{0.515} & \ourscore{6.250}{0.506} & \ourscore{4.979}{0.246} & \ourscore{3.516}{0.227} \\
+B & \ourscore{4.090}{0.662} & \ourscore{2.535}{0.517} & \ourscore{1.767}{2.045} & \ourscore{1.048}{0.381} \\
+C & \ourscore{4.109}{0.716} & \ourscore{2.576}{0.586} & \ourscore{1.206}{0.128} & \ourscore{0.930}{0.089} \\
+D & \ourscore{3.771}{0.534} & \ourscore{2.330}{0.468} & \ourscore{1.189}{0.143} & \ourscore{0.922}{0.100} \\
+E & \ourscore{4.024}{0.618} & \ourscore{2.499}{0.514} & \ourscore{1.223}{0.133} & \ourscore{0.933}{0.095} \\
+F & \ourscore{3.951}{0.634} & \ourscore{2.379}{0.533} & \ourscore{1.263}{0.169} & \ourscore{0.966}{0.119} \\
+G & \ourscore{7.270}{0.660} & \ourscore{6.007}{0.579} & \ourscore{5.156}{1.230} & \ourscore{2.911}{0.323} \\
+H & \ourscore{5.001}{0.645} & \ourscore{3.353}{0.392} & \ourscore{1.753}{0.104} & \ourscore{1.386}{0.104} \\
+\bottomrule\end{tabular}\par
+\tabnotes{Mean and sample SD across three scaffold splits and five support seeds. FreeSolv is in kcal/mol and ESOL is in log solubility units. All predictions contribute, including support-mean substitutions for unparseable generated strings.}
+\end{table*}
