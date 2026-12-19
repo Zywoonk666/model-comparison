@@ -1,0 +1,28 @@
+Total Trainable Model size: 81755672
+BACE(1513)
+Data(edge_attr=[70, 2], edge_index=[2, 70], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[66, 2], edge_index=[2, 66], x=[31, 2], y=[1, 1])
+label split:  0
+Shared protocol: 18453fb0f404e1a5561ad00bbbb6d5f8c57d7c426b3926618c22cc4bd6820bfe
+BACE1 is an aspartic-acid protease important in the pathogenesis of Alzheimer's disease, and in the formation of myelin sheaths. BACE1 is a member of family of aspartic proteases. Same as other aspartic proteases, BACE1 is a bilobal enzyme, each lobe contributing a catalytic Asp residue, with an extended active site cleft localized between the two lobes of the molecule. The assay tests whether the molecule can bind to the BACE1 protein. Is this molecule effective to the assay?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/1] | 当前动态掩码率: 1.0000
+
+0it [00:00, ?it/s]
+1it [00:00,  3.55it/s]
+2it [00:00,  2.96it/s]
+3it [00:01,  2.93it/s]
+4it [00:01,  2.30it/s]
+5it [00:01,  2.44it/s]
+6it [00:02,  2.61it/s]
+7it [00:02,  2.74it/s]
+8it [00:03,  2.49it/s]
+8it [00:03,  2.59it/s]
+Epoch: 1
+Loss: 0.5578444451093674
+train: {'score': 0}	val: {'score': 0.71875}	test: {'score': 0.7421875}
+
+best train: {'score': 0}	val: {'score': 0.71875}	test: {'score': 0.7421875}
+Outputing result to file /root/model-comparison/GIFT/cache/alignment_ab/runs_cpu/seed6/bace/sinkhorn/bace.csv

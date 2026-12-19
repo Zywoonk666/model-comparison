@@ -1,0 +1,26 @@
+Total Trainable Model size: 81755672
+ESOL(1128)
+Data(edge_attr=[68, 2], edge_index=[2, 68], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 1])
+label split:  0
+Shared protocol: d5ff26676779fdba87fc825cb6cfd87c043cd163241e02bdd0ded1172ea01ed0
+Solubility (logS) can be approximated by negative LogP -0.01 * (MPt – 25) + 0.5 . Can you approximate the logS of this molecule by its negative logP and MPt?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/1] | 当前动态掩码率: 1.0000
+
+0it [00:00, ?it/s]
+1it [00:03,  3.26s/it]
+2it [00:03,  1.41s/it]
+3it [00:03,  1.23it/s]
+5it [00:03,  2.44it/s]
+6it [00:03,  3.12it/s]
+8it [00:03,  4.63it/s]
+8it [00:03,  2.02it/s]
+Epoch: 1
+Loss: 1.799059271812439
+train: {'score': 0}	val: {'score': 3.5766032295599057, 'rmse_standard': 3.5766032295599057, 'residual_std_ddof1': 2.4498012919389383, 'ratio': 1.0, 'n_numeric': 16}	test: {'score': 4.759220958675431, 'rmse_standard': 4.759220958675431, 'residual_std_ddof1': 2.5615719297082693, 'ratio': 1.0, 'n_numeric': 32}
+
+best train: {'score': 0}	val: {'score': 3.5766032295599057, 'rmse_standard': 3.5766032295599057, 'residual_std_ddof1': 2.4498012919389383, 'ratio': 1.0, 'n_numeric': 16}	test: {'score': 4.759220958675431, 'rmse_standard': 4.759220958675431, 'residual_std_ddof1': 2.5615719297082693, 'ratio': 1.0, 'n_numeric': 32}
+Outputing result to file /root/model-comparison/GIFT/cache/alignment_ab/runs/seed6/esol/sinkhorn/esol.csv

@@ -1,0 +1,3 @@
+dataset	task	metric	paired_seeds	requested_seeds	A	B	gain_A	gain_sd	A_wins	ties
+bace	0	roc_auc	1	1	0.7421875	0.14453125	0.59765625		1	0
+esol	0	rmse	1	1	4.803264359617362	4.801577516281096	-0.0016868433362660085		0	0

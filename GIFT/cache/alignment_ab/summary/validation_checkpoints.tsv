@@ -1,0 +1,5 @@
+dataset	task	seed	arm	epoch	valid	test	selected_by_validation
+bace	0	6	sinkhorn	1	0.15625	0.16796875	True
+bace	0	6	broadcast	1	0.828125	0.7890625	True
+esol	0	6	sinkhorn	1	3.5766032295599057	4.759220958675431	True
+esol	0	6	broadcast	1	3.6814573416441467		True

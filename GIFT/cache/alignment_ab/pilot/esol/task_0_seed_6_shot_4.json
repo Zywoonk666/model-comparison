@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "protocol": "gift_legacy",
+  "source": "cpu_pilot_within_9ed791f5c52451f40096f16af5aa700064e26796324113aaf1002fef4e6c11dd",
+  "dataset": "esol",
+  "task": 0,
+  "task_type": "reg",
+  "prompts": [
+    "Solubility (logS) can be approximated by negative LogP -0.01 * (MPt \u2013 25) + 0.5 . Can you approximate the logS of this molecule by its negative logP and MPt?"
+  ],
+  "settings": {
+    "few_shot": 4,
+    "runseed": 6,
+    "seed": 42,
+    "split": "scaffold",
+    "fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "batch_size": 4,
+    "grad_accum_step": 4,
+    "epochs": 1,
+    "test_interval": 1,
+    "eval_epochs": [
+      1
+    ],
+    "lr": 0.01,
+    "weight_decay": 0.0,
+    "optimizer": "Adam",
+    "regression_metric": "residual_std_ddof1"
+  },
+  "splits": {
+    "train": [
+      {
+        "id": 455,
+        "smiles": "CCCC1CCCC1",
+        "label": -4.739999771118164
+      },
+      {
+        "id": 538,
+        "smiles": "CCCI",
+        "label": -2.2899999618530273
+      },
+      {
+        "id": 243,
+        "smiles": "CNc2cnn(c1cccc(c1)C(F)(F)F)c(=O)c2Cl",
+        "label": -4.046000003814697
+      },
+      {
+        "id": 1005,
+        "smiles": "ClC(=C(Cl)Cl)Cl",
+        "label": -2.5399999618530273
+      },
+      {
+        "id": 983,
+        "smiles": "CCO",
+        "label": 1.100000023841858
+      },
+      {
+        "id": 419,
+        "smiles": "Cc1c(cccc1N(=O)=O)N(=O)=O",
+        "label": -3.0
+      },
+      {
+        "id": 503,
+        "smiles": "Oc1ccc(cc1)c2ccccc2",
+        "label": -3.4800000190734863
+      },
+      {
+        "id": 831,
+        "smiles": "CCOCC",
+        "label": -0.09000000357627869
+      }
+    ],
+    "valid": [
+      {
+        "id": 156,
+        "smiles": "Oc2ccc1CCCCc1c2 ",
+        "label": -1.9900000095367432
+      },
+      {
+        "id": 749,
+        "smiles": "CC1(C)C2CCC1(C)C(O)C2",
+        "label": -2.319999933242798
+      },
+      {
+        "id": 582,
+        "smiles": "Cc1cc(ccc1NS(=O)(=O)C(F)(F)F)S(=O)(=O)c2ccccc2",
+        "label": -3.799999952316284
+      },
+      {
+        "id": 918,
+        "smiles": "Nc2nc1[nH]cnc1c(=O)[nH]2 ",
+        "label": -3.5829999446868896
+      },
+      {
+        "id": 718,
+        "smiles": "c1cc2ccc3ccc4ccc5ccc6ccc1c7c2c3c4c5c67",
+        "label": -9.331999778747559
+      },
+      {
+        "id": 326,
+        "smiles": "CCN(CC)C(=O)CSc1ccc(Cl)nn1",
+        "label": -1.715999960899353
+      },
+      {
+        "id": 1014,
+        "smiles": "O=C1NCCN1c2ncc(s2)N(=O)=O",
+        "label": -3.2200000286102295
+      },
+      {
+        "id": 832,
+        "smiles": "CC(C)NC(=O)N1CC(=O)N(C1=O)c2cc(Cl)cc(Cl)c2",
+        "label": -4.375999927520752
+      },
+      {
+        "id": 863,
+        "smiles": "CC1(OC(=O)N(C1=O)c2cc(Cl)cc(Cl)c2)C=C",
+        "label": -4.925000190734863
+      },
+      {
+        "id": 935,
+        "smiles": "c2ccc1NCCc1c2 ",
+        "label": -1.0399999618530273
+      },
+      {
+        "id": 944,
+        "smiles": "CC34CCC1C(CCC2=CC(=O)CCC12C)C3CCC4=O",
+        "label": -3.690000057220459
+      },
+      {
+        "id": 1059,
+        "smiles": "C1CCC=CCC1",
+        "label": -3.180000066757202
+      },
+      {
+        "id": 483,
+        "smiles": "Nc1nc[nH]n1",
+        "label": 0.5220000147819519
+      },
+      {
+        "id": 733,
+        "smiles": "C1(=O)NC(=O)NC(=O)C1(O)C2(O)C(=O)NC(=O)NC2(=O)",
+        "label": -1.9900000095367432
+      },
+      {
+        "id": 240,
+        "smiles": "O=C1CCCCC1",
+        "label": -0.6000000238418579
+      },
+      {
+        "id": 917,
+        "smiles": "CC5(C)OC4CC3C2CCC1=CC(=O)C=CC1(C)C2(F)C(O)CC3(C)C4(O5)C(=O)CO ",
+        "label": -4.309999942779541
+      }
+    ],
+    "test": [
+      {
+        "id": 0,
+        "smiles": "OCC3OC(OCC2OC(OC(C#N)c1ccccc1)C(O)C(O)C2O)C(O)C(O)C3O ",
+        "label": -0.7699999809265137
+      },
+      {
+        "id": 456,
+        "smiles": "CCOC(=O)c1cncn1C(C)c2ccccc2",
+        "label": -4.735000133514404
+      },
+      {
+        "id": 558,
+        "smiles": "c1ccc2c(c1)sc3ccccc23",
+        "label": -4.380000114440918
+      },
+      {
+        "id": 624,
+        "smiles": "CC12CCC3C(CCc4cc(O)ccc34)C2CCC1=O",
+        "label": -3.9549999237060547
+      },
+      {
+        "id": 622,
+        "smiles": "Cn2cc(c1ccccc1)c(=O)c(c2)c3cccc(c3)C(F)(F)F",
+        "label": -4.445000171661377
+      },
+      {
+        "id": 64,
+        "smiles": "O=C(Cn1ccnc1N(=O)=O)NCc2ccccc2",
+        "label": -2.809999942779541
+      },
+      {
+        "id": 482,
+        "smiles": "CC(C)C(Nc1ccc(cc1Cl)C(F)(F)F)C(=O)OC(C#N)c2cccc(Oc3ccccc3)c2",
+        "label": -8.003000259399414
+      },
+      {
+        "id": 4,
+        "smiles": "c1ccsc1",
+        "label": -1.3300000429153442
+      },
+      {
+        "id": 579,
+        "smiles": "c1ccc(cc1)c2ccc(cc2)c3ccccc3",
+        "label": -7.110000133514404
+      },
+      {
+        "id": 386,
+        "smiles": "Nc1nccs1 ",
+        "label": -0.36000001430511475
+      },
+      {
+        "id": 552,
+        "smiles": "CC23Cc1cnoc1C=C2CCC4C3CCC5(C)C4CCC5(O)C#C",
+        "label": -5.506999969482422
+      },
+      {
+        "id": 321,
+        "smiles": "c1ccc2c(c1)c3cccc4c3c2cc5ccccc54",
+        "label": -8.229999542236328
+      },
+      {
+        "id": 647,
+        "smiles": "Cc1cc(=O)[nH]c(=S)[nH]1",
+        "label": -2.436000108718872
+      },
+      {
+        "id": 322,
+        "smiles": "O=C(Nc1ccccc1)Nc2ccccc2",
+        "label": -3.1500000953674316
+      },
+      {
+        "id": 28,
+        "smiles": "ClC(Cl)=C(c1ccc(Cl)cc1)c2ccc(Cl)cc2",
+        "label": -6.900000095367432
+      },
+      {
+        "id": 441,
+        "smiles": "OCC1OC(OC2C(O)C(O)C(O)OC2CO)C(O)C(O)C1O",
+        "label": -0.24400000274181366
+      },
+      {
+        "id": 219,
+        "smiles": "COc1cc(cc(OC)c1O)C6C2C(COC2=O)C(OC4OC3COC(C)OC3C(O)C4O)c7cc5OCOc5cc67",
+        "label": -3.571000099182129
+      },
+      {
+        "id": 65,
+        "smiles": "OC4=C(C1CCC(CC1)c2ccc(Cl)cc2)C(=O)c3ccccc3C4=O",
+        "label": -5.931000232696533
+      },
+      {
+        "id": 467,
+        "smiles": "c2ccc1[nH]nnc1c2",
+        "label": -0.7799999713897705
+      },
+      {
+        "id": 38,
+        "smiles": "CCCOP(=S)(OCCC)SCC(=O)N1CCCCC1C",
+        "label": -4.150000095367432
+      },
+      {
+        "id": 172,
+        "smiles": "CC(=O)C3CCC4C2CC=C1CC(O)CCC1(C)C2CCC34C ",
+        "label": -4.650000095367432
+      },
+      {
+        "id": 449,
+        "smiles": "OCC(O)COC(=O)c1ccccc1Nc2ccnc3cc(Cl)ccc23",
+        "label": -4.571000099182129
+      },
+      {
+        "id": 637,
+        "smiles": "c1ccc2c(c1)cc3ccc4cccc5ccc2c3c45",
+        "label": -8.699000358581543
+      },
+      {
+        "id": 3,
+        "smiles": "c1ccc2c(c1)ccc3c2ccc4c5ccccc5ccc43",
+        "label": -7.869999885559082
+      },
+      {
+        "id": 161,
+        "smiles": "Cc1ccc(OP(=O)(Oc2cccc(C)c2)Oc3ccccc3C)cc1",
+        "label": -6.010000228881836
+      },
+      {
+        "id": 621,
+        "smiles": "ClC(Cl)(Cl)C(NC=O)N1C=CN(C=C1)C(NC=O)C(Cl)(Cl)Cl ",
+        "label": -4.190000057220459
+      },
+      {
+        "id": 1,
+        "smiles": "Cc1occc1C(=O)Nc2ccccc2",
+        "label": -3.299999952316284
+      },
+      {
+        "id": 400,
+        "smiles": "CC1=C(SCCO1)C(=O)Nc2ccccc2",
+        "label": -3.140000104904175
+      },
+      {
+        "id": 429,
+        "smiles": "ClC1(C(=O)C2(Cl)C3(Cl)C14Cl)C5(Cl)C2(Cl)C3(Cl)C(Cl)(Cl)C45Cl",
+        "label": -5.258999824523926
+      },
+      {
+        "id": 137,
+        "smiles": "O=C2NC(=O)C1(CC1)C(=O)N2 ",
+        "label": -1.8860000371932983
+      },
+      {
+        "id": 414,
+        "smiles": "ClC1=C(Cl)C2(Cl)C3C4CC(C=C4)C3C1(Cl)C2(Cl)Cl",
+        "label": -6.307000160217285
+      },
+      {
+        "id": 525,
+        "smiles": "O=Cc2ccc1OCOc1c2 ",
+        "label": -1.6299999952316284
+      }
+    ]
+  },
+  "protocol_sha256": "d5ff26676779fdba87fc825cb6cfd87c043cd163241e02bdd0ded1172ea01ed0"
+}

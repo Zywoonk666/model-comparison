@@ -1,0 +1,42 @@
+{
+  "datasets": [
+    "hiv",
+    "bbbp",
+    "tox21",
+    "esol",
+    "freesolv"
+  ],
+  "runseeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "dataset_seed_runs": 25,
+  "task_runs_verified": 80,
+  "epochs_verified": 4800,
+  "evaluation_rounds_verified": 240,
+  "baseline_commit": "cfdf7a02c9b3061af2a3647dfca92877650e78bd",
+  "baseline_source_sha256": {
+    "prompts/selected_prompt_downstream_task.json": "c263cd93515b01fdad4610a206b5cc61faf7272867bba4dcdef8a37a01a1485d",
+    "run_experiments.sh": "edf64986376c5b20dff09ce928448c7066393106838c47d6993680cbd7963678",
+    "downstream_test.py": "2c14954b69cb9db29e581e9168221159dd37d4ee80bef8473342d556cb1c63c4",
+    "basic_pipeline.py": "4503e79709aff898c84ad295003f0f652ce7bf1efd34573b55b26ce46a047ebc",
+    "model/__init__.py": "8727a3d96f7b5b6800310710eca74762799339b9601d56366aad0bbe6fb731bd",
+    "model/GIFT/GIMLETEncoderStack.py": "83a3e9ac50b4a857a1e89d56ae5d5ea9e0469b5b0b4388fb6a18e60991835ea3",
+    "model/GIFT/GraphExpertEncoderLayer.py": "07816fea88805caa8296651f8c7acbfed705de97ec34903ad244db2fd55ae96a"
+  },
+  "source_recovery": {
+    "initial_workspace_runs": 12,
+    "matching_isolated_source_runs": 13,
+    "reason": "Training entry point and Tox21 prompts in the shared checkout changed during execution. Four seed-5 jobs were stopped by preflight before training and were relaunched with the matched snapshot.",
+    "snapshot_directory": "/root/model-comparison/GIFT/cache/gift_5datasets_seeds5-9/source/GIFT",
+    "snapshot_patch": "research-results/GIFT-alignment-study.zip!gift.patch"
+  },
+  "selection": "Best validation metric for each task at epochs 19, 39, 59, first in case of ties.",
+  "aggregation": "Arithmetic mean across tasks within seed, then across seeds. Tox21 has 12 equally weighted tasks.",
+  "regression_score": "Sample standard deviation of numeric prediction residuals, ddof=1, lower is better. Standard RMSE and coverage at the same epochs are recorded separately.",
+  "tox21_nonfinite_epoch_losses": 117,
+  "validation_test_scores_finite_at_every_evaluation": true
+}

@@ -1,0 +1,25 @@
+Total Trainable Model size: 81755672
+ESOL(1128)
+Data(edge_attr=[68, 2], edge_index=[2, 68], x=[32, 2], y=[1, 1])
+split via scaffold
+Data(edge_attr=[20, 2], edge_index=[2, 20], x=[11, 2], y=[1, 1])
+label split:  0
+Shared protocol: d5ff26676779fdba87fc825cb6cfd87c043cd163241e02bdd0ded1172ea01ed0
+Solubility (logS) can be approximated by negative LogP -0.01 * (MPt – 25) + 0.5 . Can you approximate the logS of this molecule by its negative logP and MPt?
+Innovation tuning parameters: head=16435200, projector=1052672, graph_expert=17301504, graph_expert_lr=0.0001
+Trainable parameters: 34789376
+Epoch [01/1] | 当前动态掩码率: 1.0000
+
+0it [00:00, ?it/s]
+1it [00:02,  2.08s/it]
+3it [00:02,  1.69it/s]
+4it [00:02,  2.33it/s]
+6it [00:02,  4.00it/s]
+8it [00:02,  5.55it/s]
+8it [00:02,  3.03it/s]
+Epoch: 1
+Loss: 1.8037370294332504
+train: {'score': 0}	val: {'score': 3.6814573416441467, 'rmse_standard': 3.6814573416441467, 'residual_std_ddof1': 2.37728830932839, 'ratio': 1.0, 'n_numeric': 16}	test: {'score': nan, 'rmse_standard': 4.832423525032185, 'residual_std_ddof1': 2.5272958421741456, 'ratio': 0.96875, 'n_numeric': 31}
+
+best train: {'score': 0}	val: {'score': 3.6814573416441467, 'rmse_standard': 3.6814573416441467, 'residual_std_ddof1': 2.37728830932839, 'ratio': 1.0, 'n_numeric': 16}	test: {'score': nan, 'rmse_standard': 4.832423525032185, 'residual_std_ddof1': 2.5272958421741456, 'ratio': 0.96875, 'n_numeric': 31}
+Outputing result to file /root/model-comparison/GIFT/cache/alignment_ab/runs/seed6/esol/broadcast/esol.csv

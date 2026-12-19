@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "protocol": "gift_legacy",
+  "source": "cpu_pilot_within_efbff72488fbc8c321c46ec8684c66e2492045ac626a1ca1f23f7f1079f6ca66",
+  "dataset": "tox21",
+  "task": 6,
+  "task_type": "cla",
+  "prompts": [
+    "The peroxisome proliferator-activated receptors (PPARs) are lipid-activated transcription factors of the nuclear receptor superfamily with three distinct subtypes namely PPAR alpha, PPAR delta (also called PPAR beta) and PPAR gamma (PPARg). All these subtypes heterodimerize with Retinoid X receptor (RXR) and these heterodimers regulate transcription of various genes. PPAR-gamma receptor (glitazone receptor) is involved in the regulation of glucose and lipid metabolism. Is this molecule toxic to the peroxisome proliferator-activated receptor gamma (PPARg) signaling pathway?"
+  ],
+  "settings": {
+    "few_shot": 4,
+    "runseed": 6,
+    "seed": 42,
+    "split": "scaffold",
+    "fractions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "batch_size": 4,
+    "grad_accum_step": 4,
+    "epochs": 1,
+    "test_interval": 1,
+    "eval_epochs": [
+      1
+    ],
+    "lr": 0.01,
+    "weight_decay": 0.0,
+    "optimizer": "Adam",
+    "regression_metric": "residual_std_ddof1"
+  },
+  "splits": {
+    "train": [
+      {
+        "id": 111,
+        "smiles": "CC1(C)O[C@@H]2C[C@H]3[C@@H]4C[C@H](F)C5=CC(=O)C=C[C@]5(C)[C@H]4[C@@H](O)C[C@]3(C)[C@]2(C(=O)CO)O1",
+        "label": 0.0
+      },
+      {
+        "id": 914,
+        "smiles": "CC(=O)OCC(=O)[C@@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@H]3[C@@H](O)C[C@@]21C",
+        "label": 0.0
+      },
+      {
+        "id": 608,
+        "smiles": "CC(=O)Oc1ccc2c(c1)CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](O)CC[C@@H]12",
+        "label": 0.0
+      },
+      {
+        "id": 1992,
+        "smiles": "O=C1OC(=O)c2ccccc21",
+        "label": 0.0
+      },
+      {
+        "id": 1289,
+        "smiles": "C=CC(=O)OCCOCC(CC)(COCCOC(=O)C=C)COCCOC(=O)C=C",
+        "label": 1.0
+      },
+      {
+        "id": 1912,
+        "smiles": "C=CC(=O)OCCCCCCOC(=O)C=C",
+        "label": 1.0
+      },
+      {
+        "id": 490,
+        "smiles": "C=CCOc1ccc(CC(=O)O)cc1Cl",
+        "label": 1.0
+      },
+      {
+        "id": 7376,
+        "smiles": "Cc1ccc(O)c(N)c1",
+        "label": 1.0
+      }
+    ],
+    "valid": [
+      {
+        "id": 4267,
+        "smiles": "O=C1CCC(C2CCCCC2)CC1",
+        "label": 0.0
+      },
+      {
+        "id": 3424,
+        "smiles": "O=C1Cc2cc(CCN3CCN(c4nsc5ccccc45)CC3)c(Cl)cc2N1",
+        "label": 0.0
+      },
+      {
+        "id": 4169,
+        "smiles": "CCC(CC)(CC(=O)Nc1cccc(/C=C/c2nc(C3CCC3)cs2)c1)C(=O)O",
+        "label": 0.0
+      },
+      {
+        "id": 5089,
+        "smiles": "COS(=O)(=O)[O-].Cn1c(-c2ccccc2)cc(-c2ccccc2)[n+]1C",
+        "label": 0.0
+      },
+      {
+        "id": 4843,
+        "smiles": "COc1cc(Br)c(C[N+]2(CCOCCC3CCC4CC3C4(C)C)CCOCC2)cc1OC",
+        "label": 0.0
+      },
+      {
+        "id": 3919,
+        "smiles": "CN(C)[C@@H]1C(O)=C(C(=O)NCN[C@@H](CCCCN)C(=O)O)C(=O)[C@@]2(O)C(O)=C3C(=O)c4c(O)cccc4[C@@](C)(O)C3C[C@@H]12",
+        "label": 0.0
+      },
+      {
+        "id": 3720,
+        "smiles": "C1CCN2C[C@@H]3C[C@@H](CN4CCCC[C@H]34)[C@@H]2C1",
+        "label": 0.0
+      },
+      {
+        "id": 5340,
+        "smiles": "CN(C(=O)CN(CCO)CC(=O)N(C)C(C)(C)Cc1ccccc1)C(C)(C)Cc1ccccc1",
+        "label": 0.0
+      },
+      {
+        "id": 4841,
+        "smiles": "Cc1cc(SCc2sc(-c3ccc(C(F)(F)F)c(F)c3)nc2C)ccc1OCC(=O)O",
+        "label": 1.0
+      },
+      {
+        "id": 5514,
+        "smiles": "Cc1oc(-c2ccccc2)nc1CCOc1ccc(C[C@H](Nc2ccccc2C(=O)c2ccccc2)C(=O)O)cc1",
+        "label": 1.0
+      },
+      {
+        "id": 6181,
+        "smiles": "CCC(C)(C)C(=O)OC1=C(c2cc(Cl)cc(Cl)c2)C(=O)OC12CCCCC2",
+        "label": 1.0
+      },
+      {
+        "id": 5506,
+        "smiles": "N=C(N)NN=C(C=Cc1ccc([N+](=O)[O-])o1)C=Cc1ccc([N+](=O)[O-])o1",
+        "label": 1.0
+      },
+      {
+        "id": 5847,
+        "smiles": "COc1cc(/C=C/C(=O)O[C@H]2CC[C@]34C[C@]35CC[C@]3(C)[C@@H]([C@H](C)CCC=C(C)C)CC[C@@]3(C)[C@@H]5CC[C@H]4C2(C)C)ccc1O",
+        "label": 1.0
+      },
+      {
+        "id": 5235,
+        "smiles": "O=c1oc2ccccc2c(O)c1C1CCCc2ccccc21",
+        "label": 1.0
+      },
+      {
+        "id": 5449,
+        "smiles": "C/C=C1\\NC(=O)[C@H]2CSSCCC=C[C@H](CC(=O)N[C@H](C(C)C)C(=O)N2)OC(=O)[C@H](C(C)C)NC1=O",
+        "label": 1.0
+      },
+      {
+        "id": 3963,
+        "smiles": "Cc1c(C)c2c(c(C)c1O)CCC(C)(COc1ccc(CC3SC(=O)NC3=O)cc1)O2",
+        "label": 1.0
+      }
+    ],
+    "test": [
+      {
+        "id": 2438,
+        "smiles": "C#CCN1C(=O)COc2cc(F)c(N3C(=O)C4=C(CCCC4)C3=O)cc21",
+        "label": 0.0
+      },
+      {
+        "id": 749,
+        "smiles": "C(COCC1CO1)OCC1CO1",
+        "label": 0.0
+      },
+      {
+        "id": 2932,
+        "smiles": "C(CCOCC1CO1)COCC1CO1",
+        "label": 0.0
+      },
+      {
+        "id": 2653,
+        "smiles": "c1ccc2c(c1)sc1ccccc12",
+        "label": 0.0
+      },
+      {
+        "id": 1394,
+        "smiles": "CCC(=O)O[C@H]1[C@@H](N2CCCCC2)C[C@H]2[C@@H]3CC[C@H]4C[C@H](OC(C)=O)[C@@H](N5CCCCC5)C[C@]4(C)[C@H]3CC[C@@]21C",
+        "label": 0.0
+      },
+      {
+        "id": 231,
+        "smiles": "Cc1ccccc1OCC(O)CNCCOc1ccc(C(N)=O)cc1",
+        "label": 0.0
+      },
+      {
+        "id": 1530,
+        "smiles": "C[C@@H]1CC[C@H]2C(C)(C)[C@H]3C[C@]21CC[C@@]3(C)O",
+        "label": 0.0
+      },
+      {
+        "id": 2359,
+        "smiles": "c1ccc(SCCSc2ccccc2)cc1",
+        "label": 0.0
+      },
+      {
+        "id": 2395,
+        "smiles": "CCCC1CCOC(C)S1",
+        "label": 0.0
+      },
+      {
+        "id": 2354,
+        "smiles": "COc1cc(C(=O)N2CCCCCCC2)cc(OC)c1OC",
+        "label": 0.0
+      },
+      {
+        "id": 1124,
+        "smiles": "N#C[C@@H]1C[C@@H]2C[C@@H]2N1C(=O)[C@@H](N)C12CC3CC(CC(O)(C3)C1)C2",
+        "label": 0.0
+      },
+      {
+        "id": 402,
+        "smiles": "c1ccc2c(c1)OCC(CN1CCCCC1)O2",
+        "label": 0.0
+      },
+      {
+        "id": 159,
+        "smiles": "Oc1ccc2c(c1)OC[C@@H](N1CCC(O)(c3ccc(F)cc3)CC1)[C@H]2O",
+        "label": 0.0
+      },
+      {
+        "id": 196,
+        "smiles": "CC1=C(C(=O)Nc2ccccc2)SCCO1",
+        "label": 0.0
+      },
+      {
+        "id": 2485,
+        "smiles": "O=C(COc1ccc(Cl)cc1)OCCNC12CC3CC(CC(C3)C1)C2",
+        "label": 0.0
+      },
+      {
+        "id": 2017,
+        "smiles": "CC(=O)O[C@]1(C(C)=O)CC[C@H]2[C@@H]3C=C(Cl)C4=CC(=O)[C@@H]5C[C@@H]5[C@]4(C)[C@H]3CC[C@@]21C",
+        "label": 0.0
+      },
+      {
+        "id": 1754,
+        "smiles": "Cc1oc(-c2ccccc2)nc1CCOc1cccc2c1ccn2CCC(=O)O",
+        "label": 1.0
+      },
+      {
+        "id": 1726,
+        "smiles": "CCCc1c(OCCCCc2nnn[nH]2)ccc(C(C)=O)c1O",
+        "label": 1.0
+      },
+      {
+        "id": 1628,
+        "smiles": "O=C1CCCC=CCCCCCCCCCC1",
+        "label": 1.0
+      },
+      {
+        "id": 3161,
+        "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+        "label": 1.0
+      },
+      {
+        "id": 541,
+        "smiles": "S=C1SCN(Cc2ccccc2)CN1Cc1ccccc1",
+        "label": 1.0
+      },
+      {
+        "id": 2861,
+        "smiles": "CCCCc1nc2cccnc2n1Cc1ccc(-c2ccccc2-c2nnn[n-]2)cc1",
+        "label": 1.0
+      },
+      {
+        "id": 1475,
+        "smiles": "CN1C(=O)/C(=N/NC(N)=S)c2ccccc21",
+        "label": 1.0
+      },
+      {
+        "id": 680,
+        "smiles": "CN(CCOc1ccc(CC2SC(=O)NC2=O)cc1)c1ccccn1",
+        "label": 1.0
+      },
+      {
+        "id": 3257,
+        "smiles": "CC(C)(Oc1ccc(C2CCCc3ccccc32)cc1)C(=O)O",
+        "label": 1.0
+      },
+      {
+        "id": 1658,
+        "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+        "label": 1.0
+      },
+      {
+        "id": 1857,
+        "smiles": "CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+        "label": 1.0
+      },
+      {
+        "id": 3072,
+        "smiles": "Fc1ccc(Oc2ccnc3cc(Cl)cc(Cl)c23)cc1",
+        "label": 1.0
+      },
+      {
+        "id": 996,
+        "smiles": "CC1=C(C)S(=O)(=O)CCS1(=O)=O",
+        "label": 1.0
+      },
+      {
+        "id": 2806,
+        "smiles": "C[C@]12CC[C@H](O)C[C@H]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](c3ccc(=O)oc3)C[C@H]3O[C@@]312",
+        "label": 1.0
+      },
+      {
+        "id": 1325,
+        "smiles": "CC1(COc2ccc(CC3SC(=O)NC3=O)cc2)CCCCC1",
+        "label": 1.0
+      },
+      {
+        "id": 262,
+        "smiles": "O=C(O)Cc1ccc(CCNS(=O)(=O)c2ccc(Cl)cc2)cc1",
+        "label": 1.0
+      }
+    ]
+  },
+  "protocol_sha256": "3b715ec6151ece14b3af5c66c90f472c1c6849f10b153c987aaed8f06190a3ad"
+}
